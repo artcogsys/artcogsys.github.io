@@ -94,25 +94,31 @@ nav a[aria-current] { font-weight: 650; }
 .mission .big { font-size: clamp(56px, 8vw, 104px); font-weight: 700; line-height: 1; letter-spacing: -0.03em; color: var(--aqua); }
 .mission .txt { display: grid; gap: 14px; align-content: start; }
 .mission .txt p { max-width: 62ch; }
-.mission h3 { margin-top: 14px; }
+.pair { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px clamp(28px, 5vw, 72px); margin-top: 20px; padding-top: 28px; border-top: 1px solid var(--field); }
+.pair h3 { font-size: 22px; margin-bottom: 8px; }
+.pair p { max-width: 62ch; }
 .mission .lead { font-size: clamp(20px, 1.9vw, 26px); line-height: 1.4; }
 
 .join { background: var(--box); }
 .join .wrap { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px 48px; }
 .join h2 { grid-column: 1 / -1; }
+.lead-by { grid-column: 1 / -1; display: grid; grid-template-columns: 170px minmax(0, 1fr); gap: 20px 36px; align-items: center; padding-bottom: 40px; margin-bottom: 8px; border-bottom: 1px solid var(--field); }
+.lead-by img { display: block; width: 100%; height: auto; border-radius: 6px; }
+.lead-by p { max-width: 62ch; margin-top: 12px; }
 .join h3 { font-size: 20px; margin-bottom: 8px; }
 footer { padding-block: 28px; font-size: 15px; color: var(--muted); }
 footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px 32px; }
 .follow { display: flex; gap: 20px; }
 
 @media (max-width: 860px) {
-  .hero .wrap, .theme, .mission .wrap, .join .wrap, .uses, .tools-list { grid-template-columns: minmax(0, 1fr); }
+  .hero .wrap, .theme, .mission .wrap, .pair, .join .wrap, .uses, .tools-list { grid-template-columns: minmax(0, 1fr); }
   .theme svg { max-width: 460px; }
   .steps { grid-template-columns: minmax(0, 1fr); border-left: 2px solid var(--on-deep-soft); margin-left: 7px; }
   .steps li { border-top: 0; padding: 0 0 28px 26px; }
   .steps li:last-child { padding-bottom: 0; }
   .steps li::before { top: 6px; left: -8px; }
 }
+@media (max-width: 560px) { .lead-by { grid-template-columns: minmax(0, 1fr); } .lead-by img { width: 150px; } }
 @media (max-width: 420px) { nav { gap: 0 18px; } nav a { font-size: 16px; } }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 

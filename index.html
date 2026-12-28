@@ -102,25 +102,31 @@ nav a[aria-current] { font-weight: 650; }
 .mission .big { font-size: clamp(56px, 8vw, 104px); font-weight: 700; line-height: 1; letter-spacing: -0.03em; color: var(--aqua); }
 .mission .txt { display: grid; gap: 14px; align-content: start; }
 .mission .txt p { max-width: 62ch; }
-.mission h3 { margin-top: 14px; }
+.pair { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px clamp(28px, 5vw, 72px); margin-top: 20px; padding-top: 28px; border-top: 1px solid var(--field); }
+.pair h3 { font-size: 22px; margin-bottom: 8px; }
+.pair p { max-width: 62ch; }
 .mission .lead { font-size: clamp(20px, 1.9vw, 26px); line-height: 1.4; }
 
 .join { background: var(--box); }
 .join .wrap { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px 48px; }
 .join h2 { grid-column: 1 / -1; }
+.lead-by { grid-column: 1 / -1; display: grid; grid-template-columns: 170px minmax(0, 1fr); gap: 20px 36px; align-items: center; padding-bottom: 40px; margin-bottom: 8px; border-bottom: 1px solid var(--field); }
+.lead-by img { display: block; width: 100%; height: auto; border-radius: 6px; }
+.lead-by p { max-width: 62ch; margin-top: 12px; }
 .join h3 { font-size: 20px; margin-bottom: 8px; }
 footer { padding-block: 28px; font-size: 15px; color: var(--muted); }
 footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px 32px; }
 .follow { display: flex; gap: 20px; }
 
 @media (max-width: 860px) {
-  .hero .wrap, .theme, .mission .wrap, .join .wrap, .uses, .tools-list { grid-template-columns: minmax(0, 1fr); }
+  .hero .wrap, .theme, .mission .wrap, .pair, .join .wrap, .uses, .tools-list { grid-template-columns: minmax(0, 1fr); }
   .theme svg { max-width: 460px; }
   .steps { grid-template-columns: minmax(0, 1fr); border-left: 2px solid var(--on-deep-soft); margin-left: 7px; }
   .steps li { border-top: 0; padding: 0 0 28px 26px; }
   .steps li:last-child { padding-bottom: 0; }
   .steps li::before { top: 6px; left: -8px; }
 }
+@media (max-width: 560px) { .lead-by { grid-template-columns: minmax(0, 1fr); } .lead-by img { width: 150px; } }
 @media (max-width: 420px) { nav { gap: 0 18px; } nav a { font-size: 16px; } }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 </style>
@@ -165,10 +171,14 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
     <div><p class="big">20 watts</p><p class="soft">is roughly what a human brain runs on.</p></div>
     <div class="txt">
       <h2>Our mission</h2>
-      <p class="lead">Brains learn, adapt and act on remarkably little energy. We want to uncover the principles that make this possible, and use them to build AI that works in the real world, sustainably and for people's benefit.</p>
+      <p class="lead">Brains learn, adapt and act on remarkably little energy. We want to uncover the principles that make this possible, and use them to build AI that works in the real world, sustainably and for the benefit of people and society.</p>
       <p>Today's AI needs far more energy than the brain does. We treat that gap as a scientific question, and it runs through all our work: from how neurons compute, to algorithms that learn faster, to hardware that computes only when something happens.</p>
-      <h3>Our approach</h3>
-      <p>We study intelligence as a natural phenomenon, the way physicists study matter. We describe brains, machines and their surroundings as dynamical systems, derive what they should do, and test it in experiments, simulations and hardware.</p>
+    </div>
+    <div class="pair">
+      <div><h3>Our approach</h3>
+      <p>We study intelligence as a natural phenomenon, the way physicists study matter. We describe brains, machines and their surroundings as dynamical systems, derive what they should do, and test it in experiments, simulations and hardware.</p></div>
+      <div><h3>AI that can be explained</h3>
+      <p>Decisions that affect people or machines should be open to inspection. Our methods <a href="https://doi.org/10.1016/j.nls.2026.100234">discover readable equations in data</a>, build <a href="https://doi.org/10.1007/s10710-025-09530-9">controllers you can read as formulas</a> and show <a href="https://doi.org/10.48550/arxiv.2605.05373">what a network's memory computes</a>.</p></div>
     </div>
   </div>
 </section>
@@ -176,16 +186,16 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
 <section class="band" id="research">
   <div class="wrap">
     <h2>Research</h2>
-    <p class="intro soft">Four themes, one view: robots, chips, generative models and neurons are all systems that change over time, and can be understood, learned and controlled as such.</p>
+    <p class="intro soft">Five themes, one view: robots, chips, generative models, brains and societies are all systems that change over time, and can be understood, learned and controlled as such.</p>
 
     <article class="theme">
       <div><svg id="f-phys" viewBox="0 0 460 190" role="img" aria-label="Simulated trajectories from many starting points that all converge to one target"></svg><p class="cap">Control: from any starting point, the system reaches its target.</p></div>
       <div class="body">
-        <h3>Physical AI</h3>
-        <p>Physical AI is intelligence that senses, acts and learns in the real world, under the limits of physics: time, energy, noise and wear. We develop controllers that are dynamical systems themselves, learn in closed loop with a body and its surroundings, and can be understood after training.</p>
+        <h3>Physical AI and optimal control</h3>
+        <p>Physical AI is intelligence that senses, acts and learns in the real world, under the limits of physics: time, energy, noise and wear. Optimal control tells us what the best action would be. We develop controllers that learn to approach it, in closed loop with a body and its surroundings, even when they cannot see everything.</p>
         <ul class="papers">
           <li><a href="https://doi.org/10.48550/arxiv.2605.05373">Hidden states as value gradients: the Pontryagin structure of recurrent policies</a> <span>2026, preprint</span></li>
-          <li><a href="https://doi.org/10.1016/j.nls.2026.100234">Symbolic discovery of stochastic differential equations with genetic programming</a> <span>2026</span></li>
+          <li><a href="https://doi.org/10.1109/cdc57313.2025.11312001">Optimal control of probabilistic dynamics models via mean Hamiltonian minimization</a> <span>2025</span></li>
         </ul>
       </div>
     </article>
@@ -222,6 +232,18 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
         <ul class="papers">
           <li><a href="https://doi.org/10.3389/fncom.2025.1677930">Universal differential equations as a unifying modeling language for neuroscience</a> <span>2025</span></li>
           <li><a href="https://doi.org/10.64898/2026.08.18.745511">Brain alignment in deep neural networks emerges early and independently of object classification</a> <span>2026, preprint</span></li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="theme">
+      <div><svg id="f-soc" viewBox="0 0 460 190" role="img" aria-label="Simulated paths of agents that start in random directions and end up moving together"></svg><p class="cap">Agents that follow their neighbours begin to move as one.</p></div>
+      <div class="body">
+        <h3>Multi-agent systems, people and society</h3>
+        <p>Swarms, patients and societies are dynamical systems too. We simulate how groups flock together, divide roles or exhaust what they share, and model how a patient's health develops over time. The aim is to understand change before trying to steer it.</p>
+        <ul class="papers">
+          <li><a href="https://doi.org/10.1162/isal.a.980">Role differentiation in a coupled resource ecology under multi-level selection</a> <span>2026</span></li>
+          <li><a href="https://doi.org/10.1016/j.jbi.2026.105043">Generative modeling of clinical time series via latent stochastic differential equations</a> <span>2026</span></li>
         </ul>
       </div>
     </article>
@@ -268,6 +290,13 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
 
 <section class="band join" id="join">
   <div class="wrap">
+    <div class="lead-by">
+      <img src="marcel.jpg" alt="Marcel van Gerven" width="400" height="400" loading="lazy">
+      <div>
+        <h2>Who leads the lab</h2>
+        <p>Marcel van Gerven is professor at Radboud University and principal investigator at the Donders Institute. He directs the ELLIS unit Nijmegen, part of a European network for excellence in AI, and the ICAI lab for semiconductor manufacturing. <a href="https://www.ru.nl/en/people/gerven-m-van">Read his profile</a></p>
+      </div>
+    </div>
     <h2>Work with us</h2>
     <div><h3>Students</h3><p>We supervise thesis projects and internships for students in the Artificial Intelligence programmes at Radboud University.</p></div>
     <div><h3>Researchers</h3><p>PhD and postdoc positions are announced on the <a href="https://www.ru.nl/en/working-at/job-opportunities">Radboud University vacancies page</a>. Please apply there: we cannot respond to open applications.</p></div>
@@ -429,6 +458,14 @@ function figures() {
     const p = []; let ref = f(0), s = '';
     for (let x = 0; x <= 460; x++) { const y = f(x); p.push([x, 72 - 56 * y]); if (Math.abs(y - ref) > 0.13) { const up = y > ref; ref = y; s += `<line x1="${x}" x2="${x}" y1="162" y2="${up ? 142 : 182}" stroke="var(--${up ? 'blue' : 'orange'})" stroke-width="2.6" stroke-linecap="round"/>`; } }
     $('f-chip').innerHTML = line(p, 'field', 2.6) + '<line x1="0" x2="460" y1="162" y2="162" stroke="var(--grid)" stroke-width="1.5"/>' + s;
+  }
+  { // agents that turn towards the mean heading of their neighbours
+    const A = Array.from({ length: 34 }, () => ({ x: 15 + 190 * rnd(), y: 20 + 150 * rnd(), h: 3.6 * (rnd() - 0.5), p: [] }));
+    for (let t = 0; t < 330; t++) {
+      const turn = A.map(a => { let c = 0, d = 0; for (const b of A) if ((a.x - b.x) ** 2 + (a.y - b.y) ** 2 < 55 ** 2) { c += Math.cos(b.h); d += Math.sin(b.h); } return Math.sin(Math.atan2(d, c) - a.h); });
+      A.forEach((a, k) => { a.h += 0.022 * turn[k] + 0.012 * gs() - 0.00004 * (a.y - 95) * Math.cos(a.h); a.x += 0.75 * Math.cos(a.h); a.y += 0.75 * Math.sin(a.h); if (t % 6 === 0) a.p.push([a.x, a.y]); });
+    }
+    $('f-soc').innerHTML = A.map(a => line(a.p, 'blue', 1.5, 0.45) + `<circle cx="${a.x.toFixed(1)}" cy="${a.y.toFixed(1)}" r="4" fill="var(--orange)"/>`).join('');
   }
 }
 
