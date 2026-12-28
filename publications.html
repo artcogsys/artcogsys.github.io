@@ -57,11 +57,6 @@ button.main { background: var(--ink); color: var(--bg); }
 figcaption { margin-top: 12px; font-size: 15px; line-height: 1.5; color: var(--muted); max-width: 60ch; }
 
 .band { padding-block: clamp(48px, 6vw, 88px); }
-.idea { background: var(--box); }
-.idea .wrap { display: grid; gap: 28px 64px; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
-.idea h2 { grid-column: 1 / -1; max-width: 22em; }
-.idea p { max-width: 56ch; }
-.idea strong { display: block; font-size: 20px; margin-bottom: 6px; }
 
 .intro { max-width: 60ch; margin-top: 14px; }
 .theme { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 24px clamp(28px, 5vw, 72px); padding-block: clamp(32px, 4vw, 52px); border-top: 1px solid var(--grid); align-items: center; }
@@ -77,6 +72,7 @@ ul { margin: 0; padding: 0; list-style: none; }
 .path { background: var(--deep); color: var(--on-deep); }
 .path .soft { color: var(--on-deep-soft); }
 .path a { color: var(--on-deep); }
+.path .lead { font-size: clamp(18px, 1.6vw, 22px); line-height: 1.45; max-width: 56ch; margin-top: 16px; }
 .steps { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0; margin-top: 40px; }
 .steps li { position: relative; padding: 30px 24px 0 0; border-top: 2px solid var(--on-deep-soft); }
 .steps li::before { content: ""; position: absolute; top: -8px; left: 0; width: 14px; height: 14px; border-radius: 50%; background: var(--on-deep-soft); }
@@ -93,10 +89,13 @@ ul { margin: 0; padding: 0; list-style: none; }
 nav a[aria-current] { font-weight: 650; }
 .uses p { font-size: 16px; }
 
-.green .wrap { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 24px clamp(28px, 5vw, 72px); }
-.green .big { font-size: clamp(56px, 8vw, 104px); font-weight: 700; line-height: 1; letter-spacing: -0.03em; color: var(--aqua); }
-.green .txt { display: grid; gap: 14px; align-content: start; }
-.green .txt p { max-width: 62ch; }
+.mission { background: var(--box); }
+.mission .wrap { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 24px clamp(28px, 5vw, 72px); }
+.mission .big { font-size: clamp(56px, 8vw, 104px); font-weight: 700; line-height: 1; letter-spacing: -0.03em; color: var(--aqua); }
+.mission .txt { display: grid; gap: 14px; align-content: start; }
+.mission .txt p { max-width: 62ch; }
+.mission h3 { margin-top: 14px; }
+.mission .lead { font-size: clamp(20px, 1.9vw, 26px); line-height: 1.4; }
 
 .join { background: var(--box); }
 .join .wrap { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px 48px; }
@@ -107,7 +106,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
 .follow { display: flex; gap: 20px; }
 
 @media (max-width: 860px) {
-  .hero .wrap, .idea .wrap, .theme, .green .wrap, .join .wrap, .uses, .tools-list { grid-template-columns: minmax(0, 1fr); }
+  .hero .wrap, .theme, .mission .wrap, .join .wrap, .uses, .tools-list { grid-template-columns: minmax(0, 1fr); }
   .theme svg { max-width: 460px; }
   .steps { grid-template-columns: minmax(0, 1fr); border-left: 2px solid var(--on-deep-soft); margin-left: 7px; }
   .steps li { border-top: 0; padding: 0 0 28px 26px; }

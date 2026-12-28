@@ -65,11 +65,6 @@ button.main { background: var(--ink); color: var(--bg); }
 figcaption { margin-top: 12px; font-size: 15px; line-height: 1.5; color: var(--muted); max-width: 60ch; }
 
 .band { padding-block: clamp(48px, 6vw, 88px); }
-.idea { background: var(--box); }
-.idea .wrap { display: grid; gap: 28px 64px; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
-.idea h2 { grid-column: 1 / -1; max-width: 22em; }
-.idea p { max-width: 56ch; }
-.idea strong { display: block; font-size: 20px; margin-bottom: 6px; }
 
 .intro { max-width: 60ch; margin-top: 14px; }
 .theme { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 24px clamp(28px, 5vw, 72px); padding-block: clamp(32px, 4vw, 52px); border-top: 1px solid var(--grid); align-items: center; }
@@ -85,6 +80,7 @@ ul { margin: 0; padding: 0; list-style: none; }
 .path { background: var(--deep); color: var(--on-deep); }
 .path .soft { color: var(--on-deep-soft); }
 .path a { color: var(--on-deep); }
+.path .lead { font-size: clamp(18px, 1.6vw, 22px); line-height: 1.45; max-width: 56ch; margin-top: 16px; }
 .steps { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0; margin-top: 40px; }
 .steps li { position: relative; padding: 30px 24px 0 0; border-top: 2px solid var(--on-deep-soft); }
 .steps li::before { content: ""; position: absolute; top: -8px; left: 0; width: 14px; height: 14px; border-radius: 50%; background: var(--on-deep-soft); }
@@ -101,10 +97,13 @@ ul { margin: 0; padding: 0; list-style: none; }
 nav a[aria-current] { font-weight: 650; }
 .uses p { font-size: 16px; }
 
-.green .wrap { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 24px clamp(28px, 5vw, 72px); }
-.green .big { font-size: clamp(56px, 8vw, 104px); font-weight: 700; line-height: 1; letter-spacing: -0.03em; color: var(--aqua); }
-.green .txt { display: grid; gap: 14px; align-content: start; }
-.green .txt p { max-width: 62ch; }
+.mission { background: var(--box); }
+.mission .wrap { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 24px clamp(28px, 5vw, 72px); }
+.mission .big { font-size: clamp(56px, 8vw, 104px); font-weight: 700; line-height: 1; letter-spacing: -0.03em; color: var(--aqua); }
+.mission .txt { display: grid; gap: 14px; align-content: start; }
+.mission .txt p { max-width: 62ch; }
+.mission h3 { margin-top: 14px; }
+.mission .lead { font-size: clamp(20px, 1.9vw, 26px); line-height: 1.4; }
 
 .join { background: var(--box); }
 .join .wrap { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px 48px; }
@@ -115,7 +114,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
 .follow { display: flex; gap: 20px; }
 
 @media (max-width: 860px) {
-  .hero .wrap, .idea .wrap, .theme, .green .wrap, .join .wrap, .uses, .tools-list { grid-template-columns: minmax(0, 1fr); }
+  .hero .wrap, .theme, .mission .wrap, .join .wrap, .uses, .tools-list { grid-template-columns: minmax(0, 1fr); }
   .theme svg { max-width: 460px; }
   .steps { grid-template-columns: minmax(0, 1fr); border-left: 2px solid var(--on-deep-soft); margin-left: 7px; }
   .steps li { border-top: 0; padding: 0 0 28px 26px; }
@@ -156,16 +155,21 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
         <button class="main" id="push" type="button">Push the pendulum</button>
         <button id="pause" type="button">Pause</button>
       </div>
-      <figcaption>Live simulation: 48 noisy neurons, wired by hand, sense a pendulum and keep it upright. Below, the same loop as a flow: wherever you push it, the dynamics lead back to balance.</figcaption>
+      <figcaption>Live simulation: 48 noisy neurons, wired by hand, sense a pendulum and keep it upright. Below, the same loop as a flow: wherever you push it, the dynamics lead back to balance. This is physical AI in miniature.</figcaption>
     </figure>
   </div>
 </section>
 
-<section class="band idea">
+<section class="band mission" id="mission">
   <div class="wrap">
-    <h2>Natural and artificial intelligence, studied with the same mathematics</h2>
-    <p><strong>From brains to machines</strong>Brains learn continuously, from little data, with noisy and slow components. We turn the principles behind this into learning algorithms and hardware for AI.</p>
-    <p><strong>From machines to brains</strong>AI models that see, hear and act are testable theories of the brain. We compare them with neural recordings, and use them to help restore lost function.</p>
+    <div><p class="big">20 watts</p><p class="soft">is roughly what a human brain runs on.</p></div>
+    <div class="txt">
+      <h2>Our mission</h2>
+      <p class="lead">Brains learn, adapt and act on remarkably little energy. We want to uncover the principles that make this possible, and use them to build AI that works in the real world, sustainably and for people's benefit.</p>
+      <p>Today's AI needs far more energy than the brain does. We treat that gap as a scientific question, and it runs through all our work: from how neurons compute, to algorithms that learn faster, to hardware that computes only when something happens.</p>
+      <h3>Our approach</h3>
+      <p>We study intelligence as a natural phenomenon, the way physicists study matter. We describe brains, machines and their surroundings as dynamical systems, derive what they should do, and test it in experiments, simulations and hardware.</p>
+    </div>
   </div>
 </section>
 
@@ -178,7 +182,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
       <div><svg id="f-phys" viewBox="0 0 460 190" role="img" aria-label="Simulated trajectories from many starting points that all converge to one target"></svg><p class="cap">Control: from any starting point, the system reaches its target.</p></div>
       <div class="body">
         <h3>Physical AI</h3>
-        <p>Intelligence has to work in a world that pushes back. We develop controllers that are dynamical systems themselves, learn in closed loop with a body and its surroundings, and can be understood after training.</p>
+        <p>Physical AI is intelligence that senses, acts and learns in the real world, under the limits of physics: time, energy, noise and wear. We develop controllers that are dynamical systems themselves, learn in closed loop with a body and its surroundings, and can be understood after training.</p>
         <ul class="papers">
           <li><a href="https://doi.org/10.48550/arxiv.2605.05373">Hidden states as value gradients: the Pontryagin structure of recurrent policies</a> <span>2026, preprint</span></li>
           <li><a href="https://doi.org/10.1016/j.nls.2026.100234">Symbolic discovery of stochastic differential equations with genetic programming</a> <span>2026</span></li>
@@ -202,9 +206,9 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
       <div><svg id="f-gen" viewBox="0 0 460 190" role="img" aria-label="Simulated random paths that start as noise and split into two groups"></svg><p class="cap">Noise becomes structure: random paths settle into two patterns.</p></div>
       <div class="body">
         <h3>Generative AI and foundation models</h3>
-        <p>Generative models turn noise into images, sounds and predictions by following a learned flow. We study why this works and build general-purpose models of sound and of signals that unfold over time.</p>
+        <p>Generative models turn noise into images, sounds and predictions by following a learned flow. We use them to forecast how signals unfold over time, including how uncertain the forecast is, and build general-purpose models of sound.</p>
         <ul class="papers">
-          <li><a href="https://doi.org/10.48550/arxiv.2305.19693">Spontaneous symmetry breaking in generative diffusion models</a> <span>NeurIPS 2023</span></li>
+          <li><a href="https://doi.org/10.48550/arxiv.2503.10375">Probabilistic forecasting via autoregressive flow matching</a> <span>2025, preprint</span></li>
           <li><a href="https://doi.org/10.48550/arxiv.2611.09275">AudioSphere: towards self-supervised spatial audio representation models</a> <span>2026, preprint</span></li>
         </ul>
       </div>
@@ -227,11 +231,12 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
 <section class="band path" id="applications">
   <div class="wrap">
     <h2>From theory to applications</h2>
+    <p class="lead">One idea, followed all the way: the brain seems to keep its signals from repeating each other. What if a machine did the same?</p>
     <ol class="steps" style="padding:0;list-style:none">
-      <li><h3>Theory</h3><p>Dynamical systems, control and probability explain what an intelligent system has to solve.</p></li>
-      <li><h3>Algorithms</h3><p>Learning rules and models that find good solutions from data and experience.</p></li>
-      <li><h3>Embedded systems</h3><p>The same solutions on low-power chips, running in real time.</p></li>
-      <li><h3>Applications</h3><p>Tested where it counts: in chip technology, robotics and health.</p></li>
+      <li><h3>Theory</h3><p>Once its signals no longer overlap, the connections in a network can learn from the activity around them. <a href="https://doi.org/10.48550/arxiv.2203.13203">Read the paper</a></p></li>
+      <li><h3>Algorithm</h3><p>Built into standard deep learning, the same idea made training several deep networks more than twice as fast. <a href="https://doi.org/10.48550/arxiv.2405.02385">Read the preprint</a></p></li>
+      <li><h3>Hardware</h3><p>On a reconfigurable chip, it is up to 1,587 times more energy-efficient than on a standard processor. <a href="https://doi.org/10.1109/asap71856.2026.00029">Read the paper</a></p></li>
+      <li><h3>Application</h3><p>It spots anomalies in data as they arrive, more consistently than existing methods on standard benchmarks. <a href="https://doi.org/10.48550/arxiv.2507.07559">Read the preprint</a></p></li>
     </ol>
     <h3 class="group">Physical AI in practice</h3>
     <div class="uses">
@@ -258,17 +263,6 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
       <li><h3><a href="https://github.com/elgazzarr/afm">AFM</a></h3><p>Forecasts time series with their uncertainty, using autoregressive flow matching.</p><p class="soft">Python, JAX. By Ahmed El-Gazzar.</p></li>
     </ul>
     <p class="intro">Learning about physical AI? <a href="https://marcelvangerven.github.io/physical-ai/">Follow our step-by-step tutorials</a>, from a simulated pendulum to a controller on an emulated chip.</p>
-  </div>
-</section>
-
-<section class="band green" id="sustainability">
-  <div class="wrap">
-    <div><p class="big">20 watts</p><p class="soft">is roughly what a human brain runs on.</p></div>
-    <div class="txt">
-      <h2>Sustainable by design</h2>
-      <p>Today's AI needs far more energy than the brain does. We see that gap as a scientific question: which principles let a brain do so much with so little, and how can machines use them?</p>
-      <p>That is why efficiency runs through all our themes, from smaller models and faster learning to hardware that computes only when something happens.</p>
-    </div>
   </div>
 </section>
 
