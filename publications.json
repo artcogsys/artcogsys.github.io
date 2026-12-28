@@ -1,0 +1,4279 @@
+[
+ {
+  "title": "FPGAI: Executable Tensor Contracts for Architecture-Aware FPGA Compilation, Separating Source Conformance from Hardware Realization",
+  "year": 2026,
+  "date": "2026-12-08",
+  "url": "https://doi.org/10.48550/arxiv.2612.13340",
+  "venue": "arXiv",
+  "preprint": true,
+  "authors": [
+   "Umut Can Altın",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "Neurotechnologies for closed-loop cortical visual neuroprostheses",
+  "year": 2026,
+  "date": "2026-12-07",
+  "url": "https://doi.org/10.1088/1741-2552/aecafa",
+  "venue": "Journal of Neural Engineering",
+  "preprint": false,
+  "authors": [
+   "Leili Soo",
+   "Feng Wang",
+   "Bogdan Raducanu",
+   "Pauline Schreurs",
+   "Niklas Hahn",
+   "Cristina Soto‐Sánchez",
+   "Bert Monna",
+   "Carolina Mora López",
+   "Maria Asplund",
+   "Patrick Ruther",
+   "Marcel A. J. van Gerven",
+   "Eduardo Fernández",
+   "Pieter R. Roelfsema",
+   "Shih-Chii Liu"
+  ]
+ },
+ {
+  "title": "AudioSphere: Towards Self-Supervised Spatial Audio Representation Models",
+  "year": 2026,
+  "date": "2026-11-06",
+  "url": "https://doi.org/10.48550/arxiv.2611.09275",
+  "venue": "arXiv",
+  "preprint": true,
+  "authors": [
+   "Goksenin Yuksel",
+   "Marcel A. J. van Gerven",
+   "Kiki van der Heijden"
+  ]
+ },
+ {
+  "title": "An Educated Guess: Deriving Statistically Aligned Gradient Estimates for Zeroth-Order Optimisation",
+  "year": 2026,
+  "date": "2026-11-05",
+  "url": "https://doi.org/10.48550/arxiv.2611.08712",
+  "venue": "arXiv",
+  "preprint": true,
+  "authors": [
+   "Justus Huebotter",
+   "Serge Thill",
+   "Marcel A. J. van Gerven",
+   "Nasir Ahmad"
+  ]
+ },
+ {
+  "title": "Charge-Balanced Control of Linear Systems: Controllability, Stabilizability, and Periodic Regulation",
+  "year": 2026,
+  "date": "2026-11-01",
+  "url": "https://doi.org/10.48550/arxiv.2611.02288",
+  "venue": "arXiv",
+  "preprint": true,
+  "authors": [
+   "Jie Ruan",
+   "Zonglin Liu",
+   "Olaf Stursberg",
+   "Yuan Fan",
+   "Marcel A. J. van Gerven",
+   "Yuzhen Qin"
+  ]
+ },
+ {
+  "title": "Symbolic discovery of stochastic differential equations with genetic programming",
+  "year": 2026,
+  "date": "2026-10-30",
+  "url": "https://doi.org/10.1016/j.nls.2026.100234",
+  "venue": "Nonlinear Science",
+  "preprint": false,
+  "authors": [
+   "Sigur de Vries",
+   "Sander Wessel Keemink",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "Spike-Driven Neighborhood Attention for Vision Transformers",
+  "year": 2026,
+  "date": "2026-10-15",
+  "url": "https://doi.org/10.3390/e28101130",
+  "venue": "Entropy",
+  "preprint": false,
+  "authors": [
+   "Marzieh Varposhti",
+   "Mahyar Shahsavari",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "Tuning Agent-Based Predator-Prey Models Toward Lotka-Volterra Dynamics",
+  "year": 2026,
+  "date": "2026-10-01",
+  "url": "https://doi.org/10.1007/978-3-032-39953-3_7",
+  "venue": "Lecture Notes in Computer Science",
+  "preprint": false,
+  "authors": [
+   "Corinna Mandl",
+   "Siddharth Chaturvedi",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "When Does Unsupervised Learning Succeed or Fail? A PoS Perspective on Reconstruction-Based Anomaly Detection",
+  "year": 2026,
+  "date": "2026-09-23",
+  "url": "https://doi.org/10.48550/arxiv.2609.28832",
+  "venue": "arXiv",
+  "preprint": true,
+  "authors": [
+   "Mehmet Yamaç",
+   "Yağmur MUŞTU",
+   "Muhammad Numan Yousaf",
+   "Lei Xu",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "Bearings: Self-Supervised Soundfield Embeddings from First-Order Ambisonics",
+  "year": 2026,
+  "date": "2026-09-19",
+  "url": "https://doi.org/10.48550/arxiv.2609.23152",
+  "venue": "arXiv",
+  "preprint": true,
+  "authors": [
+   "Goksenin Yuksel",
+   "Marcel A. J. van Gerven",
+   "Kiki van der Heijden"
+  ]
+ },
+ {
+  "title": "EquiSELD: Efficient training of equivariant sound event localization and detection networks",
+  "year": 2026,
+  "date": "2026-09-19",
+  "url": "https://doi.org/10.48550/arxiv.2609.23156",
+  "venue": "arXiv",
+  "preprint": true,
+  "authors": [
+   "Goksenin Yuksel",
+   "Marcel A. J. van Gerven",
+   "Kiki van der Heijden"
+  ]
+ },
+ {
+  "title": "Node perturbation can effectively train multi-layer neural networks",
+  "year": 2026,
+  "date": "2026-09-01",
+  "url": "https://doi.org/10.1088/2634-4386/ae9be4",
+  "venue": "Neuromorphic Computing and Engineering",
+  "preprint": false,
+  "authors": [
+   "Sander Dalm",
+   "Marcel A. J. van Gerven",
+   "Nasir Ahmad"
+  ]
+ },
+ {
+  "title": "ADAD: An Energy-Efficient Hardware Solution for Real-Time Anomaly Detection Using Extended Decorrelation-Based Method",
+  "year": 2026,
+  "date": "2026-09-01",
+  "url": "https://doi.org/10.1109/asap71856.2026.00029",
+  "venue": "IEEE International Conference on Application-specific Systems, Architectures and Processors (ASAP)",
+  "preprint": false,
+  "authors": [
+   "Amirhossein Sadough",
+   "Mahyar Shahsavari",
+   "Mark Wijtvliet",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "Brain alignment in deep neural networks emerges early and independently of object classification",
+  "year": 2026,
+  "date": "2026-08-23",
+  "url": "https://doi.org/10.64898/2026.08.18.745511",
+  "venue": "bioRxiv",
+  "preprint": true,
+  "authors": [
+   "H. Steven Scholte",
+   "Niklas Müller",
+   "Julio Smidi",
+   "Iris I. A. Groen",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "Role Differentiation in a Coupled Resource Ecology under Multi-Level Selection",
+  "year": 2026,
+  "date": "2026-08-17",
+  "url": "https://doi.org/10.1162/isal.a.980",
+  "venue": "Conference on Artificial Life (ALIFE)",
+  "preprint": false,
+  "authors": [
+   "Siddharth Chaturvedi",
+   "Ahmed El-Gazzar",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "Methodological choices influence machine learning performance for predicting intracranial hypertension in traumatic brain injury",
+  "year": 2026,
+  "date": "2026-08-13",
+  "url": "https://doi.org/10.1038/s41598-026-66115-x",
+  "venue": "Scientific Reports",
+  "preprint": false,
+  "authors": [
+   "C. R. van Kaam",
+   "Cornelia Hoedemaekers",
+   "Kim J.M. Bladder",
+   "Johannes G. van der Hoeven",
+   "Jeanette Tas",
+   "Marcel J H Aries",
+   "Tim Frenzel",
+   "Marcel A. J. van Gerven",
+   "Luca Ambrogioni",
+   "Audny Gabriele Wagner Anke",
+   "Ronny Beer",
+   "Bo‐Michael Bellander",
+   "András Büki",
+   "Giorgio Chevallard",
+   "Arturo Chieregato",
+   "Giuseppe Citerio",
+   "Endre Czeiter",
+   "Bart Depreitere",
+   "Shirin Kordasti Frisvold",
+   "Raimund Helbok",
+   "Stefan Jankowski",
+   "Daniel Kondziella",
+   "Lars‐Owe Koskinen",
+   "Geert Meyfroidt",
+   "Kirsten Moeller",
+   "David Nelson",
+   "Anna Piippo-Karjalainen",
+   "Andreea Rădoi",
+   "Arminas Ragauskas",
+   "Rahul Raj",
+   "Jonathan Rhodes",
+   "Saulius Ročka",
+   "Rolf Rossaint",
+   "Juan Sahuquillo",
+   "Oliver Werner Sakowitz",
+   "Ana Stevanovic",
+   "Nina Sundström",
+   "Riikka S. K. Takala",
+   "Tomas Tamošuitis",
+   "Olli S. Tenovuo",
+   "Peter Vajkoczy",
+   "Alessia Vargiolu",
+   "Rimantas Vilcinis",
+   "Stefan Wolf",
+   "Alexander Younsi"
+  ]
+ },
+ {
+  "title": "Emergence Of Internal State-Modulated Swarming In Multi-Agent Patch Foraging System",
+  "year": 2026,
+  "date": "2026-07-10",
+  "url": "https://doi.org/10.1145/3795095.3805114",
+  "venue": "Genetic and Evolutionary Computation Conference (GECCO)",
+  "preprint": false,
+  "authors": [
+   "Siddharth Chaturvedi",
+   "Ahmed El-Gazzar",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "Spiking neurons as predictive controllers of linear systems",
+  "year": 2026,
+  "date": "2026-07-09",
+  "url": "https://doi.org/10.1371/journal.pcbi.1014432",
+  "venue": "PLoS Computational Biology",
+  "preprint": false,
+  "authors": [
+   "Paolo Agliati",
+   "André Luiz Urbano",
+   "Pablo Lanillos",
+   "Nasir Ahmad",
+   "Marcel A. J. van Gerven",
+   "Sander Wessel Keemink"
+  ]
+ },
+ {
+  "title": "Noise-based reward-modulated learning",
+  "year": 2026,
+  "date": "2026-07-08",
+  "url": "https://doi.org/10.1088/2634-4386/ae7ea7",
+  "venue": "Neuromorphic Computing and Engineering",
+  "preprint": false,
+  "authors": [
+   "Jesús García Fernández",
+   "Nasir Ahmad",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "Decorrelation Speeds Up Vision Transformers",
+  "year": 2026,
+  "date": "2026-06-03",
+  "url": "https://doi.org/10.1007/978-3-032-26214-1_18",
+  "venue": "Lecture Notes in Networks and Systems",
+  "preprint": false,
+  "authors": [
+   "Kieran Carrigg",
+   "Rob Van Gastel",
+   "Melda Yeghaian",
+   "Sander Dalm",
+   "Faysal Boughorbel",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "Feasibility of Time-Domain DNN-Based Speech Enhancement on Embedded FPGA for Hearing Aids",
+  "year": 2026,
+  "date": "2026-06-02",
+  "url": "https://doi.org/10.48550/arxiv.2606.04221",
+  "venue": "arXiv",
+  "preprint": true,
+  "authors": [
+   "Feyisayo Olalere",
+   "Umut Altin",
+   "Kiki van der Heijden",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "Axiomatizing Neural Networks via Pursuit of Subspaces",
+  "year": 2026,
+  "date": "2026-05-19",
+  "url": "https://doi.org/10.48550/arxiv.2605.20534",
+  "venue": "arXiv",
+  "preprint": true,
+  "authors": [
+   "Mehmet Yamaç",
+   "Mert Duman",
+   "Ugur Akpinar",
+   "Felix Rojas Casadiego",
+   "Serkan Kiranyaz",
+   "Marcel A. J. van Gerven",
+   "Moncef Gabbouj"
+  ]
+ },
+ {
+  "title": "Evolving Layer-Specific Scalar Functions for Hardware-Aware Transformer Adaptation",
+  "year": 2026,
+  "date": "2026-05-13",
+  "url": "https://doi.org/10.48550/arxiv.2605.14047",
+  "venue": "arXiv",
+  "preprint": true,
+  "authors": [
+   "Kieran Carrigg",
+   "Sigur de Vries",
+   "Amirhossein Sadough",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "Hidden States as Value Gradients: The Pontryagin Structure of Recurrent Policies",
+  "year": 2026,
+  "date": "2026-05-06",
+  "url": "https://doi.org/10.48550/arxiv.2605.05373",
+  "venue": "arXiv",
+  "preprint": true,
+  "authors": [
+   "David Leeftink",
+   "Max Hinne",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "Spiking neural networks for continuous control via end-to-end model-based learning",
+  "year": 2026,
+  "date": "2026-04-17",
+  "url": "https://doi.org/10.1088/2634-4386/ae5554",
+  "venue": "Neuromorphic Computing and Engineering",
+  "preprint": false,
+  "authors": [
+   "Justus Huebotter",
+   "Pablo Lanillos",
+   "Marcel A. J. van Gerven",
+   "Serge Thill"
+  ]
+ },
+ {
+  "title": "Generative modeling of clinical time series via latent stochastic differential equations",
+  "year": 2026,
+  "date": "2026-04-17",
+  "url": "https://doi.org/10.1016/j.jbi.2026.105043",
+  "venue": "Journal of Biomedical Informatics",
+  "preprint": false,
+  "authors": [
+   "Muhammad Aslanimoghanloo",
+   "Ahmed El-Gazzar",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "Probabilistic Prediction of Neural Dynamics via Autoregressive Flow Matching",
+  "year": 2026,
+  "date": "2026-04-13",
+  "url": "https://doi.org/10.48550/arxiv.2604.11178",
+  "venue": "arXiv",
+  "preprint": true,
+  "authors": [
+   "Nicole Rogalla",
+   "Yuzhen Qin",
+   "Mario Senden",
+   "Ahmed El-Gazzar",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "Automated discovery of laser dicing processes with Bayesian optimization for semiconductor manufacturing",
+  "year": 2026,
+  "date": "2026-03-28",
+  "url": "https://doi.org/10.1016/j.conengprac.2026.106941",
+  "venue": "Control Engineering Practice",
+  "preprint": false,
+  "authors": [
+   "David Leeftink",
+   "Roman Doll",
+   "Heleen Visserman",
+   "Marco Post",
+   "Faysal Boughorbel",
+   "Max Hinne",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "Dynamical systems foundations for neuromorphic intelligence",
+  "year": 2026,
+  "date": "2026-03-01",
+  "url": "https://doi.org/10.1088/2634-4386/ae5380",
+  "venue": "Neuromorphic Computing and Engineering",
+  "preprint": false,
+  "authors": [
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "Discovering continuous-time memory-based symbolic policies using genetic programming",
+  "year": 2026,
+  "date": "2026-01-26",
+  "url": "https://doi.org/10.1007/s10710-025-09530-9",
+  "venue": "Genetic Programming and Evolvable Machines",
+  "preprint": false,
+  "authors": [
+   "Sigur de Vries",
+   "Sander Wessel Keemink",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "WavJEPA: Joint-Embedding Predictive Learning of General-Purpose Audio Representations From Raw Waveforms",
+  "year": 2026,
+  "date": "2026-01-01",
+  "url": "https://doi.org/10.1109/taslpro.2026.3765830",
+  "venue": "IEEE Transactions on Audio Speech and Language Processing",
+  "preprint": false,
+  "authors": [
+   "Goksenin Yuksel",
+   "Pierre Guetschel",
+   "Michael Tangermann",
+   "Marcel A. J. van Gerven",
+   "Kiki van der Heijden"
+  ]
+ },
+ {
+  "title": "Leveraging spatial cues from cochlear implant microphones to efficiently enhance speech separation in naturalistic listening scenes",
+  "year": 2025,
+  "date": "2025-12-15",
+  "url": "https://doi.org/10.1038/s41598-025-31999-8",
+  "venue": "Scientific Reports",
+  "preprint": false,
+  "authors": [
+   "Feyisayo Olalere",
+   "Kiki van der Heijden",
+   "Hendrik Christiaan Stronks",
+   "Jeroen Johannes Briaire",
+   "Johan H. M. Frijns",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "Optimal Control of Probabilistic Dynamics Models via Mean Hamiltonian Minimization",
+  "year": 2025,
+  "date": "2025-12-09",
+  "url": "https://doi.org/10.1109/cdc57313.2025.11312001",
+  "venue": "IEEE Conference on Decision and Control (CDC)",
+  "preprint": false,
+  "authors": [
+   "David Leeftink",
+   "Çağatay Yıldız",
+   "Steffen Ridderbusch",
+   "Max Hinne",
+   "M. H. J. C. van Gerven"
+  ]
+ },
+ {
+  "title": "Machine learning-based treatment outcome prediction in head and neck cancer using integrated noninvasive diagnostics",
+  "year": 2025,
+  "date": "2025-12-08",
+  "url": "https://doi.org/10.1007/s11548-025-03539-2",
+  "venue": "International Journal of Computer Assisted Radiology and Surgery",
+  "preprint": false,
+  "authors": [
+   "Melda Yeghaian",
+   "Stefano Trebeschi",
+   "Marina Herrero-Huertas",
+   "Francisco Javier Mendoza Ferradas",
+   "Paula Bos",
+   "Maarten J. A. van Alphen",
+   "Marcel A. J. van Gerven",
+   "Regina G. H. Beets‐Tan",
+   "Zuhir Bodalal",
+   "Lilly‐Ann van der Velden"
+  ]
+ },
+ {
+  "title": "Control of Discrete-Time Linear Systems with Charge-Balanced Inputs",
+  "year": 2025,
+  "date": "2025-12-08",
+  "url": "https://doi.org/10.48550/arxiv.2512.07506",
+  "venue": "arXiv",
+  "preprint": true,
+  "authors": [
+   "Yuzhen Qin",
+   "Zonglin Liu",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "Universal differential equations as a unifying modeling language for neuroscience",
+  "year": 2025,
+  "date": "2025-10-30",
+  "url": "https://doi.org/10.3389/fncom.2025.1677930",
+  "venue": "Frontiers in Computational Neuroscience",
+  "preprint": false,
+  "authors": [
+   "Ahmed El-Gazzar",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "A Unified Perspective on Optimization in Machine Learning and Neuroscience: From Gradient Descent to Neural Adaptation",
+  "year": 2025,
+  "date": "2025-10-21",
+  "url": "https://doi.org/10.48550/arxiv.2510.18812",
+  "venue": "arXiv",
+  "preprint": true,
+  "authors": [
+   "Jesús García Fernández",
+   "Nasir Ahmad",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "ELVSR: An efficient and lightweight convolutional neural network for FPGA-based FHD to UHD video super-resolution",
+  "year": 2025,
+  "date": "2025-10-17",
+  "url": "https://doi.org/10.1016/j.array.2025.100542",
+  "venue": "Array",
+  "preprint": false,
+  "authors": [
+   "Amirhossein Sadough",
+   "Mahyar Shahsavari",
+   "Mark Wijtvliet",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "Vibrational Control of Complex Networks",
+  "year": 2025,
+  "date": "2025-10-07",
+  "url": "https://doi.org/10.1109/tcns.2025.3618972",
+  "venue": "IEEE Transactions on Control of Network Systems",
+  "preprint": false,
+  "authors": [
+   "Yuzhen Qin",
+   "Fabio Pasqualetti",
+   "Danielle S. Bassett",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "Bayesian optimization of cortical neuroprosthetic vision using perceptual feedback",
+  "year": 2025,
+  "date": "2025-07-24",
+  "url": "https://doi.org/10.1088/1741-2552/adeae9",
+  "venue": "Journal of Neural Engineering",
+  "preprint": false,
+  "authors": [
+   "Burcu Küçükoğlu",
+   "Leili Soo",
+   "David Leeftink",
+   "Fabrizio Grani",
+   "Cristina Soto‐Sánchez",
+   "Umut Güçlü",
+   "Marcel A. J. van Gerven",
+   "Eduardo Fernández"
+  ]
+ },
+ {
+  "title": "End-to-end learning of safe stimulation parameters for cortical neuroprosthetic vision",
+  "year": 2025,
+  "date": "2025-07-22",
+  "url": "https://doi.org/10.1088/1741-2552/ade918",
+  "venue": "Journal of Neural Engineering",
+  "preprint": false,
+  "authors": [
+   "Burcu Küçükoğlu",
+   "Bodo Rueckauer",
+   "Jaap de Ruyter van Steveninck",
+   "Maureen van der Grinten",
+   "Yağmur Güçlütürk",
+   "Pieter R. Roelfsema",
+   "Umut Güçlü",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "Kozax: Flexible and Scalable Genetic Programming in JAX",
+  "year": 2025,
+  "date": "2025-07-14",
+  "url": "https://doi.org/10.1145/3712255.3726681",
+  "venue": "Genetic and Evolutionary Computation Conference Companion (GECCO Companion)",
+  "preprint": false,
+  "authors": [
+   "Sigur de Vries",
+   "Sander Wessel Keemink",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "Real-Time Decorrelation-Based Anomaly Detection for Multivariate Time Series",
+  "year": 2025,
+  "date": "2025-07-10",
+  "url": "https://doi.org/10.48550/arxiv.2507.07559",
+  "venue": "arXiv",
+  "preprint": true,
+  "authors": [
+   "Amirhossein Sadough",
+   "Mahyar Shahsavari",
+   "Mark Wijtvliet",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "Modeling and Detection of Critical Slowing Down in Epileptic Dynamics",
+  "year": 2025,
+  "date": "2025-06-24",
+  "url": "https://doi.org/10.23919/ecc65951.2025.11186902",
+  "venue": "European Control Conference (ECC)",
+  "preprint": false,
+  "authors": [
+   "Yuzhen Qin",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "GRAM: Spatial general-purpose audio representation models for real-world applications",
+  "year": 2025,
+  "date": "2025-06-01",
+  "url": "https://doi.org/10.48550/arxiv.2506.00934",
+  "venue": "arXiv",
+  "preprint": true,
+  "authors": [
+   "Goksenin Yuksel",
+   "Marcel A. J. van Gerven",
+   "Kiki van der Heijden"
+  ]
+ },
+ {
+  "title": "Multimodal integration of longitudinal noninvasive diagnostics for survival prediction in immunotherapy using deep learning",
+  "year": 2025,
+  "date": "2025-05-26",
+  "url": "https://doi.org/10.1093/jamia/ocaf074",
+  "venue": "Journal of the American Medical Informatics Association",
+  "preprint": false,
+  "authors": [
+   "Melda Yeghaian",
+   "Zuhir Bodalal",
+   "Daan van den Broek",
+   "John B.A.G. Haanen",
+   "Regina G. H. Beets‐Tan",
+   "Stefano Trebeschi",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "Noise-based local learning using stochastic magnetic tunnel junctions",
+  "year": 2025,
+  "date": "2025-05-13",
+  "url": "https://doi.org/10.1103/physrevapplied.23.054035",
+  "venue": "Physical Review Applied",
+  "preprint": false,
+  "authors": [
+   "Kees Koenders",
+   "Leo Schnitzspan",
+   "Fabian Kammerbauer",
+   "Sinan Shu",
+   "Gerhard Jakob",
+   "Mathias Kläui",
+   "Johan H. Mentink",
+   "Nasir Ahmad",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "Point-SPV: end-to-end enhancement of object recognition in simulated prosthetic vision using synthetic viewing points",
+  "year": 2025,
+  "date": "2025-03-24",
+  "url": "https://doi.org/10.3389/fnhum.2025.1549698",
+  "venue": "Frontiers in Human Neuroscience",
+  "preprint": false,
+  "authors": [
+   "Ashkan Nejad",
+   "Burcu Küçükoğlu",
+   "Jaap de Ruyter van Steveninck",
+   "Sandra Bedrossian",
+   "Joost Heutink",
+   "Gera A. de Haan",
+   "Frans W. Cornelissen",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "Probabilistic Forecasting via Autoregressive Flow Matching",
+  "year": 2025,
+  "date": "2025-03-13",
+  "url": "https://doi.org/10.48550/arxiv.2503.10375",
+  "venue": "arXiv",
+  "preprint": true,
+  "authors": [
+   "Ahmed El-Gazzar",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "Decorrelated Soft Actor-Critic for Efficient Deep Reinforcement Learning",
+  "year": 2025,
+  "date": "2025-01-31",
+  "url": "https://doi.org/10.48550/arxiv.2501.19133",
+  "venue": "arXiv",
+  "preprint": true,
+  "authors": [
+   "Burcu Küçükoğlu",
+   "Sander Dalm",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "Neural encoding with affine feature response transforms",
+  "year": 2025,
+  "date": "2025-01-07",
+  "url": "https://doi.org/10.48550/arxiv.2501.03741",
+  "venue": "arXiv",
+  "preprint": true,
+  "authors": [
+   "Lynn Le",
+   "Nils Kimman",
+   "Thirza Dado",
+   "Katja Seeliger",
+   "Paolo Papale",
+   "Antonio Lozano",
+   "Pieter R. Roelfsema",
+   "Marcel A. J. van Gerven",
+   "Yağmur Güçlütürk",
+   "Umut Güçlü"
+  ]
+ },
+ {
+  "title": "Inverse receptive field attention for naturalistic image reconstruction from the brain",
+  "year": 2025,
+  "date": "2025-01-06",
+  "url": "https://doi.org/10.48550/arxiv.2501.03051",
+  "venue": "arXiv",
+  "preprint": true,
+  "authors": [
+   "Lynn Le",
+   "Thirza Dado",
+   "Katja Seeliger",
+   "Paolo Papale",
+   "Antonio Lozano",
+   "Pieter R. Roelfsema",
+   "Yağmur Güçlütürk",
+   "Marcel A. J. van Gerven",
+   "Umut Güçlü"
+  ]
+ },
+ {
+  "title": "Synchronization and Control in Bistable Oscillator Networks: Towards Epilepsy Regulation",
+  "year": 2025,
+  "date": "2025-01-01",
+  "url": "https://doi.org/10.1109/lcsys.2025.3582953",
+  "venue": "IEEE Control Systems Letters",
+  "preprint": false,
+  "authors": [
+   "Zonglin Liu",
+   "Yuzhen Qin",
+   "Marcel A. J. van Gerven",
+   "Olaf Stursberg"
+  ]
+ },
+ {
+  "title": "Ornstein–Uhlenbeck Adaptation as a Mechanism for Learning in Brains and Machines",
+  "year": 2024,
+  "date": "2024-12-22",
+  "url": "https://doi.org/10.3390/e26121125",
+  "venue": "Entropy",
+  "preprint": false,
+  "authors": [
+   "Jesús García Fernández",
+   "Nasir Ahmad",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "Analytical Characterization of Epileptic Dynamics in a Bistable System",
+  "year": 2024,
+  "date": "2024-12-16",
+  "url": "https://doi.org/10.1109/cdc56724.2024.10886408",
+  "venue": "IEEE Conference on Decision and Control (CDC)",
+  "preprint": false,
+  "authors": [
+   "Yuzhen Qin",
+   "Ahmed El-Gazzar",
+   "Danielle S. Bassett",
+   "Fabio Pasqualetti",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "Fractional Order Distributed Optimization",
+  "year": 2024,
+  "date": "2024-12-03",
+  "url": "https://doi.org/10.48550/arxiv.2412.02546",
+  "venue": "arXiv",
+  "preprint": true,
+  "authors": [
+   "Andrei Lixandru",
+   "Marcel A. J. van Gerven",
+   "Sérgio Pequito"
+  ]
+ },
+ {
+  "title": "A dynamical systems approach to optimal foraging",
+  "year": 2024,
+  "date": "2024-11-05",
+  "url": "https://doi.org/10.1371/journal.pcsy.0000018",
+  "venue": "PLOS Complex Systems",
+  "preprint": false,
+  "authors": [
+   "Siddharth Chaturvedi",
+   "Ahmed El-Gazzar",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "Trustworthy AI for semiconductor manufacturing",
+  "year": 2024,
+  "date": "2024-10-10",
+  "url": "https://doi.org/10.56367/oag-044-11685",
+  "venue": "Open Access Government",
+  "preprint": false,
+  "authors": [
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "Oscillations in an artificial neural network convert competing inputs into a temporal code",
+  "year": 2024,
+  "date": "2024-09-11",
+  "url": "https://doi.org/10.1371/journal.pcbi.1012429",
+  "venue": "PLoS Computational Biology",
+  "preprint": false,
+  "authors": [
+   "Katharina Duecker",
+   "Marco Idiart",
+   "Marcel A. J. van Gerven",
+   "Ole B. Jensen"
+  ]
+ },
+ {
+  "title": "Efficient Deep Reinforcement Learning with Predictive Processing Proximal Policy Optimization",
+  "year": 2024,
+  "date": "2024-09-04",
+  "url": "https://doi.org/10.51628/001c.123366",
+  "venue": "Neurons, Behavior, Data analysis, and Theory",
+  "preprint": false,
+  "authors": [
+   "Burcu Küçükoğlu",
+   "Walraaf Borkent",
+   "Bodo Rueckauer",
+   "Nasir Ahmad",
+   "Umut Güçlü",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "Energy-Efficient Spiking Recurrent Neural Network for Gesture Recognition on Embedded GPUs",
+  "year": 2024,
+  "date": "2024-08-23",
+  "url": "https://doi.org/10.48550/arxiv.2408.12978",
+  "venue": "arXiv",
+  "preprint": true,
+  "authors": [
+   "Marzieh Varposhti",
+   "Mahyar Shahsavari",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "Convolutional neural networks align early in training with neural representations",
+  "year": 2024,
+  "date": "2024-08-01",
+  "url": "https://openalex.org/W7135920825",
+  "venue": "UvA-DARE (University of Amsterdam)",
+  "preprint": false,
+  "authors": [
+   "H. Steven Scholte",
+   "Julio Smidi",
+   "Jessica Loke",
+   "Niklas Müller",
+   "Iris I. A. Groen",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "Gradient-free training of recurrent neural networks using random perturbations",
+  "year": 2024,
+  "date": "2024-07-10",
+  "url": "https://doi.org/10.3389/fnins.2024.1439155",
+  "venue": "Frontiers in Neuroscience",
+  "preprint": false,
+  "authors": [
+   "Jesús García Fernández",
+   "Sander Wessel Keemink",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "PAM: Predictive attention mechanism for neural decoding of visual perception",
+  "year": 2024,
+  "date": "2024-06-08",
+  "url": "https://doi.org/10.1101/2024.06.04.596589",
+  "venue": "bioRxiv",
+  "preprint": true,
+  "authors": [
+   "Thirza Dado",
+   "Lynn Le",
+   "Marcel A. J. van Gerven",
+   "Yağmur Güçlütürk",
+   "Umut Güçlü"
+  ]
+ },
+ {
+  "title": "Subspace Node Pruning",
+  "year": 2024,
+  "date": "2024-05-26",
+  "url": "https://doi.org/10.48550/arxiv.2405.17506",
+  "venue": "arXiv",
+  "preprint": true,
+  "authors": [
+   "Joshua Offergeld",
+   "John Chidiac",
+   "Marcel van Gerven",
+   "Nasir Ahmad"
+  ]
+ },
+ {
+  "title": "Brain2GAN: Feature-disentangled neural encoding and decoding of visual perception in the primate brain",
+  "year": 2024,
+  "date": "2024-05-06",
+  "url": "https://doi.org/10.1371/journal.pcbi.1012058",
+  "venue": "PLoS Computational Biology",
+  "preprint": false,
+  "authors": [
+   "Thirza Dado",
+   "Paolo Papale",
+   "Antonio Lozano",
+   "Lynn Le",
+   "Feng Wang",
+   "Marcel A. J. van Gerven",
+   "Pieter R. Roelfsema",
+   "Yağmur Güçlütürk",
+   "Umut Güçlü"
+  ]
+ },
+ {
+  "title": "Efficient Deep Learning with Decorrelated Backpropagation",
+  "year": 2024,
+  "date": "2024-05-03",
+  "url": "https://doi.org/10.48550/arxiv.2405.02385",
+  "venue": "arXiv",
+  "preprint": true,
+  "authors": [
+   "Sander Dalm",
+   "Joshua Offergeld",
+   "Nasir Ahmad",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "Gaze-contingent processing improves mobility, scene recognition and visual search in simulated head-steered prosthetic vision",
+  "year": 2024,
+  "date": "2024-04-01",
+  "url": "https://doi.org/10.1088/1741-2552/ad357d",
+  "venue": "Journal of Neural Engineering",
+  "preprint": false,
+  "authors": [
+   "Jaap de Ruyter van Steveninck",
+   "Mo Nipshagen",
+   "Marcel A. J. van Gerven",
+   "Umut Güçlü",
+   "Yağmur Güçlütürk",
+   "Richard J. A. Van Wezel"
+  ]
+ },
+ {
+  "title": "Towards biologically plausible phosphene simulation for the differentiable optimization of visual cortical prostheses",
+  "year": 2024,
+  "date": "2024-02-22",
+  "url": "https://doi.org/10.7554/elife.85812",
+  "venue": "eLife",
+  "preprint": false,
+  "authors": [
+   "Maureen van der Grinten",
+   "Jaap de Ruyter van Steveninck",
+   "Antonio Lozano",
+   "Laura Pijnacker",
+   "Bodo Rueckauer",
+   "Pieter R. Roelfsema",
+   "Marcel A. J. van Gerven",
+   "Richard J. A. Van Wezel",
+   "Umut Güçlü",
+   "Yağmur Güçlütürk"
+  ]
+ },
+ {
+  "title": "MonkeySee: Space-time-resolved reconstructions of natural images from macaque multi-unit activity",
+  "year": 2024,
+  "date": "2024-01-01",
+  "url": "https://doi.org/10.52202/079017-2975",
+  "venue": "neural information processing systems",
+  "preprint": false,
+  "authors": [
+   "Lynn Le",
+   "Paolo Papale",
+   "Katja Seeliger",
+   "Antonio Lozano",
+   "Thirza Dado",
+   "Feng Wang",
+   "Pieter R. Roelfsema",
+   "Marcel A. J. van Gerven",
+   "Yağmur Güçlütürk",
+   "Umut Güçlü"
+  ]
+ },
+ {
+  "title": "Deep neural networks are not a single hypothesis but a language for expressing computational hypotheses",
+  "year": 2023,
+  "date": "2023-12-06",
+  "url": "https://doi.org/10.1017/s0140525x23001553",
+  "venue": "Behavioral and Brain Sciences",
+  "preprint": false,
+  "authors": [
+   "Tal Golan",
+   "JohnMark Taylor",
+   "Heiko H. Schütt",
+   "Benjamin Peters",
+   "Rowan P. Sommers",
+   "Katja Seeliger",
+   "Adrien Doerig",
+   "Paul Linton",
+   "Talia Konkle",
+   "Marcel A. J. van Gerven",
+   "Konrad Paul Kording",
+   "Blake Aaron Richards",
+   "Tim Christian Kietzmann",
+   "Grace W. Lindsay",
+   "Nikolaus Kriegeskorte"
+  ]
+ },
+ {
+  "title": "A 128-channel real-time VPDNN stimulation system for a visual cortical neuroprosthesis",
+  "year": 2023,
+  "date": "2023-10-19",
+  "url": "https://doi.org/10.1109/biocas58349.2023.10389055",
+  "venue": "IEEE Biomedical Circuits and Systems Conference (BioCAS)",
+  "preprint": false,
+  "authors": [
+   "Hasan Mohamed",
+   "Bogdan Raducanu",
+   "Ilya Kiselev",
+   "Zuowen Wang",
+   "Burcu Küçükoğlu",
+   "Bodo Rueckauer",
+   "Marcel A. J. van Gerven",
+   "Carolina Mora López",
+   "Shih‐Chii Liu"
+  ]
+ },
+ {
+  "title": "Advancements in spiking neural network communication and synchronization techniques for event-driven neuromorphic systems",
+  "year": 2023,
+  "date": "2023-10-05",
+  "url": "https://doi.org/10.1016/j.array.2023.100323",
+  "venue": "Array",
+  "preprint": false,
+  "authors": [
+   "Mahyar Shahsavari",
+   "David Barrie Thomas",
+   "Marcel A. J. van Gerven",
+   "Andrew D. Brown",
+   "Wayne W. Luk"
+  ]
+ },
+ {
+  "title": "Direct speech reconstruction from sensorimotor brain activity with optimized deep learning models",
+  "year": 2023,
+  "date": "2023-09-20",
+  "url": "https://doi.org/10.1088/1741-2552/ace8be",
+  "venue": "Journal of Neural Engineering",
+  "preprint": false,
+  "authors": [
+   "Julia Berezutskaya",
+   "Zachary V. Freudenburg",
+   "Mariska J. Vansteensel",
+   "Erik J. Aarnoutse",
+   "Nick F. Ramsey",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "PhenoScore quantifies phenotypic variation for rare genetic diseases by combining facial analysis with other clinical features using a machine-learning framework",
+  "year": 2023,
+  "date": "2023-08-07",
+  "url": "https://doi.org/10.1038/s41588-023-01469-w",
+  "venue": "Nature Genetics",
+  "preprint": false,
+  "authors": [
+   "Alexander J.M. Dingemans",
+   "Max Hinne",
+   "Kim M. G. Truijen",
+   "Lia C. M. J. Goltstein",
+   "Jeroen van Reeuwijk",
+   "Nicole de Leeuw",
+   "Janneke H. M. Schuurs-Hoeijmakers",
+   "Rolph Pfundt",
+   "Illja J. Diets",
+   "Joery den Hoed",
+   "Elke de Boer",
+   "Jet Coenen-van der Spek",
+   "Sandra Jansen",
+   "Bregje W.M. van Bon",
+   "Noraly Jonis",
+   "Charlotte W. Ockeloen",
+   "Anneke T. Vulto‐van Silfhout",
+   "Tjitske Kleefstra",
+   "David A. Koolen",
+   "Philippe M. Campeau",
+   "Elizabeth E. Palmer",
+   "Hilde Van Esch",
+   "Gholson J. Lyon",
+   "Fowzan Sami Alkuraya",
+   "Anita M. Rauch",
+   "Ronit Marom",
+   "Diana Baralle",
+   "Pleuntje J. van der Sluijs",
+   "Gijs W.E. Santen",
+   "R. Frank Kooy",
+   "Marcel A. J. van Gerven",
+   "Lisenka E.L.M. Vissers",
+   "Bert B A De Vries"
+  ]
+ },
+ {
+  "title": "How Does Artificial Intelligence Contribute to iEEG Research?",
+  "year": 2023,
+  "date": "2023-08-02",
+  "url": "https://doi.org/10.1007/978-3-031-20910-9_47",
+  "venue": "Studies in Neuroscience, Psychology and Behavioral Economics",
+  "preprint": false,
+  "authors": [
+   "Julia Berezutskaya",
+   "Anne-Lise Saive",
+   "Karim Jerbi",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "Disentangling rodent behaviors to improve automated behavior recognition",
+  "year": 2023,
+  "date": "2023-07-11",
+  "url": "https://doi.org/10.3389/fnins.2023.1198209",
+  "venue": "Frontiers in Neuroscience",
+  "preprint": false,
+  "authors": [
+   "Elsbeth A. van Dam",
+   "Lucas P. J. J. Noldus",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "The neuroconnectionist research programme",
+  "year": 2023,
+  "date": "2023-05-30",
+  "url": "https://doi.org/10.1038/s41583-023-00705-w",
+  "venue": "Nature reviews. Neuroscience",
+  "preprint": false,
+  "authors": [
+   "Adrien Doerig",
+   "Rowan P. Sommers",
+   "Katja Seeliger",
+   "Blake Aaron Richards",
+   "Jenann Ismael",
+   "Grace W. Lindsay",
+   "Konrad Paul Kording",
+   "Talia Konkle",
+   "Marcel A. J. van Gerven",
+   "Nikolaus Kriegeskorte",
+   "Tim Christian Kietzmann"
+  ]
+ },
+ {
+  "title": "Learning Policies for Continuous Control via Transition Models",
+  "year": 2023,
+  "date": "2023-03-22",
+  "url": "https://doi.org/10.1007/978-3-031-28719-0_12",
+  "venue": "Communications in Computer and Information Science",
+  "preprint": false,
+  "authors": [
+   "Justus Huebotter",
+   "Serge Thill",
+   "Marcel A. J. van Gerven",
+   "Pablo Lanillos"
+  ]
+ },
+ {
+  "title": "An in-silico framework for modeling optimal control of neural systems",
+  "year": 2023,
+  "date": "2023-03-08",
+  "url": "https://doi.org/10.3389/fnins.2023.1141884",
+  "venue": "Frontiers in Neuroscience",
+  "preprint": false,
+  "authors": [
+   "Bodo Rueckauer",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "Constrained Parameter Inference as a Principle for Learning",
+  "year": 2023,
+  "date": "2023-01-01",
+  "url": "https://doi.org/10.48550/arxiv.2203.13203",
+  "venue": "Transactions on machine learning research",
+  "preprint": false,
+  "authors": [
+   "Ahmad, Nasir",
+   "Ellen Schrader",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "End-to-end reconstruction of natural images from multi-unit recordings with Brain2Pix",
+  "year": 2023,
+  "date": "2023-01-01",
+  "url": "https://doi.org/10.32470/ccn.2023.1564-0",
+  "venue": "Conference on Cognitive Computational Neuroscience (CCN)",
+  "preprint": false,
+  "authors": [
+   "Lynn Le",
+   "Paolo Papale",
+   "Antonio Lozano",
+   "Thirza Dado",
+   "Feng Wang",
+   "Marcel A. J. van Gerven",
+   "Pieter R. Roelfsema",
+   "Yağmur Güçlütürk",
+   "Umut Güçlü"
+  ]
+ },
+ {
+  "title": "Feature-disentangled reconstruction of perception from multi-unit recordings",
+  "year": 2023,
+  "date": "2023-01-01",
+  "url": "https://doi.org/10.32470/ccn.2023.1495-0",
+  "venue": "Conference on Cognitive Computational Neuroscience (CCN)",
+  "preprint": false,
+  "authors": [
+   "Thirza Dado",
+   "Paolo Papale",
+   "Antonio Lozano",
+   "Lynn Le",
+   "Marcel A. J. van Gerven",
+   "Pieter R. Roelfsema",
+   "Yağmur Güçlütürk",
+   "Umut Güçlü"
+  ]
+ },
+ {
+  "title": "Gradient-adjusted Incremental Target Propagation Provides Effective Credit Assignment in Deep Neural Networks",
+  "year": 2023,
+  "date": "2023-01-01",
+  "url": "https://openalex.org/W7235815163",
+  "venue": "Transactions on machine learning research",
+  "preprint": false,
+  "authors": [
+   "Sander Dalm",
+   "Nasir Ahmad",
+   "Luca Ambrogioni",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "Predictive coding is a consequence of energy efficiency in recurrent neural networks",
+  "year": 2022,
+  "date": "2022-11-23",
+  "url": "https://doi.org/10.1016/j.patter.2022.100639",
+  "venue": "Patterns",
+  "preprint": false,
+  "authors": [
+   "Abdullahi Garba Ali",
+   "Nasir Ahmad",
+   "Elgar de Groot",
+   "Marcel A. J. van Gerven",
+   "Tim Christian Kietzmann"
+  ]
+ },
+ {
+  "title": "Brain2Pix: Fully convolutional naturalistic video frame reconstruction from brain activity",
+  "year": 2022,
+  "date": "2022-11-14",
+  "url": "https://doi.org/10.3389/fnins.2022.940972",
+  "venue": "Frontiers in Neuroscience",
+  "preprint": false,
+  "authors": [
+   "Lynn Le",
+   "Luca Ambrogioni",
+   "Katja Seeliger",
+   "Yağmur Güçlütürk",
+   "Marcel A. J. van Gerven",
+   "Umut Güçlü"
+  ]
+ },
+ {
+  "title": "Optimization of Neuroprosthetic Vision via End-to-End Deep Reinforcement Learning",
+  "year": 2022,
+  "date": "2022-11-04",
+  "url": "https://doi.org/10.1142/s0129065722500526",
+  "venue": "International Journal of Neural Systems",
+  "preprint": false,
+  "authors": [
+   "Burcu Küçükoğlu",
+   "Bodo Rueckauer",
+   "Nasir Ahmad",
+   "Jaap de Ruyter van Steveninck",
+   "Umut Güçlü",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "A partially nested cortical hierarchy of neural states underlies event segmentation in the human brain",
+  "year": 2022,
+  "date": "2022-09-16",
+  "url": "https://doi.org/10.7554/elife.77430",
+  "venue": "eLife",
+  "preprint": false,
+  "authors": [
+   "Linda Geerligs",
+   "Dora Gözükara",
+   "Djamari Oetringer",
+   "Karen Lucia Campbell",
+   "Marcel A. J. van Gerven",
+   "Umut Güçlü"
+  ]
+ },
+ {
+  "title": "Comparing facial feature extraction methods in the diagnosis of rare genetic syndromes",
+  "year": 2022,
+  "date": "2022-08-30",
+  "url": "https://doi.org/10.1101/2022.08.26.22279217",
+  "venue": "medRxiv",
+  "preprint": true,
+  "authors": [
+   "Alexander J.M. Dingemans",
+   "Bert B A De Vries",
+   "Lisenka E.L.M. Vissers",
+   "Marcel A. J. van Gerven",
+   "Max Hinne"
+  ]
+ },
+ {
+  "title": "Experiencing Prosthetic Vision with Event-Based Sensors",
+  "year": 2022,
+  "date": "2022-07-27",
+  "url": "https://doi.org/10.1145/3546790.3546813",
+  "venue": "International Conference on Neuromorphic Systems (ICONS)",
+  "preprint": false,
+  "authors": [
+   "Bodo Rueckauer",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "Towards Naturalistic Speech Decoding from Intracranial Brain Data",
+  "year": 2022,
+  "date": "2022-07-11",
+  "url": "https://doi.org/10.1109/embc48229.2022.9871301",
+  "venue": "Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC)",
+  "preprint": false,
+  "authors": [
+   "Julia Berezutskaya",
+   "Luca Ambrogioni",
+   "Nick F. Ramsey",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "Bayesian model averaging for nonparametric discontinuity design",
+  "year": 2022,
+  "date": "2022-06-30",
+  "url": "https://doi.org/10.1371/journal.pone.0270310",
+  "venue": "PLoS ONE",
+  "preprint": false,
+  "authors": [
+   "Max Hinne",
+   "David Leeftink",
+   "Marcel A. J. van Gerven",
+   "Luca Ambrogioni"
+  ]
+ },
+ {
+  "title": "DeNovoCNN: a deep learning approach to de novo variant calling in next generation sequencing data",
+  "year": 2022,
+  "date": "2022-06-17",
+  "url": "https://doi.org/10.1093/nar/gkac511",
+  "venue": "Nucleic Acids Research",
+  "preprint": false,
+  "authors": [
+   "Gelana Khazeeva",
+   "Karolis Šablauskas",
+   "Bart P. G. H. van der Sanden",
+   "Wouter Steyaert",
+   "Michael P. Kwint",
+   "Dmitrijs Rots",
+   "Max Hinne",
+   "Marcel A. J. van Gerven",
+   "Helger G. Yntema",
+   "Lisenka E.L.M. Vissers",
+   "Christian Gilissen"
+  ]
+ },
+ {
+  "title": "A 10-hour within-participant magnetoencephalography narrative dataset to test models of language comprehension",
+  "year": 2022,
+  "date": "2022-06-08",
+  "url": "https://doi.org/10.1038/s41597-022-01382-7",
+  "venue": "Scientific Data",
+  "preprint": false,
+  "authors": [
+   "Kristijan Armeni",
+   "Umut Güçlü",
+   "Marcel A. J. van Gerven",
+   "Jan‐Mathijs Schoffelen"
+  ]
+ },
+ {
+  "title": "End-to-end optimization of prosthetic vision",
+  "year": 2022,
+  "date": "2022-02-28",
+  "url": "https://doi.org/10.1167/jov.22.2.20",
+  "venue": "Journal of Vision",
+  "preprint": false,
+  "authors": [
+   "Jaap de Ruyter van Steveninck",
+   "Umut Güçlü",
+   "Richard J. A. Van Wezel",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "Real-world indoor mobility with simulated prosthetic vision: The benefits and feasibility of contour-based scene simplification at different phosphene resolutions",
+  "year": 2022,
+  "date": "2022-02-01",
+  "url": "https://doi.org/10.1167/jov.22.2.1",
+  "venue": "Journal of Vision",
+  "preprint": false,
+  "authors": [
+   "Jaap de Ruyter van Steveninck",
+   "Tom J.M. van Gestel",
+   "Paula Koenders",
+   "Guus van der Ham",
+   "Floris Vereecken",
+   "Umut Güçlü",
+   "Marcel A. J. van Gerven",
+   "Yağmur Güçlütürk",
+   "Richard J. A. Van Wezel"
+  ]
+ },
+ {
+  "title": "Explainable Deep Learning: A Field Guide for the Uninitiated",
+  "year": 2022,
+  "date": "2022-01-25",
+  "url": "https://doi.org/10.1613/jair.1.13200",
+  "venue": "Journal of Artificial Intelligence Research",
+  "preprint": false,
+  "authors": [
+   "Gabriëlle Ras",
+   "Ning Xie",
+   "Marcel A. J. van Gerven",
+   "Derek Doran"
+  ]
+ },
+ {
+  "title": "Hyperrealistic neural decoding for reconstructing faces from fMRI activations via the GAN latent space",
+  "year": 2022,
+  "date": "2022-01-07",
+  "url": "https://doi.org/10.1038/s41598-021-03938-w",
+  "venue": "Scientific Reports",
+  "preprint": false,
+  "authors": [
+   "Thirza Dado",
+   "Yağmur Güçlütürk",
+   "Luca Ambrogioni",
+   "Gabriëlle Ras",
+   "Sander Bosch",
+   "Marcel A. J. van Gerven",
+   "Umut Güçlü"
+  ]
+ },
+ {
+  "title": "Protocol of the Healthy Brain Study: An accessible resource for understanding the human brain and how it dynamically and individually operates in its bio-social context",
+  "year": 2021,
+  "date": "2021-12-29",
+  "url": "https://doi.org/10.1371/journal.pone.0260952",
+  "venue": "PLoS ONE",
+  "preprint": false,
+  "authors": [
+   "Esther Aarts",
+   "Agnes Akkerman",
+   "Mareike Altgassen",
+   "Ronald H. M. A. Bartels",
+   "Debby G. J. Beckers",
+   "Kirsten E. Bevelander",
+   "Erik Bijleveld",
+   "Esmeralda N. Blaney Davidson",
+   "Annemarie Boleij",
+   "Janita Bralten",
+   "Toon Cillessen",
+   "Jurgen A.H.R. Claassen",
+   "Roshan Cools",
+   "Ineke Cornelissen",
+   "Martin Dresler",
+   "Thijs M.H. Eijsvogels",
+   "Myrthe Faber",
+   "Guillén Fernández",
+   "Bernd Figner",
+   "Matthias Fritsche",
+   "Sascha C. Füllbrunn",
+   "Surya Gayet",
+   "Marleen M. H. J. van Gelder",
+   "Marcel A. J. van Gerven",
+   "Sabine A. E. Geurts",
+   "Corina U. Greven",
+   "Martine M. Groefsema",
+   "Koen V. Haak",
+   "Peter Hagoort",
+   "Yvonne A. W. Hartman",
+   "Beatrice I. J. M. Van der Heijden",
+   "Erno J. Hermans",
+   "Vivian Heuvelmans",
+   "Florian Hintz",
+   "Janet den Hollander",
+   "Anneloes M. Hulsman",
+   "Sebastián Idesis",
+   "Martin Jaeger",
+   "Esther Janse",
+   "Joost Janzing",
+   "Roy P. C. Kessels",
+   "Johan C. Karremans",
+   "Willemien P. E. de Kleijn",
+   "Marieke Klein",
+   "Floris Klumpers",
+   "Nils Kohn",
+   "Hubert P. L. M. Korzilius",
+   "Bas Krahmer",
+   "Floris P. de Lange",
+   "Judith van Leeuwen",
+   "Huaiyu Liu",
+   "Maartje Luijten",
+   "Peggy Manders",
+   "Katerina Manevska",
+   "José P. Marques",
+   "Jon Matthews",
+   "James M. McQueen",
+   "W. Pieter Medendorp",
+   "René J. F. Melis",
+   "Antje S. Meyer",
+   "Joukje M. Oosterman",
+   "Lucy I. H. Overbeek",
+   "Marius V. Peelen",
+   "Jean Popma",
+   "Geert J. Postma",
+   "Karin Roelofs",
+   "Yvonne Gerarda Theodora van Rossenberg",
+   "Gabi Schaap",
+   "Paul T.J. Scheepers",
+   "Luc P. J. Selen",
+   "Marianne Starren",
+   "Dorine W. Swinkels",
+   "Indira Tendolkar",
+   "Dick H. J. Thijssen",
+   "Hans Timmerman",
+   "Rayyan Tutunji",
+   "Anil Man Tuladhar",
+   "Harm Veling",
+   "Maaike Verhagen",
+   "Jasper Verkroost",
+   "Jacqueline M. Vink",
+   "Vivian Vriezekolk",
+   "Janna Nonja Vrijsen",
+   "Jana Vyrastekova",
+   "Selina van der Wal",
+   "Roel M. Willems",
+   "Arthur Willemsen"
+  ]
+ },
+ {
+  "title": "Phenotype based prediction of exome sequencing outcome using machine learning for neurodevelopmental disorders",
+  "year": 2021,
+  "date": "2021-11-30",
+  "url": "https://doi.org/10.1016/j.gim.2021.10.019",
+  "venue": "Genetics in Medicine",
+  "preprint": false,
+  "authors": [
+   "Alexander J.M. Dingemans",
+   "Max Hinne",
+   "Sandra Jansen",
+   "Jeroen van Reeuwijk",
+   "Nicole de Leeuw",
+   "Rolph Pfundt",
+   "Bregje W.M. van Bon",
+   "Anneke T. Vulto‐van Silfhout",
+   "Tjitske Kleefstra",
+   "David A. Koolen",
+   "Marcel A. J. van Gerven",
+   "Lisenka E.L.M. Vissers",
+   "Bert B A De Vries"
+  ]
+ },
+ {
+  "title": "No Evidence for Neural Overlap between Unconsciously Processed and Imagined Stimuli",
+  "year": 2021,
+  "date": "2021-09-30",
+  "url": "https://doi.org/10.1523/eneuro.0228-21.2021",
+  "venue": "eNeuro",
+  "preprint": false,
+  "authors": [
+   "Nadine Dijkstra",
+   "Simon van Gaal",
+   "Linda Geerligs",
+   "Sander Bosch",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "Overcoming the Weight Transport Problem via Spike-Timing-Dependent Weight Inference",
+  "year": 2021,
+  "date": "2021-08-13",
+  "url": "https://doi.org/10.51628/001c.27423",
+  "venue": "Neurons, Behavior, Data analysis, and Theory",
+  "preprint": false,
+  "authors": [
+   "Nasir Ahmad",
+   "Luca Ambrogioni",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "Neuroscience-inspired perception-action in robotics: applying active inference for state estimation, control and self-perception",
+  "year": 2021,
+  "date": "2021-05-10",
+  "url": "https://doi.org/10.48550/arxiv.2105.04261",
+  "venue": "arXiv",
+  "preprint": true,
+  "authors": [
+   "Pablo Lanillos",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "The 3TConv: An Intrinsic Approach to Explainable 3D CNNs",
+  "year": 2021,
+  "date": "2021-05-04",
+  "url": "https://openalex.org/W3132045931",
+  "venue": "",
+  "preprint": false,
+  "authors": [
+   "Gabriëlle Ras",
+   "Luca Ambrogioni",
+   "Pim Haselager",
+   "Marcel A. J. van Gerven",
+   "Umut Güçlü"
+  ]
+ },
+ {
+  "title": "Detecting neural state transitions underlying event segmentation",
+  "year": 2021,
+  "date": "2021-04-19",
+  "url": "https://doi.org/10.1016/j.neuroimage.2021.118085",
+  "venue": "NeuroImage",
+  "preprint": false,
+  "authors": [
+   "Linda Geerligs",
+   "Marcel A. J. van Gerven",
+   "Umut Güçlü"
+  ]
+ },
+ {
+  "title": "Automatic variational inference with cascading flows",
+  "year": 2021,
+  "date": "2021-02-09",
+  "url": "https://doi.org/10.48550/arxiv.2102.04801",
+  "venue": "International Conference on Machine Learning",
+  "preprint": false,
+  "authors": [
+   "Luca Ambrogioni",
+   "Gianluigi Silvestri",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "End-to-end neural system identification with neural information flow",
+  "year": 2021,
+  "date": "2021-02-04",
+  "url": "https://doi.org/10.1371/journal.pcbi.1008558",
+  "venue": "PLoS Computational Biology",
+  "preprint": false,
+  "authors": [
+   "Katja Seeliger",
+   "Luca Ambrogioni",
+   "Yağmur Güçlütürk",
+   "Leonieke M. van den Bulk",
+   "Umut Güçlü",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "Population codes of prior knowledge learned through environmental regularities",
+  "year": 2021,
+  "date": "2021-01-12",
+  "url": "https://doi.org/10.1038/s41598-020-79366-z",
+  "venue": "Scientific Reports",
+  "preprint": false,
+  "authors": [
+   "Silvan C. Quax",
+   "Sander Bosch",
+   "Marius V. Peelen",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "GAIT-prop: A biologically plausible learning rule derived from backpropagation of error",
+  "year": 2020,
+  "date": "2020-12-06",
+  "url": "https://doi.org/10.48550/arxiv.2006.06438",
+  "venue": "neural information processing systems",
+  "preprint": false,
+  "authors": [
+   "Ahmad, Nasir",
+   "Marcel A. J. van Gerven",
+   "Luca Ambrogioni"
+  ]
+ },
+ {
+  "title": "End-to-End Pixel-Based Deep Active Inference for Body Perception and Action",
+  "year": 2020,
+  "date": "2020-10-26",
+  "url": "https://doi.org/10.1109/icdl-epirob48136.2020.9278105",
+  "venue": "IEEE International Conference on Development and Learning (ICDL)",
+  "preprint": false,
+  "authors": [
+   "Cansu Sancaktar",
+   "Marcel A. J. van Gerven",
+   "Pablo Lanillos"
+  ]
+ },
+ {
+  "title": "The Indian Chefs Process",
+  "year": 2020,
+  "date": "2020-08-27",
+  "url": "https://doi.org/10.48550/arxiv.2001.10657",
+  "venue": "Uncertainty in Artificial Intelligence",
+  "preprint": false,
+  "authors": [
+   "Patrick Dallaire",
+   "Luca Ambrogioni",
+   "Ludovic Trottier",
+   "Umut Güçlü",
+   "Max Hinne",
+   "Philippe Giguère",
+   "Brahim Chaib-draa",
+   "Marcel A. J. van Gerven",
+   "François Laviolette"
+  ]
+ },
+ {
+  "title": "Cortical network responses map onto data-driven features that capture visual semantics of movie fragments",
+  "year": 2020,
+  "date": "2020-07-21",
+  "url": "https://doi.org/10.1038/s41598-020-68853-y",
+  "venue": "Scientific Reports",
+  "preprint": false,
+  "authors": [
+   "Julia Berezutskaya",
+   "Zachary V. Freudenburg",
+   "Luca Ambrogioni",
+   "Umut Güçlü",
+   "Marcel A. J. van Gerven",
+   "Nick F. Ramsey"
+  ]
+ },
+ {
+  "title": "Neural dynamics of perceptual inference and its reversal during imagery",
+  "year": 2020,
+  "date": "2020-07-20",
+  "url": "https://doi.org/10.7554/elife.53588",
+  "venue": "eLife",
+  "preprint": false,
+  "authors": [
+   "Nadine Dijkstra",
+   "Luca Ambrogioni",
+   "Diego Vidaurre",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "Adaptive time scales in recurrent neural networks",
+  "year": 2020,
+  "date": "2020-07-09",
+  "url": "https://doi.org/10.1038/s41598-020-68169-x",
+  "venue": "Scientific Reports",
+  "preprint": false,
+  "authors": [
+   "Silvan C. Quax",
+   "Michele D’Asaro",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "Brain-optimized extraction of complex sound features that drive continuous auditory perception",
+  "year": 2020,
+  "date": "2020-07-02",
+  "url": "https://doi.org/10.1371/journal.pcbi.1007992",
+  "venue": "PLoS Computational Biology",
+  "preprint": false,
+  "authors": [
+   "Julia Berezutskaya",
+   "Zachary V. Freudenburg",
+   "Umut Güçlü",
+   "Marcel A. J. van Gerven",
+   "Nick F. Ramsey"
+  ]
+ },
+ {
+  "title": "Explainable 3D Convolutional Neural Networks by Learning Temporal Transformations",
+  "year": 2020,
+  "date": "2020-06-29",
+  "url": "https://doi.org/10.48550/arxiv.2006.15983",
+  "venue": "arXiv",
+  "preprint": true,
+  "authors": [
+   "Gabriëlle Ras",
+   "Luca Ambrogioni",
+   "Pim Haselager",
+   "Marcel A. J. van Gerven",
+   "Umut Güçlü"
+  ]
+ },
+ {
+  "title": "Classifying sex and strain from mouse ultrasonic vocalizations using deep learning",
+  "year": 2020,
+  "date": "2020-06-22",
+  "url": "https://doi.org/10.1371/journal.pcbi.1007918",
+  "venue": "PLoS Computational Biology",
+  "preprint": false,
+  "authors": [
+   "A.M. Ivanenko",
+   "Paul V. Watkins",
+   "Marcel A. J. van Gerven",
+   "Kurt Hammerschmidt",
+   "Bernhard Englitz"
+  ]
+ },
+ {
+  "title": "Virtual Staining for Mitosis Detection in Breast Histopathology",
+  "year": 2020,
+  "date": "2020-04-01",
+  "url": "https://doi.org/10.1109/isbi45749.2020.9098409",
+  "venue": "IEEE International Symposium on Biomedical Imaging (ISBI)",
+  "preprint": false,
+  "authors": [
+   "Caner Mercan",
+   "Germonda Reijnen-Mooij",
+   "David Tellez",
+   "Johannes Lotz",
+   "Nick Weiss",
+   "Marcel A. J. van Gerven",
+   "Francesco Ciompi"
+  ]
+ },
+ {
+  "title": "Spike-Timing-Dependent Inference of Synaptic Weights",
+  "year": 2020,
+  "date": "2020-03-09",
+  "url": "https://openalex.org/W3010293065",
+  "venue": "",
+  "preprint": false,
+  "authors": [
+   "Nasir Ahmad",
+   "Luca Ambrogioni",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "Modeling, Recognizing, and Explaining Apparent Personality From Videos",
+  "year": 2020,
+  "date": "2020-02-14",
+  "url": "https://doi.org/10.1109/taffc.2020.2973984",
+  "venue": "IEEE Transactions on Affective Computing",
+  "preprint": false,
+  "authors": [
+   "Hugo Jair Escalante",
+   "Heysem Kaya",
+   "Albert Ali Salah",
+   "Sérgio Escalera",
+   "Yağmur Güçlütürk",
+   "Umut Güçlü",
+   "Xavier Baró",
+   "Isabelle Guyon",
+   "Julio C. S. Jacques",
+   "Meysam Madadi",
+   "Stéphane Ayache",
+   "Evelyne Viegas",
+   "Furkan Gurpnar",
+   "Achmadnoer Sukma Wicaksana",
+   "Cynthia C. S. Liem",
+   "Marcel A. J. van Gerven",
+   "Rob van Lier"
+  ]
+ },
+ {
+  "title": "Visual Attention Through Uncertainty Minimization in Recurrent Generative Models",
+  "year": 2020,
+  "date": "2020-02-14",
+  "url": "https://doi.org/10.1101/2020.02.14.948992",
+  "venue": "bioRxiv",
+  "preprint": true,
+  "authors": [
+   "Kai Standvoss",
+   "Silvan C. Quax",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "Automatic structured variational inference",
+  "year": 2020,
+  "date": "2020-02-03",
+  "url": "https://doi.org/10.48550/arxiv.2002.00643",
+  "venue": "International Conference on Artificial Intelligence and Statistics",
+  "preprint": false,
+  "authors": [
+   "Luca Ambrogioni",
+   "Kate Ching‐Ju Lin",
+   "Emily Fertig",
+   "Sharad Vikram",
+   "Max Hinne",
+   "Dave Moore",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "Distinct directional couplings between slow and fast gamma power to the phase of theta oscillations in the rat hippocampus",
+  "year": 2019,
+  "date": "2019-12-27",
+  "url": "https://doi.org/10.1111/ejn.14644",
+  "venue": "European Journal of Neuroscience",
+  "preprint": false,
+  "authors": [
+   "Haiteng Jiang",
+   "Ali Bahramisharif",
+   "Marcel A. J. van Gerven",
+   "Ole B. Jensen"
+  ]
+ },
+ {
+  "title": "Background Hardly Matters: Understanding Personality Attribution in Deep Residual Networks",
+  "year": 2019,
+  "date": "2019-12-20",
+  "url": "https://doi.org/10.48550/arxiv.1912.09831",
+  "venue": "arXiv",
+  "preprint": true,
+  "authors": [
+   "Gabriëlle Ras",
+   "Ron Dotsch",
+   "Luca Ambrogioni",
+   "Umut Güçlü",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "Temporal Factorization of 3D Convolutional Kernels",
+  "year": 2019,
+  "date": "2019-12-09",
+  "url": "https://doi.org/10.48550/arxiv.1912.04075",
+  "venue": "CEUR Workshop Proceedings",
+  "preprint": true,
+  "authors": [
+   "Gabriëlle Ras",
+   "Luca Ambrogioni",
+   "Umut Güçlü",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "Deep learning improves automated rodent behavior recognition within a specific experimental setup",
+  "year": 2019,
+  "date": "2019-12-02",
+  "url": "https://doi.org/10.1016/j.jneumeth.2019.108536",
+  "venue": "Journal of Neuroscience Methods",
+  "preprint": false,
+  "authors": [
+   "Elsbeth A. van Dam",
+   "Lucas P. J. J. Noldus",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "Evidence for confounding eye movements under attempted fixation and active viewing in cognitive neuroscience",
+  "year": 2019,
+  "date": "2019-11-25",
+  "url": "https://doi.org/10.1038/s41598-019-54018-z",
+  "venue": "Scientific Reports",
+  "preprint": false,
+  "authors": [
+   "Jordy Thielen",
+   "Sander Bosch",
+   "Tessa Marije van Leeuwen",
+   "Marcel A. J. van Gerven",
+   "Rob van Lier"
+  ]
+ },
+ {
+  "title": "Bayesian nonparametric discontinuity design",
+  "year": 2019,
+  "date": "2019-11-15",
+  "url": "https://doi.org/10.48550/arxiv.1911.06722",
+  "venue": "arXiv",
+  "preprint": true,
+  "authors": [
+   "Max Hinne",
+   "David Leeftink",
+   "Marcel A. J. van Gerven",
+   "Luca Ambrogioni"
+  ]
+ },
+ {
+  "title": "Between-subject variability in the influence of mental imagery on conscious perception",
+  "year": 2019,
+  "date": "2019-10-30",
+  "url": "https://doi.org/10.1038/s41598-019-52072-1",
+  "venue": "Scientific Reports",
+  "preprint": false,
+  "authors": [
+   "Nadine Dijkstra",
+   "Max Hinne",
+   "Sander Bosch",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "Emotion Recognition with Simulated Phosphene Vision",
+  "year": 2019,
+  "date": "2019-10-15",
+  "url": "https://doi.org/10.1145/3347319.3356836",
+  "venue": "",
+  "preprint": false,
+  "authors": [
+   "Caroline J.M. Bollen",
+   "Richard J. A. Van Wezel",
+   "Marcel A. J. van Gerven",
+   "Yağmur Güçlütürk"
+  ]
+ },
+ {
+  "title": "Validation of structural brain connectivity networks: The impact of scanning parameters",
+  "year": 2019,
+  "date": "2019-09-17",
+  "url": "https://doi.org/10.1016/j.neuroimage.2019.116207",
+  "venue": "NeuroImage",
+  "preprint": false,
+  "authors": [
+   "Karen S. Ambrosen",
+   "Simon Fristed Eskildsen",
+   "Max Hinne",
+   "Kristine Krug",
+   "Henrik Lundell",
+   "Mikkel Nørgaard Schmidt",
+   "Marcel A. J. van Gerven",
+   "Morten Mørup",
+   "Tim Bjørn Dyrby"
+  ]
+ },
+ {
+  "title": "Current Advances in Neural Decoding",
+  "year": 2019,
+  "date": "2019-09-10",
+  "url": "https://doi.org/10.1007/978-3-030-28954-6_21",
+  "venue": "Lecture Notes in Computer Science",
+  "preprint": false,
+  "authors": [
+   "Marcel A. J. van Gerven",
+   "Katja Seeliger",
+   "Umut Güçlü",
+   "Yağmur Güçlütürk"
+  ]
+ },
+ {
+  "title": "Simulating neuroprosthetic vision for emotion recognition",
+  "year": 2019,
+  "date": "2019-09-01",
+  "url": "https://doi.org/10.1109/aciiw.2019.8925229",
+  "venue": "International Conference on Affective Computing and Intelligent Interaction Workshops and Demos (ACIIW)",
+  "preprint": false,
+  "authors": [
+   "Caroline J.M. Bollen",
+   "Umut Güçlü",
+   "Richard J. A. Van Wezel",
+   "Marcel A. J. van Gerven",
+   "Yağmur Güçlütürk"
+  ]
+ },
+ {
+  "title": "DeepRF: Ultrafast population receptive field mapping with deep learning",
+  "year": 2019,
+  "date": "2019-08-13",
+  "url": "https://doi.org/10.1101/732990",
+  "venue": "bioRxiv",
+  "preprint": true,
+  "authors": [
+   "Jordy Thielen",
+   "Umut Güçlü",
+   "Yağmur Güçlütürk",
+   "Luca Ambrogioni",
+   "Sander Bosch",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "First Impressions: A Survey on Vision-Based Apparent Personality Trait Analysis",
+  "year": 2019,
+  "date": "2019-07-23",
+  "url": "https://doi.org/10.1109/taffc.2019.2930058",
+  "venue": "IEEE Transactions on Affective Computing",
+  "preprint": false,
+  "authors": [
+   "Julio C. S. Jacques",
+   "Yağmur Güçlütürk",
+   "Marc Pérez",
+   "Umut Güçlü",
+   "Carlos Andújar",
+   "Xavier Baró",
+   "Hugo Jair Escalante",
+   "Isabelle Guyon",
+   "Marcel A. J. van Gerven",
+   "Rob van Lier",
+   "Sérgio Escalera"
+  ]
+ },
+ {
+  "title": "k-GANs: Ensemble of Generative Models with Semi-Discrete Optimal Transport",
+  "year": 2019,
+  "date": "2019-07-09",
+  "url": "https://doi.org/10.48550/arxiv.1907.04050",
+  "venue": "arXiv",
+  "preprint": true,
+  "authors": [
+   "Luca Ambrogioni",
+   "Umut Güçlü",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "A large single-participant fMRI dataset for probing brain responses to naturalistic stimuli in space and time",
+  "year": 2019,
+  "date": "2019-07-02",
+  "url": "https://doi.org/10.1101/687681",
+  "venue": "bioRxiv",
+  "preprint": true,
+  "authors": [
+   "Katja Seeliger",
+   "Rowan P. Sommers",
+   "Umut Güçlü",
+   "Sander Bosch",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "Forward Amortized Inference for Likelihood-Free Variational Marginalization",
+  "year": 2019,
+  "date": "2019-04-11",
+  "url": "https://doi.org/10.48550/arxiv.1805.11542",
+  "venue": "International Conference on Artificial Intelligence and Statistics",
+  "preprint": false,
+  "authors": [
+   "Luca Ambrogioni",
+   "Umut Güçlü",
+   "Julia Berezutskaya",
+   "Eva W. P. van den Borne",
+   "Yağmur Güçlütürk",
+   "Max Hinne",
+   "Eric Maris",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "SpikeCaKe: Semi-Analytic Nonparametric Bayesian Inference for Spike-Spike Neuronal Connectivity",
+  "year": 2019,
+  "date": "2019-04-11",
+  "url": "https://openalex.org/W7238663480",
+  "venue": "International Conference on Artificial Intelligence and Statistics",
+  "preprint": false,
+  "authors": [
+   "Luca Ambrogioni",
+   "Patrick Ebel",
+   "Max Hinne",
+   "Umut Güçlü",
+   "Marcel van Gerven",
+   "Eric Maris"
+  ]
+ },
+ {
+  "title": "Eye movements explain decodability during perception and cued attention in MEG",
+  "year": 2019,
+  "date": "2019-04-03",
+  "url": "https://doi.org/10.1016/j.neuroimage.2019.03.069",
+  "venue": "NeuroImage",
+  "preprint": false,
+  "authors": [
+   "Silvan C. Quax",
+   "Nadine Dijkstra",
+   "Mariel J. van Staveren",
+   "Sander Bosch",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "Shared Neural Mechanisms of Visual Perception and Imagery",
+  "year": 2019,
+  "date": "2019-03-12",
+  "url": "https://doi.org/10.1016/j.tics.2019.02.004",
+  "venue": "Trends in Cognitive Sciences",
+  "preprint": false,
+  "authors": [
+   "Nadine Dijkstra",
+   "Sander Bosch",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "Neuroimaging Findings on Amodal Completion: A Review",
+  "year": 2019,
+  "date": "2019-03-01",
+  "url": "https://doi.org/10.1177/2041669519840047",
+  "venue": "i-Perception",
+  "preprint": false,
+  "authors": [
+   "Jordy Thielen",
+   "Sander Bosch",
+   "Tessa Marije van Leeuwen",
+   "Marcel A. J. van Gerven",
+   "Rob van Lier"
+  ]
+ },
+ {
+  "title": "Modulation of early visual processing alleviates capacity limits in solving multiple tasks",
+  "year": 2019,
+  "date": "2019-01-01",
+  "url": "https://doi.org/10.32470/ccn.2019.1229-0",
+  "venue": "Conference on Cognitive Computational Neuroscience (CCN)",
+  "preprint": false,
+  "authors": [
+   "Sushrut Thorat",
+   "Giacomo Aldegheri",
+   "Marcel A. J. van Gerven",
+   "Marius V. Peelen"
+  ]
+ },
+ {
+  "title": "Neural Information Flow: Learning neural information processing systems from brain activity",
+  "year": 2019,
+  "date": "2019-01-01",
+  "url": "https://doi.org/10.32470/ccn.2019.1010-0",
+  "venue": "Conference on Cognitive Computational Neuroscience (CCN)",
+  "preprint": false,
+  "authors": [
+   "Katja Seeliger",
+   "Luca Ambrogioni",
+   "Umut Güçlü",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "Task-Dependent Attention Allocation through Uncertainty Minimization in Deep Recurrent Generative Models",
+  "year": 2019,
+  "date": "2019-01-01",
+  "url": "https://doi.org/10.32470/ccn.2019.1202-0",
+  "venue": "Conference on Cognitive Computational Neuroscience (CCN)",
+  "preprint": false,
+  "authors": [
+   "Kai Standvoss",
+   "Silvan C. Quax",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "Mind the eye: Confounding eye movements in cognitive neuroscience",
+  "year": 2019,
+  "date": "2019-01-01",
+  "url": "https://openalex.org/W2981274988",
+  "venue": "Radboud Repository",
+  "preprint": true,
+  "authors": [
+   "Jordy Thielen",
+   "Sarah Bosch",
+   "Tessa Marije van Leeuwen",
+   "Marcel A. J. van Gerven",
+   "Rob J van Lier"
+  ]
+ },
+ {
+  "title": "Wasserstein Variational Inference",
+  "year": 2018,
+  "date": "2018-12-02",
+  "url": "https://doi.org/10.48550/arxiv.1805.11284",
+  "venue": "neural information processing systems",
+  "preprint": false,
+  "authors": [
+   "Luca Ambrogioni",
+   "Umut Güçlü",
+   "Yağmur Güçlütürk",
+   "Max Hinne",
+   "Eric Maris",
+   "Marcel AJ van Gerven"
+  ]
+ },
+ {
+  "title": "Explanation Methods in Deep Learning: Users, Values, Concerns and Challenges",
+  "year": 2018,
+  "date": "2018-11-30",
+  "url": "https://doi.org/10.1007/978-3-319-98131-4_2",
+  "venue": "The Springer Series on Challenges in Machine Learning",
+  "preprint": false,
+  "authors": [
+   "Gabriëlle Ras",
+   "Marcel A. J. van Gerven",
+   "Pim Haselager"
+  ]
+ },
+ {
+  "title": "Wasserstein variational gradient descent: From semi-discrete optimal transport to ensemble variational inference",
+  "year": 2018,
+  "date": "2018-11-07",
+  "url": "https://doi.org/10.48550/arxiv.1811.02827",
+  "venue": "arXiv",
+  "preprint": true,
+  "authors": [
+   "Luca Ambrogioni",
+   "Umut Güçlü",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "Emergent mechanisms of evidence integration in recurrent neural networks",
+  "year": 2018,
+  "date": "2018-10-16",
+  "url": "https://doi.org/10.1371/journal.pone.0205676",
+  "venue": "PLoS ONE",
+  "preprint": false,
+  "authors": [
+   "Silvan C. Quax",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "No evidence for confounding orientation-dependent fixational eye movements under baseline conditions",
+  "year": 2018,
+  "date": "2018-08-03",
+  "url": "https://doi.org/10.1038/s41598-018-30221-2",
+  "venue": "Scientific Reports",
+  "preprint": false,
+  "authors": [
+   "Jordy Thielen",
+   "Rob van Lier",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "Generative adversarial networks for reconstructing natural images from brain activity",
+  "year": 2018,
+  "date": "2018-07-20",
+  "url": "https://doi.org/10.1016/j.neuroimage.2018.07.043",
+  "venue": "NeuroImage",
+  "preprint": false,
+  "authors": [
+   "Katja Seeliger",
+   "Umut Güçlü",
+   "Luca Ambrogioni",
+   "Yağmur Güçlütürk",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "New advances in encoding and decoding of brain signals",
+  "year": 2018,
+  "date": "2018-06-27",
+  "url": "https://doi.org/10.1016/j.neuroimage.2018.06.064",
+  "venue": "NeuroImage",
+  "preprint": false,
+  "authors": [
+   "Chris Ian Baker",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "Differential temporal dynamics during visual imagery and perception",
+  "year": 2018,
+  "date": "2018-05-29",
+  "url": "https://doi.org/10.7554/elife.33904",
+  "venue": "eLife",
+  "preprint": false,
+  "authors": [
+   "Nadine Dijkstra",
+   "Pim Mostert",
+   "Floris P. de Lange",
+   "Sander Bosch",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "Representations of naturalistic stimulus complexity in early and associative visual and auditory cortices",
+  "year": 2018,
+  "date": "2018-02-21",
+  "url": "https://doi.org/10.1038/s41598-018-21636-y",
+  "venue": "Scientific Reports",
+  "preprint": false,
+  "authors": [
+   "Yağmur Güçlütürk",
+   "Umut Güçlü",
+   "Marcel A. J. van Gerven",
+   "Rob van Lier"
+  ]
+ },
+ {
+  "title": "Explaining First Impressions: Modeling, Recognizing, and Explaining Apparent Personality from Videos",
+  "year": 2018,
+  "date": "2018-02-02",
+  "url": "https://doi.org/10.48550/arxiv.1802.00745",
+  "venue": "arXiv",
+  "preprint": true,
+  "authors": [
+   "Hugo Jair Escalante",
+   "Heysem Kaya",
+   "Albert Ali Salah",
+   "Sérgio Escalera",
+   "Yağmur Güçlütürk",
+   "Umut Güçlü",
+   "Xavier Baró",
+   "Isabelle Guyon",
+   "Julio C. S. Jacques",
+   "Meysam Madadi",
+   "Stéphane Ayache",
+   "Evelyne Viegas",
+   "Furkan Gürpınar",
+   "Achmadnoer Sukma Wicaksana",
+   "Cynthia C. S. Liem",
+   "Marcel A. J. van Gerven",
+   "Rob van Lier"
+  ]
+ },
+ {
+  "title": "The functional role of cue-driven feature-based feedback in object recognition",
+  "year": 2018,
+  "date": "2018-01-01",
+  "url": "https://doi.org/10.32470/ccn.2018.1044-0",
+  "venue": "Conference on Cognitive Computational Neuroscience (CCN)",
+  "preprint": false,
+  "authors": [
+   "Sushrut Thorat",
+   "Marcel A. J. van Gerven",
+   "Marius V. Peelen"
+  ]
+ },
+ {
+  "title": "Explainable and Interpretable Models in Computer Vision and Machine Learning",
+  "year": 2018,
+  "date": "2018-01-01",
+  "url": "https://doi.org/10.1007/978-3-319-98131-4",
+  "venue": "The Springer Series on Challenges in Machine Learning",
+  "preprint": false,
+  "authors": [
+   "Hugo Jair Escalante",
+   "Sérgio Escalera",
+   "Isabelle Guyon",
+   "Xavier Baró",
+   "Yağmur Güçlütürk",
+   "Umut Güçlü",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "Editorial: Artificial Neural Networks as Models of Neural Information Processing",
+  "year": 2017,
+  "date": "2017-12-19",
+  "url": "https://doi.org/10.3389/fncom.2017.00114",
+  "venue": "Frontiers in Computational Neuroscience",
+  "preprint": false,
+  "authors": [
+   "Marcel A. J. van Gerven",
+   "Sander M. Bohté"
+  ]
+ },
+ {
+  "title": "Computational Foundations of Natural Intelligence",
+  "year": 2017,
+  "date": "2017-12-07",
+  "url": "https://doi.org/10.3389/fncom.2017.00112",
+  "venue": "Frontiers in Computational Neuroscience",
+  "preprint": false,
+  "authors": [
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "GP CaKe: Effective brain connectivity with causal kernels",
+  "year": 2017,
+  "date": "2017-12-04",
+  "url": "https://doi.org/10.48550/arxiv.1705.05603",
+  "venue": "neural information processing systems",
+  "preprint": false,
+  "authors": [
+   "Luca Ambrogioni",
+   "Max Hinne",
+   "Marcel A. J. van Gerven",
+   "Eric Maris"
+  ]
+ },
+ {
+  "title": "Reconstructing perceived faces from brain activations with deep adversarial neural decoding",
+  "year": 2017,
+  "date": "2017-12-04",
+  "url": "https://openalex.org/W7237391104",
+  "venue": "neural information processing systems",
+  "preprint": false,
+  "authors": [
+   "Yağmur Güçlütürk",
+   "Umut Güçlü",
+   "Katja Seeliger",
+   "Sander Bosch",
+   "Rob van Lier",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "Visualizing Apparent Personality Analysis with Deep Residual Networks",
+  "year": 2017,
+  "date": "2017-10-01",
+  "url": "https://doi.org/10.1109/iccvw.2017.367",
+  "venue": "IEEE International Conference on Computer Vision Workshops",
+  "preprint": false,
+  "authors": [
+   "Yağmur Güçlütürk",
+   "Sérgio Escalera",
+   "Marcel A. J. van Gerven",
+   "Rob van Lier",
+   "Umut Güçlü",
+   "Marc Pérez",
+   "Hugo Jair Escalante",
+   "Xavier Baró",
+   "Carlos Andújar",
+   "Isabelle Guyon",
+   "Julio C. S. Jacques",
+   "Meysam Madadi"
+  ]
+ },
+ {
+  "title": "Multimodal First Impression Analysis with Deep Residual Networks",
+  "year": 2017,
+  "date": "2017-09-12",
+  "url": "https://doi.org/10.1109/taffc.2017.2751469",
+  "venue": "IEEE Transactions on Affective Computing",
+  "preprint": false,
+  "authors": [
+   "Yağmur Güçlütürk",
+   "Umut Güçlü",
+   "Xavier Baró",
+   "Hugo Jair Escalante",
+   "Isabelle Guyon",
+   "Sérgio Escalera",
+   "Marcel A. J. van Gerven",
+   "Rob van Lier"
+  ]
+ },
+ {
+  "title": "Probing Human Brain Function with Artificial Neural Networks",
+  "year": 2017,
+  "date": "2017-09-11",
+  "url": "https://doi.org/10.1002/9781119159193.ch30",
+  "venue": "Wiley eBooks",
+  "preprint": false,
+  "authors": [
+   "Umut Güçlü",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "Parkinsonian rest tremor can be detected accurately based on neuronal oscillations recorded from the subthalamic nucleus",
+  "year": 2017,
+  "date": "2017-08-09",
+  "url": "https://doi.org/10.1016/j.clinph.2017.07.419",
+  "venue": "Clinical Neurophysiology",
+  "preprint": false,
+  "authors": [
+   "Jan V. Hirschmann",
+   "Jan‐Mathijs Schoffelen",
+   "Alfons Schnitzler",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "Distinct Top-down and Bottom-up Brain Connectivity During Visual Perception and Imagery",
+  "year": 2017,
+  "date": "2017-07-18",
+  "url": "https://doi.org/10.1038/s41598-017-05888-8",
+  "venue": "Scientific Reports",
+  "preprint": false,
+  "authors": [
+   "Nadine Dijkstra",
+   "Peter Zeidman",
+   "Sasha Ondobaka",
+   "Marcel A. J. van Gerven",
+   "Karl John Friston"
+  ]
+ },
+ {
+  "title": "Neural Tuning to Low-Level Features of Speech throughout the Perisylvian Cortex",
+  "year": 2017,
+  "date": "2017-07-17",
+  "url": "https://doi.org/10.1523/jneurosci.0238-17.2017",
+  "venue": "Journal of Neuroscience",
+  "preprint": false,
+  "authors": [
+   "Julia Berezutskaya",
+   "Zachary V. Freudenburg",
+   "Umut Güçlü",
+   "Marcel A. J. van Gerven",
+   "Nick F. Ramsey"
+  ]
+ },
+ {
+  "title": "Convolutional neural network-based encoding and decoding of visual object recognition in space and time",
+  "year": 2017,
+  "date": "2017-07-16",
+  "url": "https://doi.org/10.1016/j.neuroimage.2017.07.018",
+  "venue": "NeuroImage",
+  "preprint": false,
+  "authors": [
+   "Katja Seeliger",
+   "Matthias Fritsche",
+   "Umut Güçlü",
+   "Sanne Schoenmakers",
+   "Jan‐Mathijs Schoffelen",
+   "Sander Bosch",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "Dynamic decomposition of spatiotemporal neural signals",
+  "year": 2017,
+  "date": "2017-05-30",
+  "url": "https://doi.org/10.1371/journal.pcbi.1005540",
+  "venue": "PLoS Computational Biology",
+  "preprint": false,
+  "authors": [
+   "Luca Ambrogioni",
+   "Marcel A. J. van Gerven",
+   "Eric Maris"
+  ]
+ },
+ {
+  "title": "The Kernel Mixture Network: A Nonparametric Method for Conditional Density Estimation of Continuous Random Variables",
+  "year": 2017,
+  "date": "2017-05-19",
+  "url": "https://doi.org/10.48550/arxiv.1705.07111",
+  "venue": "arXiv",
+  "preprint": true,
+  "authors": [
+   "Luca Ambrogioni",
+   "Umut Güçlü",
+   "Marcel A. J. van Gerven",
+   "Eric Maris"
+  ]
+ },
+ {
+  "title": "Deep adversarial neural decoding",
+  "year": 2017,
+  "date": "2017-05-19",
+  "url": "https://doi.org/10.48550/arxiv.1705.07109",
+  "venue": "arXiv",
+  "preprint": true,
+  "authors": [
+   "Yağmur Güçlütürk",
+   "Umut Güçlü",
+   "Katja Seeliger",
+   "Sander Bosch",
+   "Rob van Lier",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "Bayesian estimation of directed functional coupling from brain recordings",
+  "year": 2017,
+  "date": "2017-05-18",
+  "url": "https://doi.org/10.1371/journal.pone.0177359",
+  "venue": "PLoS ONE",
+  "preprint": false,
+  "authors": [
+   "Danilo Benozzo",
+   "Pasi Jylänki",
+   "Emanuele Olivetti",
+   "Paolo Avesani",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "Design of an explainable machine learning challenge for video interviews",
+  "year": 2017,
+  "date": "2017-05-01",
+  "url": "https://doi.org/10.1109/ijcnn.2017.7966320",
+  "venue": "International Joint Conference on Neural Networks (IJCNN)",
+  "preprint": false,
+  "authors": [
+   "Hugo Jair Escalante",
+   "Isabelle Guyon",
+   "Sérgio Escalera",
+   "Julio C. S. Jacques",
+   "Meysam Madadi",
+   "Xavier Baró",
+   "Stéphane Ayache",
+   "Evelyne Viegas",
+   "Yağmur Güçlütürk",
+   "Umut Güçlü",
+   "Marcel A. J. van Gerven",
+   "Rob van Lier"
+  ]
+ },
+ {
+  "title": "End-to-end semantic face segmentation with conditional random fields as convolutional, recurrent and adversarial networks",
+  "year": 2017,
+  "date": "2017-03-09",
+  "url": "https://doi.org/10.48550/arxiv.1703.03305",
+  "venue": "arXiv",
+  "preprint": true,
+  "authors": [
+   "Umut Güçlü",
+   "Yağmur Güçlütürk",
+   "Meysam Madadi",
+   "Sérgio Escalera",
+   "Xavier Baró",
+   "Jordi Gonzàlez",
+   "Rob van Lier",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "Estimating Nonlinear Dynamics with the ConvNet Smoother",
+  "year": 2017,
+  "date": "2017-02-17",
+  "url": "https://doi.org/10.48550/arxiv.1702.05243",
+  "venue": "arXiv",
+  "preprint": true,
+  "authors": [
+   "Luca Ambrogioni",
+   "Umut Güçlü",
+   "Eric Maris",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "Modeling the Dynamics of Human Brain Activity with Recurrent Neural Networks",
+  "year": 2017,
+  "date": "2017-02-09",
+  "url": "https://doi.org/10.3389/fncom.2017.00007",
+  "venue": "Frontiers in Computational Neuroscience",
+  "preprint": false,
+  "authors": [
+   "Umut Güçlü",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "The missing link: Predicting connectomes from noisy and partially observed tract tracing data",
+  "year": 2017,
+  "date": "2017-01-31",
+  "url": "https://doi.org/10.1371/journal.pcbi.1005374",
+  "venue": "PLoS Computational Biology",
+  "preprint": false,
+  "authors": [
+   "Max Hinne",
+   "Annet Meijers",
+   "Rembrandt Bakker",
+   "Paul H. E. Tiesinga",
+   "Morten Mørup",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "Vividness of Visual Imagery Depends on the Neural Overlap with Perception in Visual Areas",
+  "year": 2017,
+  "date": "2017-01-10",
+  "url": "https://doi.org/10.1523/jneurosci.3022-16.2016",
+  "venue": "Journal of Neuroscience",
+  "preprint": false,
+  "authors": [
+   "Nadine Dijkstra",
+   "Sander Bosch",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "NIPS 2016 Workshop on Representation Learning in Artificial and Biological Neural Networks (MLINI 2016)",
+  "year": 2017,
+  "date": "2017-01-06",
+  "url": "https://doi.org/10.48550/arxiv.1701.01437",
+  "venue": "arXiv",
+  "preprint": true,
+  "authors": [
+   "Leila Wehbe",
+   "Anwar O. Núñez-Elizalde",
+   "Marcel A. J. van Gerven",
+   "Irina Rish",
+   "Brian Murphy",
+   "Moritz Grosse‐Wentrup",
+   "Georg Langs",
+   "Guillermo A. Cecchi"
+  ]
+ },
+ {
+  "title": "Inferring the presence of Parkinsonian rest tremor from subthalamic local field potential recordings",
+  "year": 2017,
+  "date": "2017-01-01",
+  "url": "https://openalex.org/W3028148035",
+  "venue": "Movement Disorders",
+  "preprint": false,
+  "authors": [
+   "Jan V. Hirschmann",
+   "Jan‐Mathijs Schoffelen",
+   "Alfons Schnitzler",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "Algorithmic composition of polyphonic music with the WaveCRF",
+  "year": 2017,
+  "date": "2017-01-01",
+  "url": "https://openalex.org/W2773580542",
+  "venue": "Radboud Repository",
+  "preprint": true,
+  "authors": [
+   "Umut Güçlü",
+   "Yağmur Güçlütürk",
+   "Luca Ambrogioni",
+   "Eric Maris",
+   "Rob J van Lier",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "Bayesian model ensembling using meta-trained recurrent neural networks",
+  "year": 2017,
+  "date": "2017-01-01",
+  "url": "https://openalex.org/W2777578922",
+  "venue": "Radboud Repository",
+  "preprint": true,
+  "authors": [
+   "Luca Ambrogioni",
+   "Julia Berezutskaya",
+   "Umut Güçlü",
+   "Eva W. P. van den Borne",
+   "Yağmur Güçlütürk",
+   "Marcel A. J. van Gerven",
+   "Eric Maris"
+  ]
+ },
+ {
+  "title": "Modeling brain responses to perceived speech with LSTM networks",
+  "year": 2017,
+  "date": "2017-01-01",
+  "url": "https://openalex.org/W2779340270",
+  "venue": "Radboud Repository",
+  "preprint": true,
+  "authors": [
+   "Julia Berezutskaya",
+   "Zachary V. Freudenburg",
+   "Nick F. Ramsey",
+   "Umut Güçlü",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "Generalization of an upper bound on the number of nodes needed to achieve linear separability",
+  "year": 2017,
+  "date": "2017-01-01",
+  "url": "https://openalex.org/W2963598962",
+  "venue": "Radboud Repository",
+  "preprint": true,
+  "authors": [
+   "Marjolein Troost",
+   "Katja Seeliger",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "Slice-sampled Bayesian PRF mapping",
+  "year": 2016,
+  "date": "2016-12-13",
+  "url": "https://doi.org/10.1101/093724",
+  "venue": "bioRxiv",
+  "preprint": true,
+  "authors": [
+   "Silvan C. Quax",
+   "Thomas C. van Koppen",
+   "Pasi Jylänki",
+   "Serge O. Dumoulin",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "Let’s Not Waste Time: Using Temporal Information in Clustered Activity Estimation with Spatial Adjacency Restrictions (CAESAR) for Parcellating FMRI Data",
+  "year": 2016,
+  "date": "2016-12-09",
+  "url": "https://doi.org/10.1371/journal.pone.0164703",
+  "venue": "PLoS ONE",
+  "preprint": false,
+  "authors": [
+   "Ronald Johannes Janssen",
+   "Pasi Jylänki",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "Predicting and visualizing psychological attributions with a deep neural network",
+  "year": 2016,
+  "date": "2016-12-01",
+  "url": "https://doi.org/10.1109/icpr.2016.7899598",
+  "venue": "Proceedings - International Conference on Pattern Recognition/Proceedings/International Conference on Pattern Recognition",
+  "preprint": false,
+  "authors": [
+   "Edward Grant",
+   "Stephan Sahm",
+   "Mariam Zabihi",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "Deep Disentangled Representations for Volumetric Reconstruction",
+  "year": 2016,
+  "date": "2016-11-24",
+  "url": "https://doi.org/10.1007/978-3-319-49409-8_22",
+  "venue": "Lecture Notes in Computer Science",
+  "preprint": false,
+  "authors": [
+   "Edward Grant",
+   "Pushmeet Kohli",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "Abnormal connectivity in the sensorimotor network predicts attention deficits in traumatic brain injury",
+  "year": 2016,
+  "date": "2016-11-24",
+  "url": "https://doi.org/10.1007/s00221-016-4841-z",
+  "venue": "Experimental Brain Research",
+  "preprint": false,
+  "authors": [
+   "Elena Shumskaya",
+   "Marcel A. J. van Gerven",
+   "David Gordon Norris",
+   "Pieter E. Vos",
+   "Roy P. C. Kessels"
+  ]
+ },
+ {
+  "title": "Modeling Cognitive Processes with Neural Reinforcement Learning",
+  "year": 2016,
+  "date": "2016-10-29",
+  "url": "https://doi.org/10.1101/084111",
+  "venue": "bioRxiv",
+  "preprint": true,
+  "authors": [
+   "Sander Bosch",
+   "Katja Seeliger",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "Resting-state subcortical functional connectivity in HIV-infected patients on long-term cART",
+  "year": 2016,
+  "date": "2016-10-15",
+  "url": "https://doi.org/10.1007/s11682-016-9632-4",
+  "venue": "Brain Imaging and Behavior",
+  "preprint": false,
+  "authors": [
+   "Marloes A. M. Janssen",
+   "Max Hinne",
+   "Ronald Johannes Janssen",
+   "Marcel A. J. van Gerven",
+   "Stefan C. A. Steens",
+   "Bozena M. Goraj",
+   "Peter P. Koopmans",
+   "Roy P. C. Kessels"
+  ]
+ },
+ {
+  "title": "Convolutional Sketch Inversion",
+  "year": 2016,
+  "date": "2016-09-18",
+  "url": "https://doi.org/10.1007/978-3-319-46604-0_56",
+  "venue": "Lecture Notes in Computer Science",
+  "preprint": false,
+  "authors": [
+   "Yağmur Güçlütürk",
+   "Umut Güçlü",
+   "Rob van Lier",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "McGurk illusion recalibrates subsequent auditory perception",
+  "year": 2016,
+  "date": "2016-09-09",
+  "url": "https://doi.org/10.1038/srep32891",
+  "venue": "Scientific Reports",
+  "preprint": false,
+  "authors": [
+   "Claudia S. Lüttke",
+   "Matthias Ekman",
+   "Marcel A. J. van Gerven",
+   "Floris P. de Lange"
+  ]
+ },
+ {
+  "title": "A primer on encoding models in sensory neuroscience",
+  "year": 2016,
+  "date": "2016-07-18",
+  "url": "https://doi.org/10.1016/j.jmp.2016.06.009",
+  "venue": "Journal of Mathematical Psychology",
+  "preprint": false,
+  "authors": [
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "Brains on Beats",
+  "year": 2016,
+  "date": "2016-06-08",
+  "url": "https://doi.org/10.48550/arxiv.1606.02627",
+  "venue": "arXiv",
+  "preprint": true,
+  "authors": [
+   "Umut Güçlü",
+   "Jordy Thielen",
+   "Michael Hanke",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "Spatiotemporal Dynamics of Cortical Representations during and after Stimulus Presentation",
+  "year": 2016,
+  "date": "2016-05-09",
+  "url": "https://doi.org/10.3389/fnsys.2016.00042",
+  "venue": "Frontiers in Systems Neuroscience",
+  "preprint": false,
+  "authors": [
+   "Marieke E. van de Nieuwenhuijzen",
+   "Eva W. P. van den Borne",
+   "Ole B. Jensen",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "Decoding of task-relevant and task-irrelevant intracranial EEG representations",
+  "year": 2016,
+  "date": "2016-05-03",
+  "url": "https://doi.org/10.1016/j.neuroimage.2016.05.008",
+  "venue": "NeuroImage",
+  "preprint": false,
+  "authors": [
+   "Marieke E. van de Nieuwenhuijzen",
+   "Nikolai Axmacher",
+   "Juergen Fell",
+   "Carina Renate Oehrn",
+   "Ole B. Jensen",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "Regularizing Solutions to the MEG Inverse Problem Using Space-Time Separable Covariance Functions",
+  "year": 2016,
+  "date": "2016-04-17",
+  "url": "https://doi.org/10.48550/arxiv.1604.04931",
+  "venue": "arXiv",
+  "preprint": true,
+  "authors": [
+   "Arno Solin",
+   "Pasi Jylänki",
+   "Jaakko Kauramäki",
+   "Tom M. Heskes",
+   "Marcel A. J. van Gerven",
+   "Simo Särkkä"
+  ]
+ },
+ {
+  "title": "The spatiotemporal dynamics of binocular rivalry: evidence for increased top-down flow prior to a perceptual switch",
+  "year": 2016,
+  "date": "2016-03-09",
+  "url": "https://doi.org/10.1093/nc/niw003",
+  "venue": "Neuroscience of Consciousness",
+  "preprint": false,
+  "authors": [
+   "Nadine Dijkstra",
+   "Marieke E. van de Nieuwenhuijzen",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "Predictability of depression severity based on posterior alpha oscillations",
+  "year": 2016,
+  "date": "2016-01-08",
+  "url": "https://doi.org/10.1016/j.clinph.2015.12.018",
+  "venue": "Clinical Neurophysiology",
+  "preprint": false,
+  "authors": [
+   "Haiteng Jiang",
+   "Tzvetan G. Popov",
+   "Pasi Jylänki",
+   "K. Bi",
+   "Zhijian Yao",
+   "Qing Lü",
+   "Ole B. Jensen",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "Preference for Audiovisual Speech Congruency in Superior Temporal Cortex",
+  "year": 2016,
+  "date": "2016-01-01",
+  "url": "https://doi.org/10.1162/jocn_a_00874",
+  "venue": "Journal of Cognitive Neuroscience",
+  "preprint": false,
+  "authors": [
+   "Claudia S. Lüttke",
+   "Matthias Ekman",
+   "Marcel A. J. van Gerven",
+   "Floris P. de Lange"
+  ]
+ },
+ {
+  "title": "Improving semantic video segmentation by dynamic scene integration",
+  "year": 2016,
+  "date": "2016-01-01",
+  "url": "https://openalex.org/W2799365308",
+  "venue": "",
+  "preprint": false,
+  "authors": [
+   "Farhad Ghazvinian Zanjani",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "Increasingly complex representations of natural movies across the dorsal stream are shared between subjects",
+  "year": 2015,
+  "date": "2015-12-24",
+  "url": "https://doi.org/10.1016/j.neuroimage.2015.12.036",
+  "venue": "NeuroImage",
+  "preprint": false,
+  "authors": [
+   "Umut Güçlü",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "Bayesian Estimation of Conditional Independence Graphs Improves Functional Connectivity Estimates",
+  "year": 2015,
+  "date": "2015-11-05",
+  "url": "https://doi.org/10.1371/journal.pcbi.1004534",
+  "venue": "PLoS Computational Biology",
+  "preprint": false,
+  "authors": [
+   "Max Hinne",
+   "Ronald Johannes Janssen",
+   "Tom M. Heskes",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "Semantic vector space models predict neural responses to complex visual stimuli",
+  "year": 2015,
+  "date": "2015-10-15",
+  "url": "https://doi.org/10.48550/arxiv.1510.04738",
+  "venue": "arXiv",
+  "preprint": true,
+  "authors": [
+   "Umut Güçlü",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "Deep Neural Networks Reveal a Gradient in the Complexity of Neural Representations across the Ventral Stream",
+  "year": 2015,
+  "date": "2015-07-08",
+  "url": "https://doi.org/10.1523/jneurosci.5023-14.2015",
+  "venue": "Journal of Neuroscience",
+  "preprint": false,
+  "authors": [
+   "Umut Güçlü",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "Probabilistic model-based functional parcellation reveals a robust, fine-grained subdivision of the striatum",
+  "year": 2015,
+  "date": "2015-07-08",
+  "url": "https://doi.org/10.1016/j.neuroimage.2015.06.084",
+  "venue": "NeuroImage",
+  "preprint": false,
+  "authors": [
+   "Ronald Johannes Janssen",
+   "Pasi Jylänki",
+   "Roy P. C. Kessels",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "Hidden Markov Models for Reading Words from the Human Brain",
+  "year": 2015,
+  "date": "2015-06-01",
+  "url": "https://doi.org/10.1109/prni.2015.31",
+  "venue": "International Workshop on Pattern Recognition in NeuroImaging",
+  "preprint": false,
+  "authors": [
+   "Sanne Schoenmakers",
+   "Tom M. Heskes",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "Measuring directionality between neuronal oscillations of different frequencies",
+  "year": 2015,
+  "date": "2015-05-27",
+  "url": "https://doi.org/10.1016/j.neuroimage.2015.05.044",
+  "venue": "NeuroImage",
+  "preprint": false,
+  "authors": [
+   "Haiteng Jiang",
+   "Ali Bahramisharif",
+   "Marcel A. J. van Gerven",
+   "Ole B. Jensen"
+  ]
+ },
+ {
+  "title": "Modality-specific Alpha Modulations Facilitate Long-term Memory Encoding in the Presence of Distracters",
+  "year": 2015,
+  "date": "2015-03-01",
+  "url": "https://doi.org/10.1162/jocn_a_00726",
+  "venue": "Journal of Cognitive Neuroscience",
+  "preprint": false,
+  "authors": [
+   "Haiteng Jiang",
+   "Marcel A. J. van Gerven",
+   "Ole B. Jensen"
+  ]
+ },
+ {
+  "title": "Gaussian mixture models and semantic gating improve reconstructions from human brain activity",
+  "year": 2015,
+  "date": "2015-01-30",
+  "url": "https://doi.org/10.3389/fncom.2014.00173",
+  "venue": "Frontiers in Computational Neuroscience",
+  "preprint": false,
+  "authors": [
+   "Sanne Schoenmakers",
+   "Umut Güçlü",
+   "Marcel A. J. van Gerven",
+   "Tom M. Heskes"
+  ]
+ },
+ {
+  "title": "Probabilistic Clustering of the Human Connectome Identifies Communities and Hubs",
+  "year": 2015,
+  "date": "2015-01-30",
+  "url": "https://doi.org/10.1371/journal.pone.0117179",
+  "venue": "PLoS ONE",
+  "preprint": false,
+  "authors": [
+   "Max Hinne",
+   "Matthias Ekman",
+   "Ronald Johannes Janssen",
+   "Tom M. Heskes",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "Spreading Codes Enables the Blind Estimation of the Hemodynamic Response with Short-Events Sequences",
+  "year": 2015,
+  "date": "2015-01-06",
+  "url": "https://doi.org/10.1142/s012906571450035x",
+  "venue": "International Journal of Neural Systems",
+  "preprint": false,
+  "authors": [
+   "Miguel Angel Lopez-Gordo",
+   "Daniel Morillo",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "Predicting the Semantic Category of Internally Generated Words from Neuromagnetic Recordings",
+  "year": 2015,
+  "date": "2015-01-01",
+  "url": "https://doi.org/10.1162/jocn_a_00690",
+  "venue": "Journal of Cognitive Neuroscience",
+  "preprint": false,
+  "authors": [
+   "Irina Simanova",
+   "Marcel A. J. van Gerven",
+   "Robert Oostenveld",
+   "Peter Hagoort"
+  ]
+ },
+ {
+  "title": "Quantifying uncertainty in brain network measures using Bayesian connectomics",
+  "year": 2014,
+  "date": "2014-10-08",
+  "url": "https://doi.org/10.3389/fncom.2014.00126",
+  "venue": "Frontiers in Computational Neuroscience",
+  "preprint": false,
+  "authors": [
+   "Ronald Johannes Janssen",
+   "Max Hinne",
+   "Tom M. Heskes",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "Learning and comparison of visual feature representations",
+  "year": 2014,
+  "date": "2014-08-22",
+  "url": "https://doi.org/10.1167/14.10.1473",
+  "venue": "Journal of Vision",
+  "preprint": false,
+  "authors": [
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "Unsupervised Feature Learning Improves Prediction of Human Brain Activity in Response to Natural Images",
+  "year": 2014,
+  "date": "2014-08-07",
+  "url": "https://doi.org/10.1371/journal.pcbi.1003724",
+  "venue": "PLoS Computational Biology",
+  "preprint": false,
+  "authors": [
+   "Umut Güçlü",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "Gaussian mixture models improve fMRI-based image reconstruction",
+  "year": 2014,
+  "date": "2014-06-01",
+  "url": "https://doi.org/10.1109/prni.2014.6858542",
+  "venue": "International Workshop on Pattern Recognition in NeuroImaging",
+  "preprint": false,
+  "authors": [
+   "Sanne Schoenmakers",
+   "Marcel A. J. van Gerven",
+   "Tom M. Heskes"
+  ]
+ },
+ {
+  "title": "Efficient sampling of Gaussian graphical models using conditional Bayes factors",
+  "year": 2014,
+  "date": "2014-03-01",
+  "url": "https://doi.org/10.1002/sta4.66",
+  "venue": "Stat",
+  "preprint": false,
+  "authors": [
+   "Max Hinne",
+   "Alex Lenkoski",
+   "Tom M. Heskes",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "Exploring the Impact of Target Eccentricity and Task Difficulty on Covert Visual Spatial Attention and Its Implications for Brain Computer Interfacing",
+  "year": 2013,
+  "date": "2013-12-03",
+  "url": "https://doi.org/10.1371/journal.pone.0080489",
+  "venue": "PLoS ONE",
+  "preprint": false,
+  "authors": [
+   "Linsey Roijendijk",
+   "Jason D. R. Farquhar",
+   "Marcel A. J. van Gerven",
+   "Ole B. Jensen",
+   "Stan C. A. M. Gielen"
+  ]
+ },
+ {
+  "title": "Propagating Neocortical Gamma Bursts Are Coordinated by Traveling Alpha Waves",
+  "year": 2013,
+  "date": "2013-11-27",
+  "url": "https://doi.org/10.1523/jneurosci.2455-13.2013",
+  "venue": "Journal of Neuroscience",
+  "preprint": false,
+  "authors": [
+   "Ali Bahramisharif",
+   "Marcel A. J. van Gerven",
+   "Erik J. Aarnoutse",
+   "Manuel R. Mercier",
+   "Theodore H. Schwartz",
+   "John J. Foxe",
+   "Nick F. Ramsey",
+   "Ole B. Jensen"
+  ]
+ },
+ {
+  "title": "Online decoding of object‐based attention using real‐time fMRI",
+  "year": 2013,
+  "date": "2013-11-11",
+  "url": "https://doi.org/10.1111/ejn.12405",
+  "venue": "European Journal of Neuroscience",
+  "preprint": false,
+  "authors": [
+   "Adnan Muhammad Niazi",
+   "Philip L. C. van den Broek",
+   "Stefan Klanke",
+   "Markus Barth",
+   "Mannes Poel",
+   "Peter Desain",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "Structurally-informed Bayesian functional connectivity analysis",
+  "year": 2013,
+  "date": "2013-10-10",
+  "url": "https://doi.org/10.1016/j.neuroimage.2013.09.075",
+  "venue": "NeuroImage",
+  "preprint": false,
+  "authors": [
+   "Max Hinne",
+   "Luca Ambrogioni",
+   "Ronald Johannes Janssen",
+   "Tom M. Heskes",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "Prior Expectations Bias Sensory Representations in Visual Cortex",
+  "year": 2013,
+  "date": "2013-10-09",
+  "url": "https://doi.org/10.1523/jneurosci.0742-13.2013",
+  "venue": "Journal of Neuroscience",
+  "preprint": false,
+  "authors": [
+   "Peter Kok",
+   "Gijs Joost Brouwer",
+   "Marcel A. J. van Gerven",
+   "Floris P. de Lange"
+  ]
+ },
+ {
+  "title": "Bayesian Sparse Partial Least Squares",
+  "year": 2013,
+  "date": "2013-09-18",
+  "url": "https://doi.org/10.1162/neco_a_00524",
+  "venue": "Neural Computation",
+  "preprint": false,
+  "authors": [
+   "Diego Vidaurre",
+   "Marcel A. J. van Gerven",
+   "Concha Bielza",
+   "Pedro Larrañaga",
+   "Tom M. Heskes"
+  ]
+ },
+ {
+  "title": "MEG-based decoding of the spatiotemporal dynamics of visual category perception",
+  "year": 2013,
+  "date": "2013-08-06",
+  "url": "https://doi.org/10.1016/j.neuroimage.2013.07.075",
+  "venue": "NeuroImage",
+  "preprint": false,
+  "authors": [
+   "Marieke E. van de Nieuwenhuijzen",
+   "Alexander R. Backus",
+   "Ali Bahramisharif",
+   "Christian F. Doeller",
+   "Ole B. Jensen",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "Bayesian Modeling of Brain Networks",
+  "year": 2013,
+  "date": "2013-08-01",
+  "url": "https://openalex.org/W2564913423",
+  "venue": "",
+  "preprint": false,
+  "authors": [
+   "Tom M. Heskes",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "Linear reconstruction of perceived images from human brain activity",
+  "year": 2013,
+  "date": "2013-07-22",
+  "url": "https://doi.org/10.1016/j.neuroimage.2013.07.043",
+  "venue": "NeuroImage",
+  "preprint": false,
+  "authors": [
+   "Sanne Schoenmakers",
+   "Markus Barth",
+   "Tom M. Heskes",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "Distinguishing between target and nontarget fixations in a visual search task using fixation-related potentials",
+  "year": 2013,
+  "date": "2013-07-17",
+  "url": "https://doi.org/10.1167/13.3.17",
+  "venue": "Journal of Vision",
+  "preprint": false,
+  "authors": [
+   "Anne-Marie Brouwer",
+   "Boris Reuderink",
+   "Joris Vincent",
+   "Marcel A. J. van Gerven",
+   "Jan B. F. van Erp"
+  ]
+ },
+ {
+  "title": "Detecting Semantic Priming at the Single-Trial Level",
+  "year": 2013,
+  "date": "2013-04-02",
+  "url": "https://doi.org/10.1371/journal.pone.0060377",
+  "venue": "PLoS ONE",
+  "preprint": false,
+  "authors": [
+   "Jeroen Geuze",
+   "Marcel A. J. van Gerven",
+   "Jason D. R. Farquhar",
+   "Peter Desain"
+  ]
+ },
+ {
+  "title": "Decoding the memorization of individual stimuli with direct human brain recordings",
+  "year": 2013,
+  "date": "2013-01-05",
+  "url": "https://doi.org/10.1016/j.neuroimage.2012.12.059",
+  "venue": "NeuroImage",
+  "preprint": false,
+  "authors": [
+   "Marcel A. J. van Gerven",
+   "Eric Maris",
+   "Michael R. Sperling",
+   "Ashwini Dayal Sharan",
+   "Brian Litt",
+   "Christopher Anderson",
+   "Gordon H. Baltuch",
+   "Joshua J. Jacobs"
+  ]
+ },
+ {
+  "title": "Unsupervised Learning of Features for Bayesian Decoding in Functional Magnetic Resonance Imaging",
+  "year": 2013,
+  "date": "2013-01-01",
+  "url": "https://openalex.org/W2181853245",
+  "venue": "",
+  "preprint": false,
+  "authors": [
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "Modality-Independent Decoding of Semantic Information from the Human Brain",
+  "year": 2012,
+  "date": "2012-10-12",
+  "url": "https://doi.org/10.1093/cercor/bhs324",
+  "venue": "Cerebral Cortex",
+  "preprint": false,
+  "authors": [
+   "Irina Simanova",
+   "Peter Hagoort",
+   "Robert Oostenveld",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "Bayesian inference of structural brain networks",
+  "year": 2012,
+  "date": "2012-10-04",
+  "url": "https://doi.org/10.1016/j.neuroimage.2012.09.068",
+  "venue": "NeuroImage",
+  "preprint": false,
+  "authors": [
+   "Max Hinne",
+   "Tom M. Heskes",
+   "Christian F. Beckmann",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "A Linear Gaussian Framework for Decoding of Perceived Images",
+  "year": 2012,
+  "date": "2012-07-01",
+  "url": "https://doi.org/10.1109/prni.2012.10",
+  "venue": "International Workshop on Pattern Recognition in NeuroImaging",
+  "preprint": false,
+  "authors": [
+   "Marcel A. J. van Gerven",
+   "Tom M. Heskes"
+  ]
+ },
+ {
+  "title": "On the decoding of intracranial data using sparse orthonormalized partial least squares",
+  "year": 2012,
+  "date": "2012-03-14",
+  "url": "https://doi.org/10.1088/1741-2560/9/2/026017",
+  "venue": "Journal of Neural Engineering",
+  "preprint": false,
+  "authors": [
+   "Marcel A. J. van Gerven",
+   "Zenas C. Chao",
+   "Tom M. Heskes"
+  ]
+ },
+ {
+  "title": "Covert Attention as a Paradigm for Subject-Independent Brain-Computer Interfacing",
+  "year": 2012,
+  "date": "2012-01-01",
+  "url": "https://doi.org/10.1007/978-3-642-34713-9_20",
+  "venue": "Lecture Notes in Computer Science",
+  "preprint": false,
+  "authors": [
+   "Hans J. P. Wouters",
+   "Marcel A. J. van Gerven",
+   "Matthias Sebastian Treder",
+   "Tom M. Heskes",
+   "Ali Bahramisharif"
+  ]
+ },
+ {
+  "title": "The Dynamic Beamformer",
+  "year": 2012,
+  "date": "2012-01-01",
+  "url": "https://doi.org/10.1007/978-3-642-34713-9_19",
+  "venue": "Lecture Notes in Computer Science",
+  "preprint": false,
+  "authors": [
+   "Ali Bahramisharif",
+   "Marcel A. J. van Gerven",
+   "Jan‐Mathijs Schoffelen",
+   "Zoubin Ghahramani",
+   "Tom M. Heskes"
+  ]
+ },
+ {
+  "title": "Sequence learning induces stimulus specific changes in resting-state brain connectivity on multiple timescales",
+  "year": 2012,
+  "date": "2012-01-01",
+  "url": "https://openalex.org/W1921435509",
+  "venue": "Radboud Repository",
+  "preprint": true,
+  "authors": [
+   "Alexander R. Backus",
+   "Marcel A. J. van Gerven",
+   "Ole B. Jensen",
+   "Christian F. Doeller"
+  ]
+ },
+ {
+  "title": "Dynamic LIMIDS",
+  "year": 2011,
+  "date": "2011-11-17",
+  "url": "https://doi.org/10.4018/978-1-60960-165-2.ch008",
+  "venue": "IGI Global eBooks",
+  "preprint": false,
+  "authors": [
+   "Francisco Javier Díez",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "On the use of interaction error potentials for adaptive brain computer interfaces",
+  "year": 2011,
+  "date": "2011-06-13",
+  "url": "https://doi.org/10.1016/j.neunet.2011.05.006",
+  "venue": "Neural Networks",
+  "preprint": false,
+  "authors": [
+   "Alberto Llera",
+   "Marcel A. J. van Gerven",
+   "Vicenç Gómez",
+   "Ole B. Jensen",
+   "Hilbert J. Kappen"
+  ]
+ },
+ {
+  "title": "Dynamic decoding of ongoing perception",
+  "year": 2011,
+  "date": "2011-05-20",
+  "url": "https://doi.org/10.1016/j.neuroimage.2011.05.020",
+  "venue": "NeuroImage",
+  "preprint": false,
+  "authors": [
+   "Marcel A. J. van Gerven",
+   "Peter Kok",
+   "Floris P. de Lange",
+   "Tom M. Heskes"
+  ]
+ },
+ {
+  "title": "Brain-computer interfacing using modulations of alpha activity induced by covert shifts of attention",
+  "year": 2011,
+  "date": "2011-05-05",
+  "url": "https://doi.org/10.1186/1743-0003-8-24",
+  "venue": "Journal of NeuroEngineering and Rehabilitation",
+  "preprint": false,
+  "authors": [
+   "Matthias Sebastian Treder",
+   "Ali Bahramisharif",
+   "Nico M. Schmidt",
+   "Marcel A. J. van Gerven",
+   "Benjamin Blankertz"
+  ]
+ },
+ {
+  "title": "Lateralized responses during covert attention are modulated by target eccentricity",
+  "year": 2011,
+  "date": "2011-01-06",
+  "url": "https://doi.org/10.1016/j.neulet.2011.01.003",
+  "venue": "Neuroscience Letters",
+  "preprint": false,
+  "authors": [
+   "Ali Bahramisharif",
+   "Tom M. Heskes",
+   "Ole B. Jensen",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "Using Brain–Computer Interfaces and Brain-State Dependent Stimulation as Tools in Cognitive Neuroscience",
+  "year": 2011,
+  "date": "2011-01-01",
+  "url": "https://doi.org/10.3389/fpsyg.2011.00100",
+  "venue": "Frontiers in Psychology",
+  "preprint": false,
+  "authors": [
+   "Ole B. Jensen",
+   "Ali Bahramisharif",
+   "Robert Oostenveld",
+   "Stefan Klanke",
+   "Avgis Hadjipapas",
+   "Yuka O. Okazaki",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "A Markov Random Field Approach to Neural Encoding and Decoding",
+  "year": 2011,
+  "date": "2011-01-01",
+  "url": "https://doi.org/10.1007/978-3-642-21738-8_1",
+  "venue": "Lecture Notes in Computer Science",
+  "preprint": false,
+  "authors": [
+   "Marcel A. J. van Gerven",
+   "Eric Maris",
+   "Tom M. Heskes"
+  ]
+ },
+ {
+  "title": "Identifying Object Categories from Event-Related EEG: Toward Decoding of Conceptual Representations",
+  "year": 2010,
+  "date": "2010-12-30",
+  "url": "https://doi.org/10.1371/journal.pone.0014465",
+  "venue": "PLoS ONE",
+  "preprint": false,
+  "authors": [
+   "Irina Simanova",
+   "Marcel A. J. van Gerven",
+   "Robert Oostenveld",
+   "Peter Hagoort"
+  ]
+ },
+ {
+  "title": "Neural Decoding with Hierarchical Generative Models",
+  "year": 2010,
+  "date": "2010-09-21",
+  "url": "https://doi.org/10.1162/neco_a_00047",
+  "venue": "Neural Computation",
+  "preprint": false,
+  "authors": [
+   "Marcel A. J. van Gerven",
+   "Floris P. de Lange",
+   "Tom M. Heskes"
+  ]
+ },
+ {
+  "title": "Concept Classification with Bayesian Multi-task Learning",
+  "year": 2010,
+  "date": "2010-06-06",
+  "url": "https://openalex.org/W1506798580",
+  "venue": "MPG.PuRe",
+  "preprint": true,
+  "authors": [
+   "Marcel A. J. van Gerven",
+   "Irina Simanova"
+  ]
+ },
+ {
+  "title": "Covert attention allows for continuous control of brain–computer interfaces",
+  "year": 2010,
+  "date": "2010-04-19",
+  "url": "https://doi.org/10.1111/j.1460-9568.2010.07174.x",
+  "venue": "European Journal of Neuroscience",
+  "preprint": false,
+  "authors": [
+   "Ali Bahramisharif",
+   "Marcel A. J. van Gerven",
+   "Tom M. Heskes",
+   "Ole B. Jensen"
+  ]
+ },
+ {
+  "title": "Design Issues for Pen-Centric Interactive Maps",
+  "year": 2010,
+  "date": "2010-01-01",
+  "url": "https://doi.org/10.1007/978-3-642-11688-9_10",
+  "venue": "Studies in Computational Intelligence",
+  "preprint": false,
+  "authors": [
+   "Louis G. Vuurpijl",
+   "D.J.M. Willems",
+   "Ralph Niels",
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "Sparse orthonormalized partial least squares",
+  "year": 2010,
+  "date": "2010-01-01",
+  "url": "https://openalex.org/W1540778917",
+  "venue": "Radboud Repository",
+  "preprint": true,
+  "authors": [
+   "Marcel A. J. van Gerven",
+   "Tom M. Heskes"
+  ]
+ },
+ {
+  "title": "A Markovian Model for Carcinoid Tumors",
+  "year": 2010,
+  "date": "2010-01-01",
+  "url": "https://openalex.org/W2151306384",
+  "venue": "Radboud Repository",
+  "preprint": true,
+  "authors": [
+   "Marcel A. J. van Gerven",
+   "Francisco Javier Díez"
+  ]
+ },
+ {
+  "title": "Bayesian Source Localization with the Multivariate Laplace Prior",
+  "year": 2009,
+  "date": "2009-12-07",
+  "url": "https://openalex.org/W2159375150",
+  "venue": "neural information processing systems",
+  "preprint": false,
+  "authors": [
+   "Marcel A. J. van Gerven",
+   "Botond Cseke",
+   "Robert Oostenveld",
+   "Tom M. Heskes"
+  ]
+ },
+ {
+  "title": "Efficient Bayesian multivariate fMRI analysis using a sparsifying spatio-temporal prior",
+  "year": 2009,
+  "date": "2009-12-03",
+  "url": "https://doi.org/10.1016/j.neuroimage.2009.11.064",
+  "venue": "NeuroImage",
+  "preprint": false,
+  "authors": [
+   "Marcel A. J. van Gerven",
+   "Botond Cseke",
+   "Floris P. de Lange",
+   "Tom M. Heskes"
+  ]
+ },
+ {
+  "title": "The brain–computer interface cycle",
+  "year": 2009,
+  "date": "2009-07-22",
+  "url": "https://doi.org/10.1088/1741-2560/6/4/041001",
+  "venue": "Journal of Neural Engineering",
+  "preprint": false,
+  "authors": [
+   "Marcel A. J. van Gerven",
+   "Jason D. R. Farquhar",
+   "Rebecca Schaefer",
+   "Rutger J. Vlek",
+   "Jeroen Geuze",
+   "Anton Nijholt",
+   "Nick F. Ramsey",
+   "Pim Haselager",
+   "Louis G. Vuurpijl",
+   "Stan C. A. M. Gielen",
+   "Peter Desain"
+  ]
+ },
+ {
+  "title": "Selecting features for BCI control based on a covert spatial attention paradigm",
+  "year": 2009,
+  "date": "2009-06-24",
+  "url": "https://doi.org/10.1016/j.neunet.2009.06.004",
+  "venue": "Neural Networks",
+  "preprint": false,
+  "authors": [
+   "Marcel A. J. van Gerven",
+   "Ali Bahramisharif",
+   "Tom M. Heskes",
+   "Ole B. Jensen"
+  ]
+ },
+ {
+  "title": "Interpreting single trial data using groupwise regularisation",
+  "year": 2009,
+  "date": "2009-03-12",
+  "url": "https://doi.org/10.1016/j.neuroimage.2009.02.041",
+  "venue": "NeuroImage",
+  "preprint": false,
+  "authors": [
+   "Marcel A. J. van Gerven",
+   "Christian W. Hesse",
+   "Ole B. Jensen",
+   "Tom M. Heskes"
+  ]
+ },
+ {
+  "title": "Iconic and multi-stroke gesture recognition",
+  "year": 2009,
+  "date": "2009-02-08",
+  "url": "https://doi.org/10.1016/j.patcog.2009.01.030",
+  "venue": "Pattern Recognition",
+  "preprint": false,
+  "authors": [
+   "D.J.M. Willems",
+   "Ralph Niels",
+   "Marcel A. J. van Gerven",
+   "Louis G. Vuurpijl"
+  ]
+ },
+ {
+  "title": "Attention modulations of posterior alpha as a control signal for two-dimensional brain–computer interfaces",
+  "year": 2009,
+  "date": "2009-01-30",
+  "url": "https://doi.org/10.1016/j.jneumeth.2009.01.016",
+  "venue": "Journal of Neuroscience Methods",
+  "preprint": false,
+  "authors": [
+   "Marcel A. J. van Gerven",
+   "Ole B. Jensen"
+  ]
+ },
+ {
+  "title": "Exploring the impact of alternative feature representations on BCI classification",
+  "year": 2009,
+  "date": "2009-01-01",
+  "url": "https://openalex.org/W2396957958",
+  "venue": "The European Symposium on Artificial Neural Networks",
+  "preprint": false,
+  "authors": [
+   "Ali Bahramisharif",
+   "Marcel A. J. van Gerven",
+   "Tom M. Heskes"
+  ]
+ },
+ {
+  "title": "Does the immune system have an influence on malaria parasite gene expression",
+  "year": 2009,
+  "date": "2009-01-01",
+  "url": "https://openalex.org/W102671982",
+  "venue": "",
+  "preprint": false,
+  "authors": [
+   "Adriana Birlutiu",
+   "Marcel A. J. van Gerven",
+   "Tom M. Heskes"
+  ]
+ },
+ {
+  "title": "Modulations in alpha activity by covert attention: a new 2D control signal for BCI",
+  "year": 2009,
+  "date": "2009-01-01",
+  "url": "https://openalex.org/W1501640060",
+  "venue": "",
+  "preprint": false,
+  "authors": [
+   "Marcel A. J. van Gerven",
+   "Ali Bahramisharif",
+   "Ole B. Jensen"
+  ]
+ },
+ {
+  "title": "Dynamic Bayesian networks as prognostic models for clinical patient management",
+  "year": 2008,
+  "date": "2008-02-06",
+  "url": "https://doi.org/10.1016/j.jbi.2008.01.006",
+  "venue": "Journal of Biomedical Informatics",
+  "preprint": false,
+  "authors": [
+   "Marcel A. J. van Gerven",
+   "Babs G. Taal",
+   "Peter J. F. Lucas"
+  ]
+ },
+ {
+  "title": "L1/Lp regularization of Differences",
+  "year": 2008,
+  "date": "2008-01-01",
+  "url": "https://openalex.org/W1598521372",
+  "venue": "CTIT technical reports series",
+  "preprint": false,
+  "authors": [
+   "Marcel A. J. van Gerven",
+   "Tom M. Heskes"
+  ]
+ },
+ {
+  "title": "A generic qualitative characterization of independence of causal influence",
+  "year": 2007,
+  "date": "2007-09-20",
+  "url": "https://doi.org/10.1016/j.ijar.2007.08.012",
+  "venue": "International Journal of Approximate Reasoning",
+  "preprint": false,
+  "authors": [
+   "Marcel A. J. van Gerven",
+   "Peter J. F. Lucas",
+   "Th.P. van der Weide"
+  ]
+ },
+ {
+  "title": "Selecting treatment strategies with dynamic limited-memory influence diagrams",
+  "year": 2007,
+  "date": "2007-06-28",
+  "url": "https://doi.org/10.1016/j.artmed.2007.04.004",
+  "venue": "Artificial Intelligence in Medicine",
+  "preprint": false,
+  "authors": [
+   "Marcel A. J. van Gerven",
+   "Francisco Javier Díez",
+   "Babs G. Taal",
+   "Peter J. F. Lucas"
+  ]
+ },
+ {
+  "title": "The Role of Background Knowledge in Bayesian Classification",
+  "year": 2007,
+  "date": "2007-01-01",
+  "url": "https://doi.org/10.1007/978-3-540-68996-6_18",
+  "venue": "Studies in Fuzziness and Soft Computing",
+  "preprint": false,
+  "authors": [
+   "Marcel A. J. van Gerven",
+   "Peter J. F. Lucas"
+  ]
+ },
+ {
+  "title": "Approximate Inference in Graphical Models using Tensor Decompositions",
+  "year": 2007,
+  "date": "2007-01-01",
+  "url": "https://openalex.org/W2138726763",
+  "venue": "",
+  "preprint": false,
+  "authors": [
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "Tensor Decompositions for Probabilistic Classification",
+  "year": 2007,
+  "date": "2007-01-01",
+  "url": "https://openalex.org/W2149942227",
+  "venue": "",
+  "preprint": false,
+  "authors": [
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "Predicting carcinoid heart disease with the noisy-threshold classifier",
+  "year": 2006,
+  "date": "2006-11-21",
+  "url": "https://doi.org/10.1016/j.artmed.2006.09.003",
+  "venue": "Artificial Intelligence in Medicine",
+  "preprint": false,
+  "authors": [
+   "Marcel A. J. van Gerven",
+   "Rasa Jurgelenaite",
+   "Babs G. Taal",
+   "Tom M. Heskes",
+   "Peter J. F. Lucas"
+  ]
+ },
+ {
+  "title": "Selecting Strategies for Infinite-Horizon Dynamic LIMIDs",
+  "year": 2006,
+  "date": "2006-01-01",
+  "url": "https://openalex.org/W2496336686",
+  "venue": "Probabilistic Graphical Models",
+  "preprint": false,
+  "authors": [
+   "Marcel A. J. van Gerven",
+   "Francisco Javier Díez"
+  ]
+ },
+ {
+  "title": "Structure and Parameters of a Bayesian Network for Carcinoid Prognosis",
+  "year": 2006,
+  "date": "2006-01-01",
+  "url": "https://openalex.org/W2567469262",
+  "venue": "CTIT technical reports series",
+  "preprint": false,
+  "authors": [
+   "Marcel A. J. van Gerven",
+   "Babs G. Taal"
+  ]
+ },
+ {
+  "title": "Efficient Bayesian Inference by Factorizing Conditional Probability Distributions",
+  "year": 2006,
+  "date": "2006-01-01",
+  "url": "https://openalex.org/W2585779104",
+  "venue": "CTIT technical reports series",
+  "preprint": false,
+  "authors": [
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "Prognosis of High-Grade Carcinoid Tumors using Dynamic Limited Memory Influence Diagrams",
+  "year": 2006,
+  "date": "2006-01-01",
+  "url": "https://openalex.org/W1559844631",
+  "venue": "",
+  "preprint": false,
+  "authors": [
+   "Marcel A. J. van Gerven",
+   "Francisco Javier Díez",
+   "Barbara G. Taal",
+   "Peter J. F. Lucas"
+  ]
+ },
+ {
+  "title": "Bayesian brain-computer interfacing interpretation of patient intentions from single-trial EEG",
+  "year": 2006,
+  "date": "2006-01-01",
+  "url": "https://openalex.org/W2587011993",
+  "venue": "",
+  "preprint": false,
+  "authors": [
+   "Marcel A. J. van Gerven",
+   "Ole B. Jensen",
+   "Tom M. Heskes"
+  ]
+ },
+ {
+  "title": "Using Background Knowledge to Construct Bayesian Classifiers for Data-Poor Domains",
+  "year": 2005,
+  "date": "2005-01-01",
+  "url": "https://doi.org/10.1007/1-84628-102-4_20",
+  "venue": "Springer eBooks",
+  "preprint": false,
+  "authors": [
+   "Marcel A. J. van Gerven",
+   "Peter J. F. Lucas"
+  ]
+ },
+ {
+  "title": "A Qualitative Characterisation of Causal Independence Models Using Boolean Polynomials",
+  "year": 2005,
+  "date": "2005-01-01",
+  "url": "https://doi.org/10.1007/11518655_22",
+  "venue": "Lecture Notes in Computer Science",
+  "preprint": false,
+  "authors": [
+   "Marcel A. J. van Gerven",
+   "Peter J. F. Lucas",
+   "Theo van der Weide"
+  ]
+ },
+ {
+  "title": "Guidelines for Probabilistic Model Qualification",
+  "year": 2005,
+  "date": "2005-01-01",
+  "url": "https://openalex.org/W24334866",
+  "venue": "Belgium-Netherlands Conference on Artificial Intelligence",
+  "preprint": false,
+  "authors": [
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "Compact factorizations of probability distributions",
+  "year": 2005,
+  "date": "2005-01-01",
+  "url": "https://openalex.org/W2122465419",
+  "venue": "",
+  "preprint": false,
+  "authors": [
+   "Marcel A. J. van Gerven"
+  ]
+ },
+ {
+  "title": "Employing Maximum Mutual Information for Bayesian Classification",
+  "year": 2004,
+  "date": "2004-01-01",
+  "url": "https://doi.org/10.1007/978-3-540-30547-7_20",
+  "venue": "Lecture Notes in Computer Science",
+  "preprint": false,
+  "authors": [
+   "Marcel A. J. van Gerven",
+   "Peter J. F. Lucas"
+  ]
+ }
+]

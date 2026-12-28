@@ -1,6 +1,0 @@
-[build]
-  command = "npm run build"
-  publish = "out" # or ".next", depending on how you're deploying
-
-[dev]
-  framework = "next"

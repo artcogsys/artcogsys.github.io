@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Artificial Cognitive Systems lab</title>
+<meta name="description" content="The Artificial Cognitive Systems lab at Radboud University studies intelligence as a dynamical system, in brains and in machines: neuro-AI, generative AI, physical AI and neuromorphic computing.">
+<style>
+/* Colours copied from the house style palette (housestyle.palette, "site" surfaces). */
+:root {
+  color-scheme: light dark;
+  --bg: #ffffff; --ink: #0b0b0b; --muted: #52514e; --grid: #e4e3df; --field: #c9c8c3; --box: #f3f2ee;
+  --blue: #2a78d6; --orange: #d95926; --aqua: #1a9e77; --deep: #0d366b; --on-deep: #ffffff; --on-deep-soft: #cde2fb;
+  --link: #1c5cab;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #1e2129; --ink: #f0efec; --muted: #c3c2b7; --grid: #383835; --field: #55554f; --box: #262624;
+    --blue: #3987e5; --orange: #eb6834; --aqua: #30b28a; --link: #86b6ef;
+  }
+}
+* { box-sizing: border-box; min-width: 0; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--bg); color: var(--ink); overflow-x: clip;
+  font: 17px/1.55 -apple-system, BlinkMacSystemFont, "SF Pro Display", "Helvetica Neue", "Segoe UI", Roboto, Arial, sans-serif;
+}
+.wrap { max-width: 1240px; margin: 0 auto; padding-inline: max(5vw, 18px); }
+a { color: var(--link); text-underline-offset: 3px; text-decoration-thickness: 1px; }
+a:focus-visible, button:focus-visible { outline: 3px solid var(--orange); outline-offset: 3px; border-radius: 3px; }
+h1, h2, h3, p { margin: 0; }
+h1, h2, h3 { line-height: 1.12; letter-spacing: -0.015em; text-wrap: balance; }
+h1 { font-size: clamp(34px, 4.4vw, 56px); font-weight: 700; }
+h2 { font-size: clamp(28px, 3.2vw, 42px); font-weight: 700; }
+h3 { font-size: clamp(22px, 2.1vw, 28px); font-weight: 650; }
+.soft { color: var(--muted); }
+.skip { position: absolute; left: -999px; }
+.skip:focus { left: 12px; top: 12px; background: var(--bg); padding: 8px 12px; z-index: 5; }
+
+header .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 32px; padding-block: 16px; }
+.name { font-size: clamp(21px, 2vw, 26px); font-weight: 700; letter-spacing: -0.01em; color: var(--ink); text-decoration: none; }
+nav { display: flex; flex-wrap: wrap; gap: 0 24px; }
+nav a { color: var(--ink); text-decoration: none; padding: 9px 0; }
+nav a:hover { text-decoration: underline; }
+
+.hero .wrap { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.08fr); gap: clamp(28px, 4vw, 64px); align-items: center; padding-block: clamp(20px, 3vw, 44px) clamp(40px, 5vw, 72px); }
+.hero .text { display: grid; gap: 22px; }
+.hero .text p { font-size: clamp(18px, 1.5vw, 21px); max-width: 34em; }
+figure { margin: 0; }
+canvas { display: block; width: 100%; }
+#loop { height: clamp(180px, 21vw, 236px); }
+#phase { height: clamp(230px, 27vw, 330px); cursor: pointer; }
+.controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 14px; }
+button { font: inherit; font-size: 16px; font-weight: 600; min-height: 44px; padding: 8px 18px; border-radius: 6px; cursor: pointer; border: 1.5px solid var(--ink); background: transparent; color: var(--ink); }
+button.main { background: var(--ink); color: var(--bg); }
+figcaption { margin-top: 12px; font-size: 15px; line-height: 1.5; color: var(--muted); max-width: 60ch; }
+
+.band { padding-block: clamp(48px, 6vw, 88px); }
+.idea { background: var(--box); }
+.idea .wrap { display: grid; gap: 28px 64px; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+.idea h2 { grid-column: 1 / -1; max-width: 22em; }
+.idea p { max-width: 56ch; }
+.idea strong { display: block; font-size: 20px; margin-bottom: 6px; }
+
+.intro { max-width: 60ch; margin-top: 14px; }
+.theme { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 24px clamp(28px, 5vw, 72px); padding-block: clamp(32px, 4vw, 52px); border-top: 1px solid var(--grid); align-items: center; }
+.theme:first-of-type { margin-top: 36px; }
+.theme svg { display: block; width: 100%; height: auto; }
+.theme .cap { font-size: 14px; color: var(--muted); margin-top: 6px; }
+.theme .body { display: grid; gap: 12px; }
+.theme .body p { max-width: 62ch; }
+ul { margin: 0; padding: 0; list-style: none; }
+.papers { display: grid; gap: 6px; font-size: 15.5px; line-height: 1.45; }
+.papers span { color: var(--muted); }
+
+.path { background: var(--deep); color: var(--on-deep); }
+.path .soft { color: var(--on-deep-soft); }
+.path a { color: var(--on-deep); }
+.steps { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0; margin-top: 40px; }
+.steps li { position: relative; padding: 30px 24px 0 0; border-top: 2px solid var(--on-deep-soft); }
+.steps li::before { content: ""; position: absolute; top: -8px; left: 0; width: 14px; height: 14px; border-radius: 50%; background: var(--on-deep-soft); }
+.steps li:last-child::before { background: #eb6834; }
+.steps h3 { font-size: 22px; margin-bottom: 8px; }
+.steps p { font-size: 16px; line-height: 1.5; color: var(--on-deep-soft); }
+.uses { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px 40px; margin-top: 52px; }
+.uses h3 { font-size: 20px; margin-bottom: 6px; }
+.group { margin-top: 56px; padding-top: 18px; border-top: 1px solid color-mix(in srgb, var(--on-deep-soft) 40%, transparent); font-size: 26px; }
+.group + .uses { margin-top: 22px; }
+.tools-list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 40px; margin-block: 32px 36px; }
+.tools-list li { padding-block: 22px; border-top: 1px solid var(--grid); display: grid; gap: 6px; align-content: start; }
+.tools-list .soft { font-size: 15.5px; }
+nav a[aria-current] { font-weight: 650; }
+.uses p { font-size: 16px; }
+
+.green .wrap { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 24px clamp(28px, 5vw, 72px); }
+.green .big { font-size: clamp(56px, 8vw, 104px); font-weight: 700; line-height: 1; letter-spacing: -0.03em; color: var(--aqua); }
+.green .txt { display: grid; gap: 14px; align-content: start; }
+.green .txt p { max-width: 62ch; }
+
+.join { background: var(--box); }
+.join .wrap { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px 48px; }
+.join h2 { grid-column: 1 / -1; }
+.join h3 { font-size: 20px; margin-bottom: 8px; }
+footer { padding-block: 28px; font-size: 15px; color: var(--muted); }
+
+@media (max-width: 860px) {
+  .hero .wrap, .idea .wrap, .theme, .green .wrap, .join .wrap, .uses, .tools-list { grid-template-columns: minmax(0, 1fr); }
+  .theme svg { max-width: 460px; }
+  .steps { grid-template-columns: minmax(0, 1fr); border-left: 2px solid var(--on-deep-soft); margin-left: 7px; }
+  .steps li { border-top: 0; padding: 0 0 28px 26px; }
+  .steps li:last-child { padding-bottom: 0; }
+  .steps li::before { top: 6px; left: -8px; }
+}
+@media (max-width: 420px) { nav { gap: 0 18px; } nav a { font-size: 16px; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <div class="wrap">
+    <a class="name" href="#main">Artificial Cognitive Systems</a>
+    <nav aria-label="Main">
+      <a href="#research">Research</a>
+      <a href="#applications">Applications</a>
+      <a href="#software">Software</a>
+      <a href="publications.html">Publications</a>
+      <a href="#join">Join us</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero">
+  <div class="wrap">
+    <div class="text">
+      <h1>We study intelligence as a dynamical system, in brains and in machines</h1>
+      <p>Understanding how the brain learns and acts leads us to new, more sustainable AI. Building that AI gives us new insight into our own brain. We take both from theory to robots, chip technology and health.</p>
+      <p class="soft">The Artificial Cognitive Systems lab is part of the Donders Institute at Radboud University, Nijmegen.</p>
+    </div>
+    <figure>
+      <canvas id="loop" role="img" aria-label="A ring of 48 simulated neurons connected in a loop to a pendulum that they keep upright"></canvas>
+      <canvas id="phase" role="img" aria-label="Phase portrait: every push moves the state away, and the flow leads it back to the upright position"></canvas>
+      <div class="controls">
+        <button class="main" id="push" type="button">Push the pendulum</button>
+        <button id="pause" type="button">Pause</button>
+      </div>
+      <figcaption>Live simulation: 48 noisy neurons, wired by hand, sense a pendulum and keep it upright. Below, the same loop as a flow: wherever you push it, the dynamics lead back to balance.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="band idea">
+  <div class="wrap">
+    <h2>Natural and artificial intelligence, studied with the same mathematics</h2>
+    <p><strong>From brains to machines</strong>Brains learn continuously, from little data, with noisy and slow components. We turn the principles behind this into learning algorithms and hardware for AI.</p>
+    <p><strong>From machines to brains</strong>AI models that see, hear and act are testable theories of the brain. We compare them with neural recordings, and use them to help restore lost function.</p>
+  </div>
+</section>
+
+<section class="band" id="research">
+  <div class="wrap">
+    <h2>Research</h2>
+    <p class="intro soft">Four themes, one view: robots, chips, generative models and neurons are all systems that change over time, and can be understood, learned and controlled as such.</p>
+
+    <article class="theme">
+      <div><svg id="f-phys" viewBox="0 0 460 190" role="img" aria-label="Simulated trajectories from many starting points that all converge to one target"></svg><p class="cap">Control: from any starting point, the system reaches its target.</p></div>
+      <div class="body">
+        <h3>Physical AI</h3>
+        <p>Intelligence has to work in a world that pushes back. We develop controllers that are dynamical systems themselves, learn in closed loop with a body and its surroundings, and can be understood after training.</p>
+        <ul class="papers">
+          <li><a href="https://doi.org/10.48550/arxiv.2605.05373">Hidden states as value gradients: the Pontryagin structure of recurrent policies</a> <span>2026, preprint</span></li>
+          <li><a href="https://doi.org/10.1016/j.nls.2026.100234">Symbolic discovery of stochastic differential equations with genetic programming</a> <span>2026</span></li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="theme">
+      <div><svg id="f-chip" viewBox="0 0 460 190" role="img" aria-label="A smooth signal represented by a small number of events"></svg><p class="cap">Event-based coding: spend energy only when something changes.</p></div>
+      <div class="body">
+        <h3>Neuromorphic computing and embedded AI</h3>
+        <p>The brain computes where it stores, and only when needed. We design learning rules that suit such hardware, using spikes, local signals and even noise, and bring AI to small, low-power devices.</p>
+        <ul class="papers">
+          <li><a href="https://doi.org/10.1088/2634-4386/ae5380">Dynamical systems foundations for neuromorphic intelligence</a> <span>2026</span></li>
+          <li><a href="https://doi.org/10.1103/physrevapplied.23.054035">Noise-based local learning using stochastic magnetic tunnel junctions</a> <span>2025</span></li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="theme">
+      <div><svg id="f-gen" viewBox="0 0 460 190" role="img" aria-label="Simulated random paths that start as noise and split into two groups"></svg><p class="cap">Noise becomes structure: random paths settle into two patterns.</p></div>
+      <div class="body">
+        <h3>Generative AI and foundation models</h3>
+        <p>Generative models turn noise into images, sounds and predictions by following a learned flow. We study why this works and build general-purpose models of sound and of signals that unfold over time.</p>
+        <ul class="papers">
+          <li><a href="https://doi.org/10.48550/arxiv.2305.19693">Spontaneous symmetry breaking in generative diffusion models</a> <span>NeurIPS 2023</span></li>
+          <li><a href="https://doi.org/10.48550/arxiv.2611.09275">AudioSphere: towards self-supervised spatial audio representation models</a> <span>2026, preprint</span></li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="theme">
+      <div><svg id="f-neuro" viewBox="0 0 460 190" role="img" aria-label="Simulated neuron producing a train of spikes"></svg><p class="cap">A model neuron turns a steady input into rhythm.</p></div>
+      <div class="body">
+        <h3>Computational neuroscience and neuro-AI</h3>
+        <p>How do networks of neurons perceive, decide and learn? We model neural dynamics, compare artificial networks with the brain, and decode what people see and hear from brain activity.</p>
+        <ul class="papers">
+          <li><a href="https://doi.org/10.3389/fncom.2025.1677930">Universal differential equations as a unifying modeling language for neuroscience</a> <span>2025</span></li>
+          <li><a href="https://doi.org/10.64898/2026.08.18.745511">Brain alignment in deep neural networks emerges early and independently of object classification</a> <span>2026, preprint</span></li>
+        </ul>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="band path" id="applications">
+  <div class="wrap">
+    <h2>From theory to applications</h2>
+    <ol class="steps" style="padding:0;list-style:none">
+      <li><h3>Theory</h3><p>Dynamical systems, control and probability explain what an intelligent system has to solve.</p></li>
+      <li><h3>Algorithms</h3><p>Learning rules and models that find good solutions from data and experience.</p></li>
+      <li><h3>Embedded systems</h3><p>The same solutions on low-power chips, running in real time.</p></li>
+      <li><h3>Applications</h3><p>Tested where it counts: in chip technology, robotics and health.</p></li>
+    </ol>
+    <h3 class="group">Physical AI in practice</h3>
+    <div class="uses">
+      <div><h3>Chip technology and self-driving labs</h3><p class="soft">An algorithm that plans its own experiments found production-ready recipes for laser dicing of silicon wafers on an industrial machine, matching or exceeding expert settings. <a href="https://doi.org/10.1016/j.conengprac.2026.106941">Read the paper</a></p></div>
+      <div><h3>Robotics</h3><p class="soft">Control theory explains what the memory of a robot controller computes, and improves walking in simulated humanoid robots. <a href="https://doi.org/10.48550/arxiv.2605.05373">Read the preprint</a> Spiking networks learn to control a simulated robot arm. <a href="https://doi.org/10.1088/2634-4386/ae5554">Read the paper</a></p></div>
+      <div><h3>AI on embedded hardware</h3><p class="soft">A compiler that maps neural networks to reconfigurable chips (FPGAs) and checks that the result still computes what it should. <a href="https://doi.org/10.48550/arxiv.2612.13340">Read the preprint</a></p></div>
+    </div>
+    <h3 class="group">Health</h3>
+    <div class="uses">
+      <div><h3>Restoring vision</h3><p class="soft">Using a blind patient's own feedback to find the brain stimulation that evokes clear perceptions of light. <a href="https://doi.org/10.1088/1741-2552/adeae9">Read the paper</a></p></div>
+      <div><h3>Better hearing</h3><p class="soft">Bringing neural speech enhancement closer to the strict speed and power limits of hearing aids. <a href="https://doi.org/10.48550/arxiv.2606.04221">Read the preprint</a></p></div>
+      <div><h3>Understanding epilepsy</h3><p class="soft">Control theory that keeps simulated brain networks away from seizure activity. <a href="https://doi.org/10.1109/lcsys.2025.3582953">Read the paper</a></p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="software">
+  <div class="wrap">
+    <h2>Software</h2>
+    <p class="intro soft">Tools from our research that others can use.</p>
+    <ul class="tools-list">
+      <li><h3><a href="https://github.com/sdevries0/Kozax">Kozax</a></h3><p>Evolves readable equations and programs from data with genetic programming, fast on GPUs.</p><p class="soft">Python, JAX. By Sigur de Vries.</p></li>
+      <li><h3><a href="https://github.com/i-m-iron-man/abmax">Abmax</a></h3><p>Simulates large populations of interacting agents, with numbers that change over time.</p><p class="soft">Python, JAX. By Siddharth Chaturvedi.</p></li>
+      <li><h3><a href="https://github.com/elgazzarr/afm">AFM</a></h3><p>Forecasts time series with their uncertainty, using autoregressive flow matching.</p><p class="soft">Python, JAX. By Ahmed El-Gazzar.</p></li>
+    </ul>
+    <p class="intro">Learning about physical AI? <a href="https://marcelvangerven.github.io/physical-ai/">Follow our step-by-step tutorials</a>, from a simulated pendulum to a controller on an emulated chip.</p>
+  </div>
+</section>
+
+<section class="band green" id="sustainability">
+  <div class="wrap">
+    <div><p class="big">20 watts</p><p class="soft">is roughly what a human brain runs on.</p></div>
+    <div class="txt">
+      <h2>Sustainable by design</h2>
+      <p>Today's AI needs far more energy than the brain does. We see that gap as a scientific question: which principles let a brain do so much with so little, and how can machines use them?</p>
+      <p>That is why efficiency runs through all our themes, from smaller models and faster learning to hardware that computes only when something happens.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band join" id="join">
+  <div class="wrap">
+    <h2>Work with us</h2>
+    <div><h3>Students</h3><p>We supervise thesis projects and internships in the Artificial Intelligence programmes at Radboud University.</p></div>
+    <div><h3>Researchers</h3><p>Interested in a PhD or postdoc on one of our themes? Tell us which question you want to work on.</p></div>
+    <div><h3>Partners</h3><p>We work with academic, clinical and industrial partners. Bring us a machine, a robot, a chip or a dataset with a hard control or learning problem.</p></div>
+    <p><a href="mailto:marcel.vangerven@donders.ru.nl">Email Marcel van Gerven</a></p>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap">Artificial Cognitive Systems lab, Donders Institute, Radboud University. Thomas van Aquinostraat 4, Nijmegen. <a href="https://github.com/artcogsys">Code on GitHub</a></div></footer>
+
+<script>
+{
+// ---------- the closed loop: neurons <-> pendulum ----------
+// Pendulum, angle th from upright:  th'' = G sin(th) - D th' + u
+// Neurons: tau dr/dt = -r + max(0, 1 + e.y) + noise,  y = (sin th, w/WS);  action u = sum(d r)
+const N = 48, G = 9, D = 0.2, KP = 16, KD = 1.5, WS = 8, TAU = 0.02, DT = 0.004, WMAX = 9;
+const phi = Array.from({ length: N }, (_, i) => 2 * Math.PI * i / N);
+const dec = phi.map(p => -(2 / N) * (KP * Math.cos(p) + KD * WS * Math.sin(p)));
+const gauss = () => Math.sqrt(-2 * Math.log(1 - Math.random())) * Math.cos(2 * Math.PI * Math.random());
+const wrapA = a => a - 2 * Math.PI * Math.floor((a + Math.PI) / (2 * Math.PI));
+
+const newState = () => ({ th: 2.5, w: 0, u: 0, r: phi.map(() => 1) });
+function step(s) {
+  const a = Math.sin(s.th), b = s.w / WS, k = DT / TAU, q = 0.9 * Math.sqrt(DT);
+  s.u = 0;
+  for (let i = 0; i < N; i++) {
+    const drive = Math.max(0, 1 + a * Math.cos(phi[i]) + b * Math.sin(phi[i]));
+    s.r[i] = Math.max(0, s.r[i] + k * (drive - s.r[i]) + q * gauss());
+    s.u += dec[i] * s.r[i];
+  }
+  s.w += DT * (G * a - D * s.w + s.u);
+  s.th = wrapA(s.th + DT * s.w);
+}
+const push = s => { s.w += (Math.random() < 0.5 ? -1 : 1) * (5.5 + 2 * Math.random()); s.w = Math.max(-WMAX, Math.min(WMAX, s.w)); };
+
+const $ = id => document.getElementById(id);
+const loop = $('loop'), phase = $('phase');
+let C = {}, bg = null, S = newState(), trail = [];
+const colours = () => { const g = getComputedStyle(document.documentElement); for (const k of ['bg', 'ink', 'muted', 'grid', 'field', 'blue', 'orange', 'aqua']) C[k] = g.getPropertyValue('--' + k).trim(); };
+const FONT = '14px -apple-system, "Helvetica Neue", "Segoe UI", Roboto, Arial, sans-serif';
+
+function fit(cv) {
+  const d = Math.min(2, window.devicePixelRatio || 1), w = cv.clientWidth, h = cv.clientHeight;
+  cv.width = Math.round(w * d); cv.height = Math.round(h * d);
+  const c = cv.getContext('2d'); c.setTransform(d, 0, 0, d, 0, 0);
+  return [c, w, h];
+}
+let L, P;
+const px = th => (th + Math.PI) / (2 * Math.PI) * P[1], py = w => P[2] / 2 - w / WMAX * (P[2] / 2 - 8);
+
+function portrait() {           // streamlines of the noise-free closed loop
+  bg = document.createElement('canvas'); bg.width = phase.width; bg.height = phase.height;
+  const c = bg.getContext('2d'); c.scale(phase.width / P[1], phase.height / P[2]);
+  c.lineCap = 'round'; c.strokeStyle = C.blue;
+  const nx = Math.max(14, Math.round(P[1] / 30)), ny = Math.max(9, Math.round(P[2] / 26));
+  for (let i = 0; i < nx; i++) for (let j = 0; j < ny; j++) {
+    let th = -Math.PI + 2 * Math.PI * (i + 0.5 + 0.35 * Math.sin(j * 2.4)) / nx, w = WMAX * (2 * (j + 0.5) / ny - 1);
+    for (let n = 0; n < 16; n++) {
+      const t2 = th + 0.011 * w, w2 = w + 0.011 * ((G - KP) * Math.sin(th) - (D + KD) * w);
+      c.globalAlpha = 0.06 + 0.5 * n / 16; c.lineWidth = 0.6 + 1.1 * n / 16;
+      c.beginPath(); c.moveTo(px(th), py(w)); c.lineTo(px(t2), py(w2)); c.stroke();
+      th = t2; w = w2;
+    }
+  }
+}
+
+function draw() {
+  { // neurons and pendulum
+    const [c, w, h] = L; c.clearRect(0, 0, w, h);
+    const R = Math.min(h * 0.36, w * 0.165), x1 = Math.max(R + 14, w * 0.24), x2 = Math.min(w - R - 14, w * 0.78), y = h * 0.5;
+    for (let i = 0; i < N; i++) {
+      const a = Math.min(1, S.r[i] / 2), X = x1 + R * Math.sin(phi[i]), Y = y - R * Math.cos(phi[i]);
+      c.globalAlpha = 0.22 + 0.78 * a; c.fillStyle = C.blue;
+      c.beginPath(); c.arc(X, Y, 1.6 + 4.6 * a, 0, 7); c.fill();
+    }
+    c.globalAlpha = 1; c.font = FONT; c.textAlign = 'center'; c.fillStyle = C.muted;
+    c.fillText('neurons', x1, y + 5);
+    const xa = x1 + R + 16, xb = x2 - R - 10;
+    if (xb - xa > 36) {
+      const m = (xa + xb) / 2;
+      const arrow = (from, to, Y, word, dy) => {
+        c.strokeStyle = c.fillStyle = C.muted; c.lineWidth = 1.5;
+        c.beginPath(); c.moveTo(from, Y); c.lineTo(to, Y); c.stroke();
+        const s = Math.sign(to - from); c.beginPath(); c.moveTo(to + 4 * s, Y); c.lineTo(to - 5 * s, Y - 4.5); c.lineTo(to - 5 * s, Y + 4.5); c.fill();
+        c.fillText(word, m, Y + dy);
+      };
+      arrow(xa, xb, y - 16, 'act', -9); arrow(xb, xa, y + 16, 'sense', 21);
+    }
+    const bx = x2 + R * Math.sin(S.th), by = y - R * Math.cos(S.th);
+    c.strokeStyle = C.grid; c.lineWidth = 1.5; c.beginPath(); c.arc(x2, y, R, 0, 7); c.stroke();
+    c.strokeStyle = C.ink; c.lineWidth = 5; c.lineCap = 'round'; c.beginPath(); c.moveTo(x2, y); c.lineTo(bx, by); c.stroke();
+    c.fillStyle = C.ink; c.beginPath(); c.arc(x2, y, 6, 0, 7); c.fill();
+    c.fillStyle = C.orange; c.beginPath(); c.arc(bx, by, 12, 0, 7); c.fill();
+  }
+  { // phase portrait
+    const [c, w, h] = P; c.clearRect(0, 0, w, h); c.drawImage(bg, 0, 0, w, h);
+    c.strokeStyle = C.orange; c.lineWidth = 3; c.lineCap = 'round';
+    for (let i = 1; i < trail.length; i++) {
+      const a = trail[i - 1], b = trail[i]; if (Math.abs(a[0] - b[0]) > 3) continue;
+      c.globalAlpha = i / trail.length; c.beginPath(); c.moveTo(px(a[0]), py(a[1])); c.lineTo(px(b[0]), py(b[1])); c.stroke();
+    }
+    c.globalAlpha = 1; c.fillStyle = C.orange; c.beginPath(); c.arc(px(S.th), py(S.w), 6.5, 0, 7); c.fill();
+    c.font = FONT; c.lineWidth = 5; c.lineJoin = 'round'; c.strokeStyle = C.bg; c.fillStyle = C.muted;
+    const t = (s, x, y, al) => { c.textAlign = al; c.strokeText(s, x, y); c.fillText(s, x, y); };
+    t('speed ↑', 4, 16, 'left'); t('angle →', w - 4, h - 7, 'right'); t('upright', w / 2, h / 2 + 30, 'center');
+  }
+}
+function advance(sec) { const n = Math.round(sec / DT); for (let i = 0; i < n; i++) { step(S); if (i % 4 === 3) trail.push([S.th, S.w]); } while (trail.length > 240) trail.shift(); }
+
+function layout() { colours(); L = fit(loop); P = fit(phase); portrait(); draw(); figures(); }
+
+const still = matchMedia('(prefers-reduced-motion: reduce)');
+let paused = still.matches, seen = true, raf = 0, last = 0, quiet = 0;
+function frame(t) {
+  const dt = Math.min(0.04, (t - last) / 1000 || 0.016); last = t;
+  advance(dt); quiet += dt;
+  if (quiet > 9) { push(S); quiet = 0; }
+  draw(); raf = requestAnimationFrame(frame);
+}
+function sync() {
+  const go = !paused && seen && !document.hidden;
+  if (go && !raf) { last = performance.now(); raf = requestAnimationFrame(frame); }
+  if (!go && raf) { cancelAnimationFrame(raf); raf = 0; }
+  $('pause').textContent = paused ? 'Play' : 'Pause';
+}
+function nudge() {
+  push(S); quiet = 0;
+  if (paused) { trail = []; if (still.matches) { advance(2.5); draw(); } else { paused = false; sync(); } }
+}
+$('push').addEventListener('click', nudge);
+phase.addEventListener('click', nudge);      // click only, so touch scrolling keeps working
+$('pause').addEventListener('click', () => { paused = !paused; sync(); });
+document.addEventListener('visibilitychange', sync);
+const io = new IntersectionObserver(e => { seen = e.some(x => x.isIntersecting); sync(); }); io.observe(loop.parentElement);
+
+// ---------- one small simulation per theme, drawn once ----------
+function figures() {
+  let seed = 7; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+  const gs = () => Math.sqrt(-2 * Math.log(rnd())) * Math.cos(2 * Math.PI * rnd());
+  const line = (pts, col, w = 2, o = 1) => `<polyline points="${pts.map(p => p[0].toFixed(1) + ',' + p[1].toFixed(1)).join(' ')}" fill="none" stroke="var(--${col})" stroke-width="${w}" stroke-opacity="${o}" stroke-linejoin="round" stroke-linecap="round"/>`;
+
+  { // FitzHugh-Nagumo neuron: v and its slow recovery variable
+    let v = -1.2, r = -0.6; const a = [], b = [];
+    for (let i = 0; i < 9200; i++) { v += 0.02 * (v - v ** 3 / 3 - r + 0.5); r += 0.02 * 0.08 * (v + 0.7 - 0.8 * r); if (i % 20 === 0) { a.push([i / 20, 95 - 38 * v]); b.push([i / 20, 95 - 38 * r]); } }
+    $('f-neuro').innerHTML = line(b, 'field', 2) + line(a, 'blue', 2.8);
+  }
+  { // paths in a potential that splits: from one mode of noise to two patterns
+    let s = '';
+    for (let k = 0; k < 26; k++) { let x = 0.75 * gs(); const p = []; for (let i = 0; i <= 230; i++) { const m = i / 230, g = 5 * m - 1.5; x += 0.02 * (g * x - 3.2 * m * x ** 3) + 0.14 * (1 - m) * gs(); p.push([i * 2, 95 - 62 * x]); } s += line(p, x > 0 ? 'blue' : 'orange', 1.6, 0.6); }
+    $('f-gen').innerHTML = s;
+  }
+  { // damped oscillator from many starting points
+    let s = '';
+    for (let k = 0; k < 14; k++) { const q = 2 * Math.PI * k / 14; let x = 2.05 * Math.cos(q), y = 0.95 * Math.sin(q); const p = []; for (let i = 0; i < 700; i++) { if (i % 5 === 0) p.push([230 + 108 * x, 95 - 92 * y]); const nx = x + 0.01 * (2 * y - 0.45 * x); y += 0.01 * (-0.5 * x - 0.45 * y); x = nx; } s += line(p, 'blue', 1.8, 0.65); }
+    $('f-phys').innerHTML = s + '<circle cx="230" cy="95" r="7" fill="var(--orange)"/>';
+  }
+  { // send-on-delta coding: an event each time the signal has moved by a fixed amount
+    const f = x => Math.sin(x / 38) * Math.exp(-(((x - 150) / 120) ** 2)) + 0.75 * Math.exp(-(((x - 370) / 38) ** 2));
+    const p = []; let ref = f(0), s = '';
+    for (let x = 0; x <= 460; x++) { const y = f(x); p.push([x, 72 - 56 * y]); if (Math.abs(y - ref) > 0.13) { const up = y > ref; ref = y; s += `<line x1="${x}" x2="${x}" y1="162" y2="${up ? 142 : 182}" stroke="var(--${up ? 'blue' : 'orange'})" stroke-width="2.6" stroke-linecap="round"/>`; } }
+    $('f-chip').innerHTML = line(p, 'field', 2.6) + '<line x1="0" x2="460" y1="162" y2="162" stroke="var(--grid)" stroke-width="1.5"/>' + s;
+  }
+}
+
+advance(0.9); layout(); sync();
+const ro = new ResizeObserver(() => { if (L && (loop.clientWidth !== L[1] || loop.clientHeight !== L[2])) layout(); }); ro.observe(loop);
+matchMedia('(prefers-color-scheme: dark)').addEventListener('change', layout);
+}
+</script>
+</body>
+</html>

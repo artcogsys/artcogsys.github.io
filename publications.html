@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Publications, Artificial Cognitive Systems lab</title>
+<style>
+/* Colours copied from the house style palette (housestyle.palette, "site" surfaces). */
+:root {
+  color-scheme: light dark;
+  --bg: #ffffff; --ink: #0b0b0b; --muted: #52514e; --grid: #e4e3df; --field: #c9c8c3; --box: #f3f2ee;
+  --blue: #2a78d6; --orange: #d95926; --aqua: #1a9e77; --deep: #0d366b; --on-deep: #ffffff; --on-deep-soft: #cde2fb;
+  --link: #1c5cab;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #1e2129; --ink: #f0efec; --muted: #c3c2b7; --grid: #383835; --field: #55554f; --box: #262624;
+    --blue: #3987e5; --orange: #eb6834; --aqua: #30b28a; --link: #86b6ef;
+  }
+}
+* { box-sizing: border-box; min-width: 0; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--bg); color: var(--ink); overflow-x: clip;
+  font: 17px/1.55 -apple-system, BlinkMacSystemFont, "SF Pro Display", "Helvetica Neue", "Segoe UI", Roboto, Arial, sans-serif;
+}
+.wrap { max-width: 1240px; margin: 0 auto; padding-inline: max(5vw, 18px); }
+a { color: var(--link); text-underline-offset: 3px; text-decoration-thickness: 1px; }
+a:focus-visible, button:focus-visible { outline: 3px solid var(--orange); outline-offset: 3px; border-radius: 3px; }
+h1, h2, h3, p { margin: 0; }
+h1, h2, h3 { line-height: 1.12; letter-spacing: -0.015em; text-wrap: balance; }
+h1 { font-size: clamp(34px, 4.4vw, 56px); font-weight: 700; }
+h2 { font-size: clamp(28px, 3.2vw, 42px); font-weight: 700; }
+h3 { font-size: clamp(22px, 2.1vw, 28px); font-weight: 650; }
+.soft { color: var(--muted); }
+.skip { position: absolute; left: -999px; }
+.skip:focus { left: 12px; top: 12px; background: var(--bg); padding: 8px 12px; z-index: 5; }
+
+header .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 32px; padding-block: 16px; }
+.name { font-size: clamp(21px, 2vw, 26px); font-weight: 700; letter-spacing: -0.01em; color: var(--ink); text-decoration: none; }
+nav { display: flex; flex-wrap: wrap; gap: 0 24px; }
+nav a { color: var(--ink); text-decoration: none; padding: 9px 0; }
+nav a:hover { text-decoration: underline; }
+
+.hero .wrap { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.08fr); gap: clamp(28px, 4vw, 64px); align-items: center; padding-block: clamp(20px, 3vw, 44px) clamp(40px, 5vw, 72px); }
+.hero .text { display: grid; gap: 22px; }
+.hero .text p { font-size: clamp(18px, 1.5vw, 21px); max-width: 34em; }
+figure { margin: 0; }
+canvas { display: block; width: 100%; }
+#loop { height: clamp(180px, 21vw, 236px); }
+#phase { height: clamp(230px, 27vw, 330px); cursor: pointer; }
+.controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 14px; }
+button { font: inherit; font-size: 16px; font-weight: 600; min-height: 44px; padding: 8px 18px; border-radius: 6px; cursor: pointer; border: 1.5px solid var(--ink); background: transparent; color: var(--ink); }
+button.main { background: var(--ink); color: var(--bg); }
+figcaption { margin-top: 12px; font-size: 15px; line-height: 1.5; color: var(--muted); max-width: 60ch; }
+
+.band { padding-block: clamp(48px, 6vw, 88px); }
+.idea { background: var(--box); }
+.idea .wrap { display: grid; gap: 28px 64px; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+.idea h2 { grid-column: 1 / -1; max-width: 22em; }
+.idea p { max-width: 56ch; }
+.idea strong { display: block; font-size: 20px; margin-bottom: 6px; }
+
+.intro { max-width: 60ch; margin-top: 14px; }
+.theme { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 24px clamp(28px, 5vw, 72px); padding-block: clamp(32px, 4vw, 52px); border-top: 1px solid var(--grid); align-items: center; }
+.theme:first-of-type { margin-top: 36px; }
+.theme svg { display: block; width: 100%; height: auto; }
+.theme .cap { font-size: 14px; color: var(--muted); margin-top: 6px; }
+.theme .body { display: grid; gap: 12px; }
+.theme .body p { max-width: 62ch; }
+ul { margin: 0; padding: 0; list-style: none; }
+.papers { display: grid; gap: 6px; font-size: 15.5px; line-height: 1.45; }
+.papers span { color: var(--muted); }
+
+.path { background: var(--deep); color: var(--on-deep); }
+.path .soft { color: var(--on-deep-soft); }
+.path a { color: var(--on-deep); }
+.steps { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0; margin-top: 40px; }
+.steps li { position: relative; padding: 30px 24px 0 0; border-top: 2px solid var(--on-deep-soft); }
+.steps li::before { content: ""; position: absolute; top: -8px; left: 0; width: 14px; height: 14px; border-radius: 50%; background: var(--on-deep-soft); }
+.steps li:last-child::before { background: #eb6834; }
+.steps h3 { font-size: 22px; margin-bottom: 8px; }
+.steps p { font-size: 16px; line-height: 1.5; color: var(--on-deep-soft); }
+.uses { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px 40px; margin-top: 52px; }
+.uses h3 { font-size: 20px; margin-bottom: 6px; }
+.group { margin-top: 56px; padding-top: 18px; border-top: 1px solid color-mix(in srgb, var(--on-deep-soft) 40%, transparent); font-size: 26px; }
+.group + .uses { margin-top: 22px; }
+.tools-list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 40px; margin-block: 32px 36px; }
+.tools-list li { padding-block: 22px; border-top: 1px solid var(--grid); display: grid; gap: 6px; align-content: start; }
+.tools-list .soft { font-size: 15.5px; }
+nav a[aria-current] { font-weight: 650; }
+.uses p { font-size: 16px; }
+
+.green .wrap { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 24px clamp(28px, 5vw, 72px); }
+.green .big { font-size: clamp(56px, 8vw, 104px); font-weight: 700; line-height: 1; letter-spacing: -0.03em; color: var(--aqua); }
+.green .txt { display: grid; gap: 14px; align-content: start; }
+.green .txt p { max-width: 62ch; }
+
+.join { background: var(--box); }
+.join .wrap { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px 48px; }
+.join h2 { grid-column: 1 / -1; }
+.join h3 { font-size: 20px; margin-bottom: 8px; }
+footer { padding-block: 28px; font-size: 15px; color: var(--muted); }
+
+@media (max-width: 860px) {
+  .hero .wrap, .idea .wrap, .theme, .green .wrap, .join .wrap, .uses, .tools-list { grid-template-columns: minmax(0, 1fr); }
+  .theme svg { max-width: 460px; }
+  .steps { grid-template-columns: minmax(0, 1fr); border-left: 2px solid var(--on-deep-soft); margin-left: 7px; }
+  .steps li { border-top: 0; padding: 0 0 28px 26px; }
+  .steps li:last-child { padding-bottom: 0; }
+  .steps li::before { top: 6px; left: -8px; }
+}
+@media (max-width: 420px) { nav { gap: 0 18px; } nav a { font-size: 16px; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+.top { padding-block: clamp(28px, 4vw, 56px) 12px; display: grid; gap: 18px; }
+.top p { max-width: 62ch; }
+.tools { display: flex; flex-wrap: wrap; gap: 10px 20px; align-items: center; }
+.tools label { flex: 1 1 300px; max-width: 460px; }
+input { width: 100%; font: inherit; font-size: 16px; min-height: 44px; padding: 8px 14px; color: var(--ink); background: var(--bg); border: 1.5px solid var(--axis, var(--muted)); border-radius: 6px; }
+.jump { display: flex; flex-wrap: wrap; gap: 4px 16px; }
+.jump a { padding: 8px 0; }
+.year { display: grid; grid-template-columns: 130px minmax(0, 1fr); gap: 8px 40px; padding-block: 32px; border-top: 1px solid var(--grid); }
+.year h2 { font-size: 28px; }
+.year ul { display: grid; gap: 20px; }
+.year li { max-width: 80ch; }
+.year li a { font-weight: 600; }
+.year li p { font-size: 15.5px; line-height: 1.45; color: var(--muted); }
+[hidden] { display: none !important; }
+@media (max-width: 700px) { .year { grid-template-columns: minmax(0, 1fr); } }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="name" href="index.html#main">Artificial Cognitive Systems</a>
+    <nav aria-label="Main">
+      <a href="index.html#research">Research</a>
+      <a href="index.html#applications">Applications</a>
+      <a href="index.html#software">Software</a>
+      <a href="publications.html" aria-current="page">Publications</a>
+      <a href="index.html#join">Join us</a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="wrap">
+<div class="top">
+<h1>Publications</h1>
+<p class="soft">Also on <a href="https://scholar.google.com/citations?user=sX0ZypwAAAAJ&amp;hl=en&amp;sortby=pubdate">Google Scholar</a> and <a href="https://orcid.org/0000-0002-2206-9098">ORCID</a>.</p>
+<div class="tools"><label><input id="q" type="search" placeholder="Search title, author or venue" aria-label="Search publications"></label><span id="n" class="soft" aria-live="polite">282 publications</span></div>
+<nav class="jump" aria-label="Years"><a href="#y2026">2026</a> <a href="#y2025">2025</a> <a href="#y2024">2024</a> <a href="#y2023">2023</a> <a href="#y2022">2022</a> <a href="#y2021">2021</a> <a href="#y2020">2020</a> <a href="#y2019">2019</a></nav>
+</div>
+<section class="year" id="y2026"><h2>2026</h2><ul><li><a href="https://doi.org/10.48550/arxiv.2612.13340">FPGAI: Executable Tensor Contracts for Architecture-Aware FPGA Compilation, Separating Source Conformance from Hardware Realization</a><p>Umut Can Altın, Marcel A. J. van Gerven</p><p>arXiv (preprint)</p></li>
+<li><a href="https://doi.org/10.1088/1741-2552/aecafa">Neurotechnologies for closed-loop cortical visual neuroprostheses</a><p>Leili Soo, Feng Wang, Bogdan Raducanu, …, Marcel A. J. van Gerven (14 authors)</p><p>Journal of Neural Engineering</p></li>
+<li><a href="https://doi.org/10.48550/arxiv.2611.09275">AudioSphere: Towards Self-Supervised Spatial Audio Representation Models</a><p>Goksenin Yuksel, Marcel A. J. van Gerven, Kiki van der Heijden</p><p>arXiv (preprint)</p></li>
+<li><a href="https://doi.org/10.48550/arxiv.2611.08712">An Educated Guess: Deriving Statistically Aligned Gradient Estimates for Zeroth-Order Optimisation</a><p>Justus Huebotter, Serge Thill, Marcel A. J. van Gerven, Nasir Ahmad</p><p>arXiv (preprint)</p></li>
+<li><a href="https://doi.org/10.48550/arxiv.2611.02288">Charge-Balanced Control of Linear Systems: Controllability, Stabilizability, and Periodic Regulation</a><p>Jie Ruan, Zonglin Liu, Olaf Stursberg, Yuan Fan, Marcel A. J. van Gerven, Yuzhen Qin</p><p>arXiv (preprint)</p></li>
+<li><a href="https://doi.org/10.1016/j.nls.2026.100234">Symbolic discovery of stochastic differential equations with genetic programming</a><p>Sigur de Vries, Sander Wessel Keemink, Marcel A. J. van Gerven</p><p>Nonlinear Science</p></li>
+<li><a href="https://doi.org/10.3390/e28101130">Spike-Driven Neighborhood Attention for Vision Transformers</a><p>Marzieh Varposhti, Mahyar Shahsavari, Marcel A. J. van Gerven</p><p>Entropy</p></li>
+<li><a href="https://doi.org/10.1007/978-3-032-39953-3_7">Tuning Agent-Based Predator-Prey Models Toward Lotka-Volterra Dynamics</a><p>Corinna Mandl, Siddharth Chaturvedi, Marcel A. J. van Gerven</p><p>Lecture Notes in Computer Science</p></li>
+<li><a href="https://doi.org/10.48550/arxiv.2609.28832">When Does Unsupervised Learning Succeed or Fail? A PoS Perspective on Reconstruction-Based Anomaly Detection</a><p>Mehmet Yamaç, Yağmur MUŞTU, Muhammad Numan Yousaf, Lei Xu, Marcel A. J. van Gerven</p><p>arXiv (preprint)</p></li>
+<li><a href="https://doi.org/10.48550/arxiv.2609.23152">Bearings: Self-Supervised Soundfield Embeddings from First-Order Ambisonics</a><p>Goksenin Yuksel, Marcel A. J. van Gerven, Kiki van der Heijden</p><p>arXiv (preprint)</p></li>
+<li><a href="https://doi.org/10.48550/arxiv.2609.23156">EquiSELD: Efficient training of equivariant sound event localization and detection networks</a><p>Goksenin Yuksel, Marcel A. J. van Gerven, Kiki van der Heijden</p><p>arXiv (preprint)</p></li>
+<li><a href="https://doi.org/10.1088/2634-4386/ae9be4">Node perturbation can effectively train multi-layer neural networks</a><p>Sander Dalm, Marcel A. J. van Gerven, Nasir Ahmad</p><p>Neuromorphic Computing and Engineering</p></li>
+<li><a href="https://doi.org/10.1109/asap71856.2026.00029">ADAD: An Energy-Efficient Hardware Solution for Real-Time Anomaly Detection Using Extended Decorrelation-Based Method</a><p>Amirhossein Sadough, Mahyar Shahsavari, Mark Wijtvliet, Marcel A. J. van Gerven</p><p>IEEE International Conference on Application-specific Systems, Architectures and Processors (ASAP)</p></li>
+<li><a href="https://doi.org/10.64898/2026.08.18.745511">Brain alignment in deep neural networks emerges early and independently of object classification</a><p>H. Steven Scholte, Niklas Müller, Julio Smidi, Iris I. A. Groen, Marcel A. J. van Gerven</p><p>bioRxiv (preprint)</p></li>
+<li><a href="https://doi.org/10.1162/isal.a.980">Role Differentiation in a Coupled Resource Ecology under Multi-Level Selection</a><p>Siddharth Chaturvedi, Ahmed El-Gazzar, Marcel A. J. van Gerven</p><p>Conference on Artificial Life (ALIFE)</p></li>
+<li><a href="https://doi.org/10.1038/s41598-026-66115-x">Methodological choices influence machine learning performance for predicting intracranial hypertension in traumatic brain injury</a><p>C. R. van Kaam, Cornelia Hoedemaekers, Kim J.M. Bladder, …, Marcel A. J. van Gerven (45 authors)</p><p>Scientific Reports</p></li>
+<li><a href="https://doi.org/10.1145/3795095.3805114">Emergence Of Internal State-Modulated Swarming In Multi-Agent Patch Foraging System</a><p>Siddharth Chaturvedi, Ahmed El-Gazzar, Marcel A. J. van Gerven</p><p>Genetic and Evolutionary Computation Conference (GECCO)</p></li>
+<li><a href="https://doi.org/10.1371/journal.pcbi.1014432">Spiking neurons as predictive controllers of linear systems</a><p>Paolo Agliati, André Luiz Urbano, Pablo Lanillos, Nasir Ahmad, Marcel A. J. van Gerven, Sander Wessel Keemink</p><p>PLoS Computational Biology</p></li>
+<li><a href="https://doi.org/10.1088/2634-4386/ae7ea7">Noise-based reward-modulated learning</a><p>Jesús García Fernández, Nasir Ahmad, Marcel A. J. van Gerven</p><p>Neuromorphic Computing and Engineering</p></li>
+<li><a href="https://doi.org/10.1007/978-3-032-26214-1_18">Decorrelation Speeds Up Vision Transformers</a><p>Kieran Carrigg, Rob Van Gastel, Melda Yeghaian, Sander Dalm, Faysal Boughorbel, Marcel A. J. van Gerven</p><p>Lecture Notes in Networks and Systems</p></li>
+<li><a href="https://doi.org/10.48550/arxiv.2606.04221">Feasibility of Time-Domain DNN-Based Speech Enhancement on Embedded FPGA for Hearing Aids</a><p>Feyisayo Olalere, Umut Altin, Kiki van der Heijden, Marcel A. J. van Gerven</p><p>arXiv (preprint)</p></li>
+<li><a href="https://doi.org/10.48550/arxiv.2605.20534">Axiomatizing Neural Networks via Pursuit of Subspaces</a><p>Mehmet Yamaç, Mert Duman, Ugur Akpinar, Felix Rojas Casadiego, Serkan Kiranyaz, Marcel A. J. van Gerven, Moncef Gabbouj</p><p>arXiv (preprint)</p></li>
+<li><a href="https://doi.org/10.48550/arxiv.2605.14047">Evolving Layer-Specific Scalar Functions for Hardware-Aware Transformer Adaptation</a><p>Kieran Carrigg, Sigur de Vries, Amirhossein Sadough, Marcel A. J. van Gerven</p><p>arXiv (preprint)</p></li>
+<li><a href="https://doi.org/10.48550/arxiv.2605.05373">Hidden States as Value Gradients: The Pontryagin Structure of Recurrent Policies</a><p>David Leeftink, Max Hinne, Marcel A. J. van Gerven</p><p>arXiv (preprint)</p></li>
+<li><a href="https://doi.org/10.1088/2634-4386/ae5554">Spiking neural networks for continuous control via end-to-end model-based learning</a><p>Justus Huebotter, Pablo Lanillos, Marcel A. J. van Gerven, Serge Thill</p><p>Neuromorphic Computing and Engineering</p></li>
+<li><a href="https://doi.org/10.1016/j.jbi.2026.105043">Generative modeling of clinical time series via latent stochastic differential equations</a><p>Muhammad Aslanimoghanloo, Ahmed El-Gazzar, Marcel A. J. van Gerven</p><p>Journal of Biomedical Informatics</p></li>
+<li><a href="https://doi.org/10.48550/arxiv.2604.11178">Probabilistic Prediction of Neural Dynamics via Autoregressive Flow Matching</a><p>Nicole Rogalla, Yuzhen Qin, Mario Senden, Ahmed El-Gazzar, Marcel A. J. van Gerven</p><p>arXiv (preprint)</p></li>
+<li><a href="https://doi.org/10.1016/j.conengprac.2026.106941">Automated discovery of laser dicing processes with Bayesian optimization for semiconductor manufacturing</a><p>David Leeftink, Roman Doll, Heleen Visserman, Marco Post, Faysal Boughorbel, Max Hinne, Marcel A. J. van Gerven</p><p>Control Engineering Practice</p></li>
+<li><a href="https://doi.org/10.1088/2634-4386/ae5380">Dynamical systems foundations for neuromorphic intelligence</a><p>Marcel A. J. van Gerven</p><p>Neuromorphic Computing and Engineering</p></li>
+<li><a href="https://doi.org/10.1007/s10710-025-09530-9">Discovering continuous-time memory-based symbolic policies using genetic programming</a><p>Sigur de Vries, Sander Wessel Keemink, Marcel A. J. van Gerven</p><p>Genetic Programming and Evolvable Machines</p></li>
+<li><a href="https://doi.org/10.1109/taslpro.2026.3765830">WavJEPA: Joint-Embedding Predictive Learning of General-Purpose Audio Representations From Raw Waveforms</a><p>Goksenin Yuksel, Pierre Guetschel, Michael Tangermann, Marcel A. J. van Gerven, Kiki van der Heijden</p><p>IEEE Transactions on Audio Speech and Language Processing</p></li></ul></section>
+<section class="year" id="y2025"><h2>2025</h2><ul><li><a href="https://doi.org/10.1038/s41598-025-31999-8">Leveraging spatial cues from cochlear implant microphones to efficiently enhance speech separation in naturalistic listening scenes</a><p>Feyisayo Olalere, Kiki van der Heijden, Hendrik Christiaan Stronks, Jeroen Johannes Briaire, Johan H. M. Frijns, Marcel A. J. van Gerven</p><p>Scientific Reports</p></li>
+<li><a href="https://doi.org/10.1109/cdc57313.2025.11312001">Optimal Control of Probabilistic Dynamics Models via Mean Hamiltonian Minimization</a><p>David Leeftink, Çağatay Yıldız, Steffen Ridderbusch, Max Hinne, M. H. J. C. van Gerven</p><p>IEEE Conference on Decision and Control (CDC)</p></li>
+<li><a href="https://doi.org/10.1007/s11548-025-03539-2">Machine learning-based treatment outcome prediction in head and neck cancer using integrated noninvasive diagnostics</a><p>Melda Yeghaian, Stefano Trebeschi, Marina Herrero-Huertas, …, Marcel A. J. van Gerven (10 authors)</p><p>International Journal of Computer Assisted Radiology and Surgery</p></li>
+<li><a href="https://doi.org/10.48550/arxiv.2512.07506">Control of Discrete-Time Linear Systems with Charge-Balanced Inputs</a><p>Yuzhen Qin, Zonglin Liu, Marcel A. J. van Gerven</p><p>arXiv (preprint)</p></li>
+<li><a href="https://doi.org/10.3389/fncom.2025.1677930">Universal differential equations as a unifying modeling language for neuroscience</a><p>Ahmed El-Gazzar, Marcel A. J. van Gerven</p><p>Frontiers in Computational Neuroscience</p></li>
+<li><a href="https://doi.org/10.48550/arxiv.2510.18812">A Unified Perspective on Optimization in Machine Learning and Neuroscience: From Gradient Descent to Neural Adaptation</a><p>Jesús García Fernández, Nasir Ahmad, Marcel A. J. van Gerven</p><p>arXiv (preprint)</p></li>
+<li><a href="https://doi.org/10.1016/j.array.2025.100542">ELVSR: An efficient and lightweight convolutional neural network for FPGA-based FHD to UHD video super-resolution</a><p>Amirhossein Sadough, Mahyar Shahsavari, Mark Wijtvliet, Marcel A. J. van Gerven</p><p>Array</p></li>
+<li><a href="https://doi.org/10.1109/tcns.2025.3618972">Vibrational Control of Complex Networks</a><p>Yuzhen Qin, Fabio Pasqualetti, Danielle S. Bassett, Marcel A. J. van Gerven</p><p>IEEE Transactions on Control of Network Systems</p></li>
+<li><a href="https://doi.org/10.1088/1741-2552/adeae9">Bayesian optimization of cortical neuroprosthetic vision using perceptual feedback</a><p>Burcu Küçükoğlu, Leili Soo, David Leeftink, …, Marcel A. J. van Gerven (8 authors)</p><p>Journal of Neural Engineering</p></li>
+<li><a href="https://doi.org/10.1088/1741-2552/ade918">End-to-end learning of safe stimulation parameters for cortical neuroprosthetic vision</a><p>Burcu Küçükoğlu, Bodo Rueckauer, Jaap de Ruyter van Steveninck, …, Marcel A. J. van Gerven (8 authors)</p><p>Journal of Neural Engineering</p></li>
+<li><a href="https://doi.org/10.1145/3712255.3726681">Kozax: Flexible and Scalable Genetic Programming in JAX</a><p>Sigur de Vries, Sander Wessel Keemink, Marcel A. J. van Gerven</p><p>Genetic and Evolutionary Computation Conference Companion (GECCO Companion)</p></li>
+<li><a href="https://doi.org/10.48550/arxiv.2507.07559">Real-Time Decorrelation-Based Anomaly Detection for Multivariate Time Series</a><p>Amirhossein Sadough, Mahyar Shahsavari, Mark Wijtvliet, Marcel A. J. van Gerven</p><p>arXiv (preprint)</p></li>
+<li><a href="https://doi.org/10.23919/ecc65951.2025.11186902">Modeling and Detection of Critical Slowing Down in Epileptic Dynamics</a><p>Yuzhen Qin, Marcel A. J. van Gerven</p><p>European Control Conference (ECC)</p></li>
+<li><a href="https://doi.org/10.48550/arxiv.2506.00934">GRAM: Spatial general-purpose audio representation models for real-world applications</a><p>Goksenin Yuksel, Marcel A. J. van Gerven, Kiki van der Heijden</p><p>arXiv (preprint)</p></li>
+<li><a href="https://doi.org/10.1093/jamia/ocaf074">Multimodal integration of longitudinal noninvasive diagnostics for survival prediction in immunotherapy using deep learning</a><p>Melda Yeghaian, Zuhir Bodalal, Daan van den Broek, John B.A.G. Haanen, Regina G. H. Beets‐Tan, Stefano Trebeschi, Marcel A. J. van Gerven</p><p>Journal of the American Medical Informatics Association</p></li>
+<li><a href="https://doi.org/10.1103/physrevapplied.23.054035">Noise-based local learning using stochastic magnetic tunnel junctions</a><p>Kees Koenders, Leo Schnitzspan, Fabian Kammerbauer, …, Marcel A. J. van Gerven (9 authors)</p><p>Physical Review Applied</p></li>
+<li><a href="https://doi.org/10.3389/fnhum.2025.1549698">Point-SPV: end-to-end enhancement of object recognition in simulated prosthetic vision using synthetic viewing points</a><p>Ashkan Nejad, Burcu Küçükoğlu, Jaap de Ruyter van Steveninck, …, Marcel A. J. van Gerven (8 authors)</p><p>Frontiers in Human Neuroscience</p></li>
+<li><a href="https://doi.org/10.48550/arxiv.2503.10375">Probabilistic Forecasting via Autoregressive Flow Matching</a><p>Ahmed El-Gazzar, Marcel A. J. van Gerven</p><p>arXiv (preprint)</p></li>
+<li><a href="https://doi.org/10.48550/arxiv.2501.19133">Decorrelated Soft Actor-Critic for Efficient Deep Reinforcement Learning</a><p>Burcu Küçükoğlu, Sander Dalm, Marcel A. J. van Gerven</p><p>arXiv (preprint)</p></li>
+<li><a href="https://doi.org/10.48550/arxiv.2501.03741">Neural encoding with affine feature response transforms</a><p>Lynn Le, Nils Kimman, Thirza Dado, …, Marcel A. J. van Gerven (10 authors)</p><p>arXiv (preprint)</p></li>
+<li><a href="https://doi.org/10.48550/arxiv.2501.03051">Inverse receptive field attention for naturalistic image reconstruction from the brain</a><p>Lynn Le, Thirza Dado, Katja Seeliger, …, Marcel A. J. van Gerven (9 authors)</p><p>arXiv (preprint)</p></li>
+<li><a href="https://doi.org/10.1109/lcsys.2025.3582953">Synchronization and Control in Bistable Oscillator Networks: Towards Epilepsy Regulation</a><p>Zonglin Liu, Yuzhen Qin, Marcel A. J. van Gerven, Olaf Stursberg</p><p>IEEE Control Systems Letters</p></li></ul></section>
+<section class="year" id="y2024"><h2>2024</h2><ul><li><a href="https://doi.org/10.3390/e26121125">Ornstein–Uhlenbeck Adaptation as a Mechanism for Learning in Brains and Machines</a><p>Jesús García Fernández, Nasir Ahmad, Marcel A. J. van Gerven</p><p>Entropy</p></li>
+<li><a href="https://doi.org/10.1109/cdc56724.2024.10886408">Analytical Characterization of Epileptic Dynamics in a Bistable System</a><p>Yuzhen Qin, Ahmed El-Gazzar, Danielle S. Bassett, Fabio Pasqualetti, Marcel A. J. van Gerven</p><p>IEEE Conference on Decision and Control (CDC)</p></li>
+<li><a href="https://doi.org/10.48550/arxiv.2412.02546">Fractional Order Distributed Optimization</a><p>Andrei Lixandru, Marcel A. J. van Gerven, Sérgio Pequito</p><p>arXiv (preprint)</p></li>
+<li><a href="https://doi.org/10.1371/journal.pcsy.0000018">A dynamical systems approach to optimal foraging</a><p>Siddharth Chaturvedi, Ahmed El-Gazzar, Marcel A. J. van Gerven</p><p>PLOS Complex Systems</p></li>
+<li><a href="https://doi.org/10.56367/oag-044-11685">Trustworthy AI for semiconductor manufacturing</a><p>Marcel A. J. van Gerven</p><p>Open Access Government</p></li>
+<li><a href="https://doi.org/10.1371/journal.pcbi.1012429">Oscillations in an artificial neural network convert competing inputs into a temporal code</a><p>Katharina Duecker, Marco Idiart, Marcel A. J. van Gerven, Ole B. Jensen</p><p>PLoS Computational Biology</p></li>
+<li><a href="https://doi.org/10.51628/001c.123366">Efficient Deep Reinforcement Learning with Predictive Processing Proximal Policy Optimization</a><p>Burcu Küçükoğlu, Walraaf Borkent, Bodo Rueckauer, Nasir Ahmad, Umut Güçlü, Marcel A. J. van Gerven</p><p>Neurons, Behavior, Data analysis, and Theory</p></li>
+<li><a href="https://doi.org/10.48550/arxiv.2408.12978">Energy-Efficient Spiking Recurrent Neural Network for Gesture Recognition on Embedded GPUs</a><p>Marzieh Varposhti, Mahyar Shahsavari, Marcel A. J. van Gerven</p><p>arXiv (preprint)</p></li>
+<li><a href="https://openalex.org/W7135920825">Convolutional neural networks align early in training with neural representations</a><p>H. Steven Scholte, Julio Smidi, Jessica Loke, Niklas Müller, Iris I. A. Groen, Marcel A. J. van Gerven</p><p>UvA-DARE (University of Amsterdam)</p></li>
+<li><a href="https://doi.org/10.3389/fnins.2024.1439155">Gradient-free training of recurrent neural networks using random perturbations</a><p>Jesús García Fernández, Sander Wessel Keemink, Marcel A. J. van Gerven</p><p>Frontiers in Neuroscience</p></li>
+<li><a href="https://doi.org/10.1101/2024.06.04.596589">PAM: Predictive attention mechanism for neural decoding of visual perception</a><p>Thirza Dado, Lynn Le, Marcel A. J. van Gerven, Yağmur Güçlütürk, Umut Güçlü</p><p>bioRxiv (preprint)</p></li>
+<li><a href="https://doi.org/10.48550/arxiv.2405.17506">Subspace Node Pruning</a><p>Joshua Offergeld, John Chidiac, Marcel van Gerven, Nasir Ahmad</p><p>arXiv (preprint)</p></li>
+<li><a href="https://doi.org/10.1371/journal.pcbi.1012058">Brain2GAN: Feature-disentangled neural encoding and decoding of visual perception in the primate brain</a><p>Thirza Dado, Paolo Papale, Antonio Lozano, …, Marcel A. J. van Gerven (9 authors)</p><p>PLoS Computational Biology</p></li>
+<li><a href="https://doi.org/10.48550/arxiv.2405.02385">Efficient Deep Learning with Decorrelated Backpropagation</a><p>Sander Dalm, Joshua Offergeld, Nasir Ahmad, Marcel A. J. van Gerven</p><p>arXiv (preprint)</p></li>
+<li><a href="https://doi.org/10.1088/1741-2552/ad357d">Gaze-contingent processing improves mobility, scene recognition and visual search in simulated head-steered prosthetic vision</a><p>Jaap de Ruyter van Steveninck, Mo Nipshagen, Marcel A. J. van Gerven, Umut Güçlü, Yağmur Güçlütürk, Richard J. A. Van Wezel</p><p>Journal of Neural Engineering</p></li>
+<li><a href="https://doi.org/10.7554/elife.85812">Towards biologically plausible phosphene simulation for the differentiable optimization of visual cortical prostheses</a><p>Maureen van der Grinten, Jaap de Ruyter van Steveninck, Antonio Lozano, …, Marcel A. J. van Gerven (10 authors)</p><p>eLife</p></li>
+<li><a href="https://doi.org/10.52202/079017-2975">MonkeySee: Space-time-resolved reconstructions of natural images from macaque multi-unit activity</a><p>Lynn Le, Paolo Papale, Katja Seeliger, …, Marcel A. J. van Gerven (10 authors)</p><p>neural information processing systems</p></li></ul></section>
+<section class="year" id="y2023"><h2>2023</h2><ul><li><a href="https://doi.org/10.1017/s0140525x23001553">Deep neural networks are not a single hypothesis but a language for expressing computational hypotheses</a><p>Tal Golan, JohnMark Taylor, Heiko H. Schütt, …, Marcel A. J. van Gerven (15 authors)</p><p>Behavioral and Brain Sciences</p></li>
+<li><a href="https://doi.org/10.1109/biocas58349.2023.10389055">A 128-channel real-time VPDNN stimulation system for a visual cortical neuroprosthesis</a><p>Hasan Mohamed, Bogdan Raducanu, Ilya Kiselev, …, Marcel A. J. van Gerven (9 authors)</p><p>IEEE Biomedical Circuits and Systems Conference (BioCAS)</p></li>
+<li><a href="https://doi.org/10.1016/j.array.2023.100323">Advancements in spiking neural network communication and synchronization techniques for event-driven neuromorphic systems</a><p>Mahyar Shahsavari, David Barrie Thomas, Marcel A. J. van Gerven, Andrew D. Brown, Wayne W. Luk</p><p>Array</p></li>
+<li><a href="https://doi.org/10.1088/1741-2552/ace8be">Direct speech reconstruction from sensorimotor brain activity with optimized deep learning models</a><p>Julia Berezutskaya, Zachary V. Freudenburg, Mariska J. Vansteensel, Erik J. Aarnoutse, Nick F. Ramsey, Marcel A. J. van Gerven</p><p>Journal of Neural Engineering</p></li>
+<li><a href="https://doi.org/10.1038/s41588-023-01469-w">PhenoScore quantifies phenotypic variation for rare genetic diseases by combining facial analysis with other clinical features using a machine-learning framework</a><p>Alexander J.M. Dingemans, Max Hinne, Kim M. G. Truijen, …, Marcel A. J. van Gerven (33 authors)</p><p>Nature Genetics</p></li>
+<li><a href="https://doi.org/10.1007/978-3-031-20910-9_47">How Does Artificial Intelligence Contribute to iEEG Research?</a><p>Julia Berezutskaya, Anne-Lise Saive, Karim Jerbi, Marcel A. J. van Gerven</p><p>Studies in Neuroscience, Psychology and Behavioral Economics</p></li>
+<li><a href="https://doi.org/10.3389/fnins.2023.1198209">Disentangling rodent behaviors to improve automated behavior recognition</a><p>Elsbeth A. van Dam, Lucas P. J. J. Noldus, Marcel A. J. van Gerven</p><p>Frontiers in Neuroscience</p></li>
+<li><a href="https://doi.org/10.1038/s41583-023-00705-w">The neuroconnectionist research programme</a><p>Adrien Doerig, Rowan P. Sommers, Katja Seeliger, …, Marcel A. J. van Gerven (11 authors)</p><p>Nature reviews. Neuroscience</p></li>
+<li><a href="https://doi.org/10.1007/978-3-031-28719-0_12">Learning Policies for Continuous Control via Transition Models</a><p>Justus Huebotter, Serge Thill, Marcel A. J. van Gerven, Pablo Lanillos</p><p>Communications in Computer and Information Science</p></li>
+<li><a href="https://doi.org/10.3389/fnins.2023.1141884">An in-silico framework for modeling optimal control of neural systems</a><p>Bodo Rueckauer, Marcel A. J. van Gerven</p><p>Frontiers in Neuroscience</p></li>
+<li><a href="https://doi.org/10.48550/arxiv.2203.13203">Constrained Parameter Inference as a Principle for Learning</a><p>Ahmad, Nasir, Ellen Schrader, Marcel A. J. van Gerven</p><p>Transactions on machine learning research</p></li>
+<li><a href="https://doi.org/10.32470/ccn.2023.1564-0">End-to-end reconstruction of natural images from multi-unit recordings with Brain2Pix</a><p>Lynn Le, Paolo Papale, Antonio Lozano, …, Marcel A. J. van Gerven (9 authors)</p><p>Conference on Cognitive Computational Neuroscience (CCN)</p></li>
+<li><a href="https://doi.org/10.32470/ccn.2023.1495-0">Feature-disentangled reconstruction of perception from multi-unit recordings</a><p>Thirza Dado, Paolo Papale, Antonio Lozano, …, Marcel A. J. van Gerven (8 authors)</p><p>Conference on Cognitive Computational Neuroscience (CCN)</p></li>
+<li><a href="https://openalex.org/W7235815163">Gradient-adjusted Incremental Target Propagation Provides Effective Credit Assignment in Deep Neural Networks</a><p>Sander Dalm, Nasir Ahmad, Luca Ambrogioni, Marcel A. J. van Gerven</p><p>Transactions on machine learning research</p></li></ul></section>
+<section class="year" id="y2022"><h2>2022</h2><ul><li><a href="https://doi.org/10.1016/j.patter.2022.100639">Predictive coding is a consequence of energy efficiency in recurrent neural networks</a><p>Abdullahi Garba Ali, Nasir Ahmad, Elgar de Groot, Marcel A. J. van Gerven, Tim Christian Kietzmann</p><p>Patterns</p></li>
+<li><a href="https://doi.org/10.3389/fnins.2022.940972">Brain2Pix: Fully convolutional naturalistic video frame reconstruction from brain activity</a><p>Lynn Le, Luca Ambrogioni, Katja Seeliger, Yağmur Güçlütürk, Marcel A. J. van Gerven, Umut Güçlü</p><p>Frontiers in Neuroscience</p></li>
+<li><a href="https://doi.org/10.1142/s0129065722500526">Optimization of Neuroprosthetic Vision via End-to-End Deep Reinforcement Learning</a><p>Burcu Küçükoğlu, Bodo Rueckauer, Nasir Ahmad, Jaap de Ruyter van Steveninck, Umut Güçlü, Marcel A. J. van Gerven</p><p>International Journal of Neural Systems</p></li>
+<li><a href="https://doi.org/10.7554/elife.77430">A partially nested cortical hierarchy of neural states underlies event segmentation in the human brain</a><p>Linda Geerligs, Dora Gözükara, Djamari Oetringer, Karen Lucia Campbell, Marcel A. J. van Gerven, Umut Güçlü</p><p>eLife</p></li>
+<li><a href="https://doi.org/10.1101/2022.08.26.22279217">Comparing facial feature extraction methods in the diagnosis of rare genetic syndromes</a><p>Alexander J.M. Dingemans, Bert B A De Vries, Lisenka E.L.M. Vissers, Marcel A. J. van Gerven, Max Hinne</p><p>medRxiv (preprint)</p></li>
+<li><a href="https://doi.org/10.1145/3546790.3546813">Experiencing Prosthetic Vision with Event-Based Sensors</a><p>Bodo Rueckauer, Marcel A. J. van Gerven</p><p>International Conference on Neuromorphic Systems (ICONS)</p></li>
+<li><a href="https://doi.org/10.1109/embc48229.2022.9871301">Towards Naturalistic Speech Decoding from Intracranial Brain Data</a><p>Julia Berezutskaya, Luca Ambrogioni, Nick F. Ramsey, Marcel A. J. van Gerven</p><p>Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC)</p></li>
+<li><a href="https://doi.org/10.1371/journal.pone.0270310">Bayesian model averaging for nonparametric discontinuity design</a><p>Max Hinne, David Leeftink, Marcel A. J. van Gerven, Luca Ambrogioni</p><p>PLoS ONE</p></li>
+<li><a href="https://doi.org/10.1093/nar/gkac511">DeNovoCNN: a deep learning approach to de novo variant calling in next generation sequencing data</a><p>Gelana Khazeeva, Karolis Šablauskas, Bart P. G. H. van der Sanden, …, Marcel A. J. van Gerven (11 authors)</p><p>Nucleic Acids Research</p></li>
+<li><a href="https://doi.org/10.1038/s41597-022-01382-7">A 10-hour within-participant magnetoencephalography narrative dataset to test models of language comprehension</a><p>Kristijan Armeni, Umut Güçlü, Marcel A. J. van Gerven, Jan‐Mathijs Schoffelen</p><p>Scientific Data</p></li>
+<li><a href="https://doi.org/10.1167/jov.22.2.20">End-to-end optimization of prosthetic vision</a><p>Jaap de Ruyter van Steveninck, Umut Güçlü, Richard J. A. Van Wezel, Marcel A. J. van Gerven</p><p>Journal of Vision</p></li>
+<li><a href="https://doi.org/10.1167/jov.22.2.1">Real-world indoor mobility with simulated prosthetic vision: The benefits and feasibility of contour-based scene simplification at different phosphene resolutions</a><p>Jaap de Ruyter van Steveninck, Tom J.M. van Gestel, Paula Koenders, …, Marcel A. J. van Gerven (9 authors)</p><p>Journal of Vision</p></li>
+<li><a href="https://doi.org/10.1613/jair.1.13200">Explainable Deep Learning: A Field Guide for the Uninitiated</a><p>Gabriëlle Ras, Ning Xie, Marcel A. J. van Gerven, Derek Doran</p><p>Journal of Artificial Intelligence Research</p></li>
+<li><a href="https://doi.org/10.1038/s41598-021-03938-w">Hyperrealistic neural decoding for reconstructing faces from fMRI activations via the GAN latent space</a><p>Thirza Dado, Yağmur Güçlütürk, Luca Ambrogioni, Gabriëlle Ras, Sander Bosch, Marcel A. J. van Gerven, Umut Güçlü</p><p>Scientific Reports</p></li></ul></section>
+<section class="year" id="y2021"><h2>2021</h2><ul><li><a href="https://doi.org/10.1371/journal.pone.0260952">Protocol of the Healthy Brain Study: An accessible resource for understanding the human brain and how it dynamically and individually operates in its bio-social context</a><p>Esther Aarts, Agnes Akkerman, Mareike Altgassen, …, Marcel A. J. van Gerven (87 authors)</p><p>PLoS ONE</p></li>
+<li><a href="https://doi.org/10.1016/j.gim.2021.10.019">Phenotype based prediction of exome sequencing outcome using machine learning for neurodevelopmental disorders</a><p>Alexander J.M. Dingemans, Max Hinne, Sandra Jansen, …, Marcel A. J. van Gerven (13 authors)</p><p>Genetics in Medicine</p></li>
+<li><a href="https://doi.org/10.1523/eneuro.0228-21.2021">No Evidence for Neural Overlap between Unconsciously Processed and Imagined Stimuli</a><p>Nadine Dijkstra, Simon van Gaal, Linda Geerligs, Sander Bosch, Marcel A. J. van Gerven</p><p>eNeuro</p></li>
+<li><a href="https://doi.org/10.51628/001c.27423">Overcoming the Weight Transport Problem via Spike-Timing-Dependent Weight Inference</a><p>Nasir Ahmad, Luca Ambrogioni, Marcel A. J. van Gerven</p><p>Neurons, Behavior, Data analysis, and Theory</p></li>
+<li><a href="https://doi.org/10.48550/arxiv.2105.04261">Neuroscience-inspired perception-action in robotics: applying active inference for state estimation, control and self-perception</a><p>Pablo Lanillos, Marcel A. J. van Gerven</p><p>arXiv (preprint)</p></li>
+<li><a href="https://openalex.org/W3132045931">The 3TConv: An Intrinsic Approach to Explainable 3D CNNs</a><p>Gabriëlle Ras, Luca Ambrogioni, Pim Haselager, Marcel A. J. van Gerven, Umut Güçlü</p><p></p></li>
+<li><a href="https://doi.org/10.1016/j.neuroimage.2021.118085">Detecting neural state transitions underlying event segmentation</a><p>Linda Geerligs, Marcel A. J. van Gerven, Umut Güçlü</p><p>NeuroImage</p></li>
+<li><a href="https://doi.org/10.48550/arxiv.2102.04801">Automatic variational inference with cascading flows</a><p>Luca Ambrogioni, Gianluigi Silvestri, Marcel A. J. van Gerven</p><p>International Conference on Machine Learning</p></li>
+<li><a href="https://doi.org/10.1371/journal.pcbi.1008558">End-to-end neural system identification with neural information flow</a><p>Katja Seeliger, Luca Ambrogioni, Yağmur Güçlütürk, Leonieke M. van den Bulk, Umut Güçlü, Marcel A. J. van Gerven</p><p>PLoS Computational Biology</p></li>
+<li><a href="https://doi.org/10.1038/s41598-020-79366-z">Population codes of prior knowledge learned through environmental regularities</a><p>Silvan C. Quax, Sander Bosch, Marius V. Peelen, Marcel A. J. van Gerven</p><p>Scientific Reports</p></li></ul></section>
+<section class="year" id="y2020"><h2>2020</h2><ul><li><a href="https://doi.org/10.48550/arxiv.2006.06438">GAIT-prop: A biologically plausible learning rule derived from backpropagation of error</a><p>Ahmad, Nasir, Marcel A. J. van Gerven, Luca Ambrogioni</p><p>neural information processing systems</p></li>
+<li><a href="https://doi.org/10.1109/icdl-epirob48136.2020.9278105">End-to-End Pixel-Based Deep Active Inference for Body Perception and Action</a><p>Cansu Sancaktar, Marcel A. J. van Gerven, Pablo Lanillos</p><p>IEEE International Conference on Development and Learning (ICDL)</p></li>
+<li><a href="https://doi.org/10.48550/arxiv.2001.10657">The Indian Chefs Process</a><p>Patrick Dallaire, Luca Ambrogioni, Ludovic Trottier, …, Marcel A. J. van Gerven (9 authors)</p><p>Uncertainty in Artificial Intelligence</p></li>
+<li><a href="https://doi.org/10.1038/s41598-020-68853-y">Cortical network responses map onto data-driven features that capture visual semantics of movie fragments</a><p>Julia Berezutskaya, Zachary V. Freudenburg, Luca Ambrogioni, Umut Güçlü, Marcel A. J. van Gerven, Nick F. Ramsey</p><p>Scientific Reports</p></li>
+<li><a href="https://doi.org/10.7554/elife.53588">Neural dynamics of perceptual inference and its reversal during imagery</a><p>Nadine Dijkstra, Luca Ambrogioni, Diego Vidaurre, Marcel A. J. van Gerven</p><p>eLife</p></li>
+<li><a href="https://doi.org/10.1038/s41598-020-68169-x">Adaptive time scales in recurrent neural networks</a><p>Silvan C. Quax, Michele D’Asaro, Marcel A. J. van Gerven</p><p>Scientific Reports</p></li>
+<li><a href="https://doi.org/10.1371/journal.pcbi.1007992">Brain-optimized extraction of complex sound features that drive continuous auditory perception</a><p>Julia Berezutskaya, Zachary V. Freudenburg, Umut Güçlü, Marcel A. J. van Gerven, Nick F. Ramsey</p><p>PLoS Computational Biology</p></li>
+<li><a href="https://doi.org/10.48550/arxiv.2006.15983">Explainable 3D Convolutional Neural Networks by Learning Temporal Transformations</a><p>Gabriëlle Ras, Luca Ambrogioni, Pim Haselager, Marcel A. J. van Gerven, Umut Güçlü</p><p>arXiv (preprint)</p></li>
+<li><a href="https://doi.org/10.1371/journal.pcbi.1007918">Classifying sex and strain from mouse ultrasonic vocalizations using deep learning</a><p>A.M. Ivanenko, Paul V. Watkins, Marcel A. J. van Gerven, Kurt Hammerschmidt, Bernhard Englitz</p><p>PLoS Computational Biology</p></li>
+<li><a href="https://doi.org/10.1109/isbi45749.2020.9098409">Virtual Staining for Mitosis Detection in Breast Histopathology</a><p>Caner Mercan, Germonda Reijnen-Mooij, David Tellez, Johannes Lotz, Nick Weiss, Marcel A. J. van Gerven, Francesco Ciompi</p><p>IEEE International Symposium on Biomedical Imaging (ISBI)</p></li>
+<li><a href="https://openalex.org/W3010293065">Spike-Timing-Dependent Inference of Synaptic Weights</a><p>Nasir Ahmad, Luca Ambrogioni, Marcel A. J. van Gerven</p><p></p></li>
+<li><a href="https://doi.org/10.1109/taffc.2020.2973984">Modeling, Recognizing, and Explaining Apparent Personality From Videos</a><p>Hugo Jair Escalante, Heysem Kaya, Albert Ali Salah, …, Marcel A. J. van Gerven (17 authors)</p><p>IEEE Transactions on Affective Computing</p></li>
+<li><a href="https://doi.org/10.1101/2020.02.14.948992">Visual Attention Through Uncertainty Minimization in Recurrent Generative Models</a><p>Kai Standvoss, Silvan C. Quax, Marcel A. J. van Gerven</p><p>bioRxiv (preprint)</p></li>
+<li><a href="https://doi.org/10.48550/arxiv.2002.00643">Automatic structured variational inference</a><p>Luca Ambrogioni, Kate Ching‐Ju Lin, Emily Fertig, Sharad Vikram, Max Hinne, Dave Moore, Marcel A. J. van Gerven</p><p>International Conference on Artificial Intelligence and Statistics</p></li></ul></section>
+<section class="year" id="y2019"><h2>2019</h2><ul><li><a href="https://doi.org/10.1111/ejn.14644">Distinct directional couplings between slow and fast gamma power to the phase of theta oscillations in the rat hippocampus</a><p>Haiteng Jiang, Ali Bahramisharif, Marcel A. J. van Gerven, Ole B. Jensen</p><p>European Journal of Neuroscience</p></li>
+<li><a href="https://doi.org/10.48550/arxiv.1912.09831">Background Hardly Matters: Understanding Personality Attribution in Deep Residual Networks</a><p>Gabriëlle Ras, Ron Dotsch, Luca Ambrogioni, Umut Güçlü, Marcel A. J. van Gerven</p><p>arXiv (preprint)</p></li>
+<li><a href="https://doi.org/10.48550/arxiv.1912.04075">Temporal Factorization of 3D Convolutional Kernels</a><p>Gabriëlle Ras, Luca Ambrogioni, Umut Güçlü, Marcel A. J. van Gerven</p><p>CEUR Workshop Proceedings (preprint)</p></li>
+<li><a href="https://doi.org/10.1016/j.jneumeth.2019.108536">Deep learning improves automated rodent behavior recognition within a specific experimental setup</a><p>Elsbeth A. van Dam, Lucas P. J. J. Noldus, Marcel A. J. van Gerven</p><p>Journal of Neuroscience Methods</p></li>
+<li><a href="https://doi.org/10.1038/s41598-019-54018-z">Evidence for confounding eye movements under attempted fixation and active viewing in cognitive neuroscience</a><p>Jordy Thielen, Sander Bosch, Tessa Marije van Leeuwen, Marcel A. J. van Gerven, Rob van Lier</p><p>Scientific Reports</p></li>
+<li><a href="https://doi.org/10.48550/arxiv.1911.06722">Bayesian nonparametric discontinuity design</a><p>Max Hinne, David Leeftink, Marcel A. J. van Gerven, Luca Ambrogioni</p><p>arXiv (preprint)</p></li>
+<li><a href="https://doi.org/10.1038/s41598-019-52072-1">Between-subject variability in the influence of mental imagery on conscious perception</a><p>Nadine Dijkstra, Max Hinne, Sander Bosch, Marcel A. J. van Gerven</p><p>Scientific Reports</p></li>
+<li><a href="https://doi.org/10.1145/3347319.3356836">Emotion Recognition with Simulated Phosphene Vision</a><p>Caroline J.M. Bollen, Richard J. A. Van Wezel, Marcel A. J. van Gerven, Yağmur Güçlütürk</p><p></p></li>
+<li><a href="https://doi.org/10.1016/j.neuroimage.2019.116207">Validation of structural brain connectivity networks: The impact of scanning parameters</a><p>Karen S. Ambrosen, Simon Fristed Eskildsen, Max Hinne, …, Marcel A. J. van Gerven (9 authors)</p><p>NeuroImage</p></li>
+<li><a href="https://doi.org/10.1007/978-3-030-28954-6_21">Current Advances in Neural Decoding</a><p>Marcel A. J. van Gerven, Katja Seeliger, Umut Güçlü, Yağmur Güçlütürk</p><p>Lecture Notes in Computer Science</p></li>
+<li><a href="https://doi.org/10.1109/aciiw.2019.8925229">Simulating neuroprosthetic vision for emotion recognition</a><p>Caroline J.M. Bollen, Umut Güçlü, Richard J. A. Van Wezel, Marcel A. J. van Gerven, Yağmur Güçlütürk</p><p>International Conference on Affective Computing and Intelligent Interaction Workshops and Demos (ACIIW)</p></li>
+<li><a href="https://doi.org/10.1101/732990">DeepRF: Ultrafast population receptive field mapping with deep learning</a><p>Jordy Thielen, Umut Güçlü, Yağmur Güçlütürk, Luca Ambrogioni, Sander Bosch, Marcel A. J. van Gerven</p><p>bioRxiv (preprint)</p></li>
+<li><a href="https://doi.org/10.1109/taffc.2019.2930058">First Impressions: A Survey on Vision-Based Apparent Personality Trait Analysis</a><p>Julio C. S. Jacques, Yağmur Güçlütürk, Marc Pérez, …, Marcel A. J. van Gerven (11 authors)</p><p>IEEE Transactions on Affective Computing</p></li>
+<li><a href="https://doi.org/10.48550/arxiv.1907.04050">k-GANs: Ensemble of Generative Models with Semi-Discrete Optimal Transport</a><p>Luca Ambrogioni, Umut Güçlü, Marcel A. J. van Gerven</p><p>arXiv (preprint)</p></li>
+<li><a href="https://doi.org/10.1101/687681">A large single-participant fMRI dataset for probing brain responses to naturalistic stimuli in space and time</a><p>Katja Seeliger, Rowan P. Sommers, Umut Güçlü, Sander Bosch, Marcel A. J. van Gerven</p><p>bioRxiv (preprint)</p></li>
+<li><a href="https://doi.org/10.48550/arxiv.1805.11542">Forward Amortized Inference for Likelihood-Free Variational Marginalization</a><p>Luca Ambrogioni, Umut Güçlü, Julia Berezutskaya, …, Marcel A. J. van Gerven (8 authors)</p><p>International Conference on Artificial Intelligence and Statistics</p></li>
+<li><a href="https://openalex.org/W7238663480">SpikeCaKe: Semi-Analytic Nonparametric Bayesian Inference for Spike-Spike Neuronal Connectivity</a><p>Luca Ambrogioni, Patrick Ebel, Max Hinne, Umut Güçlü, Marcel van Gerven, Eric Maris</p><p>International Conference on Artificial Intelligence and Statistics</p></li>
+<li><a href="https://doi.org/10.1016/j.neuroimage.2019.03.069">Eye movements explain decodability during perception and cued attention in MEG</a><p>Silvan C. Quax, Nadine Dijkstra, Mariel J. van Staveren, Sander Bosch, Marcel A. J. van Gerven</p><p>NeuroImage</p></li>
+<li><a href="https://doi.org/10.1016/j.tics.2019.02.004">Shared Neural Mechanisms of Visual Perception and Imagery</a><p>Nadine Dijkstra, Sander Bosch, Marcel A. J. van Gerven</p><p>Trends in Cognitive Sciences</p></li>
+<li><a href="https://doi.org/10.1177/2041669519840047">Neuroimaging Findings on Amodal Completion: A Review</a><p>Jordy Thielen, Sander Bosch, Tessa Marije van Leeuwen, Marcel A. J. van Gerven, Rob van Lier</p><p>i-Perception</p></li>
+<li><a href="https://doi.org/10.32470/ccn.2019.1229-0">Modulation of early visual processing alleviates capacity limits in solving multiple tasks</a><p>Sushrut Thorat, Giacomo Aldegheri, Marcel A. J. van Gerven, Marius V. Peelen</p><p>Conference on Cognitive Computational Neuroscience (CCN)</p></li>
+<li><a href="https://doi.org/10.32470/ccn.2019.1010-0">Neural Information Flow: Learning neural information processing systems from brain activity</a><p>Katja Seeliger, Luca Ambrogioni, Umut Güçlü, Marcel A. J. van Gerven</p><p>Conference on Cognitive Computational Neuroscience (CCN)</p></li>
+<li><a href="https://doi.org/10.32470/ccn.2019.1202-0">Task-Dependent Attention Allocation through Uncertainty Minimization in Deep Recurrent Generative Models</a><p>Kai Standvoss, Silvan C. Quax, Marcel A. J. van Gerven</p><p>Conference on Cognitive Computational Neuroscience (CCN)</p></li>
+<li><a href="https://openalex.org/W2981274988">Mind the eye: Confounding eye movements in cognitive neuroscience</a><p>Jordy Thielen, Sarah Bosch, Tessa Marije van Leeuwen, Marcel A. J. van Gerven, Rob J van Lier</p><p>Radboud Repository (preprint)</p></li></ul></section>
+<section class="year" id="y2018"><h2>2018</h2><ul><li><a href="https://doi.org/10.48550/arxiv.1805.11284">Wasserstein Variational Inference</a><p>Luca Ambrogioni, Umut Güçlü, Yağmur Güçlütürk, Max Hinne, Eric Maris, Marcel AJ van Gerven</p><p>neural information processing systems</p></li>
+<li><a href="https://doi.org/10.1007/978-3-319-98131-4_2">Explanation Methods in Deep Learning: Users, Values, Concerns and Challenges</a><p>Gabriëlle Ras, Marcel A. J. van Gerven, Pim Haselager</p><p>The Springer Series on Challenges in Machine Learning</p></li>
+<li><a href="https://doi.org/10.48550/arxiv.1811.02827">Wasserstein variational gradient descent: From semi-discrete optimal transport to ensemble variational inference</a><p>Luca Ambrogioni, Umut Güçlü, Marcel A. J. van Gerven</p><p>arXiv (preprint)</p></li>
+<li><a href="https://doi.org/10.1371/journal.pone.0205676">Emergent mechanisms of evidence integration in recurrent neural networks</a><p>Silvan C. Quax, Marcel A. J. van Gerven</p><p>PLoS ONE</p></li>
+<li><a href="https://doi.org/10.1038/s41598-018-30221-2">No evidence for confounding orientation-dependent fixational eye movements under baseline conditions</a><p>Jordy Thielen, Rob van Lier, Marcel A. J. van Gerven</p><p>Scientific Reports</p></li>
+<li><a href="https://doi.org/10.1016/j.neuroimage.2018.07.043">Generative adversarial networks for reconstructing natural images from brain activity</a><p>Katja Seeliger, Umut Güçlü, Luca Ambrogioni, Yağmur Güçlütürk, Marcel A. J. van Gerven</p><p>NeuroImage</p></li>
+<li><a href="https://doi.org/10.1016/j.neuroimage.2018.06.064">New advances in encoding and decoding of brain signals</a><p>Chris Ian Baker, Marcel A. J. van Gerven</p><p>NeuroImage</p></li>
+<li><a href="https://doi.org/10.7554/elife.33904">Differential temporal dynamics during visual imagery and perception</a><p>Nadine Dijkstra, Pim Mostert, Floris P. de Lange, Sander Bosch, Marcel A. J. van Gerven</p><p>eLife</p></li>
+<li><a href="https://doi.org/10.1038/s41598-018-21636-y">Representations of naturalistic stimulus complexity in early and associative visual and auditory cortices</a><p>Yağmur Güçlütürk, Umut Güçlü, Marcel A. J. van Gerven, Rob van Lier</p><p>Scientific Reports</p></li>
+<li><a href="https://doi.org/10.48550/arxiv.1802.00745">Explaining First Impressions: Modeling, Recognizing, and Explaining Apparent Personality from Videos</a><p>Hugo Jair Escalante, Heysem Kaya, Albert Ali Salah, …, Marcel A. J. van Gerven (17 authors)</p><p>arXiv (preprint)</p></li>
+<li><a href="https://doi.org/10.32470/ccn.2018.1044-0">The functional role of cue-driven feature-based feedback in object recognition</a><p>Sushrut Thorat, Marcel A. J. van Gerven, Marius V. Peelen</p><p>Conference on Cognitive Computational Neuroscience (CCN)</p></li>
+<li><a href="https://doi.org/10.1007/978-3-319-98131-4">Explainable and Interpretable Models in Computer Vision and Machine Learning</a><p>Hugo Jair Escalante, Sérgio Escalera, Isabelle Guyon, Xavier Baró, Yağmur Güçlütürk, Umut Güçlü, Marcel A. J. van Gerven</p><p>The Springer Series on Challenges in Machine Learning</p></li></ul></section>
+<section class="year" id="y2017"><h2>2017</h2><ul><li><a href="https://doi.org/10.3389/fncom.2017.00114">Editorial: Artificial Neural Networks as Models of Neural Information Processing</a><p>Marcel A. J. van Gerven, Sander M. Bohté</p><p>Frontiers in Computational Neuroscience</p></li>
+<li><a href="https://doi.org/10.3389/fncom.2017.00112">Computational Foundations of Natural Intelligence</a><p>Marcel A. J. van Gerven</p><p>Frontiers in Computational Neuroscience</p></li>
+<li><a href="https://doi.org/10.48550/arxiv.1705.05603">GP CaKe: Effective brain connectivity with causal kernels</a><p>Luca Ambrogioni, Max Hinne, Marcel A. J. van Gerven, Eric Maris</p><p>neural information processing systems</p></li>
+<li><a href="https://openalex.org/W7237391104">Reconstructing perceived faces from brain activations with deep adversarial neural decoding</a><p>Yağmur Güçlütürk, Umut Güçlü, Katja Seeliger, Sander Bosch, Rob van Lier, Marcel A. J. van Gerven</p><p>neural information processing systems</p></li>
+<li><a href="https://doi.org/10.1109/iccvw.2017.367">Visualizing Apparent Personality Analysis with Deep Residual Networks</a><p>Yağmur Güçlütürk, Sérgio Escalera, Marcel A. J. van Gerven, … (12 authors)</p><p>IEEE International Conference on Computer Vision Workshops</p></li>
+<li><a href="https://doi.org/10.1109/taffc.2017.2751469">Multimodal First Impression Analysis with Deep Residual Networks</a><p>Yağmur Güçlütürk, Umut Güçlü, Xavier Baró, …, Marcel A. J. van Gerven (8 authors)</p><p>IEEE Transactions on Affective Computing</p></li>
+<li><a href="https://doi.org/10.1002/9781119159193.ch30">Probing Human Brain Function with Artificial Neural Networks</a><p>Umut Güçlü, Marcel A. J. van Gerven</p><p>Wiley eBooks</p></li>
+<li><a href="https://doi.org/10.1016/j.clinph.2017.07.419">Parkinsonian rest tremor can be detected accurately based on neuronal oscillations recorded from the subthalamic nucleus</a><p>Jan V. Hirschmann, Jan‐Mathijs Schoffelen, Alfons Schnitzler, Marcel A. J. van Gerven</p><p>Clinical Neurophysiology</p></li>
+<li><a href="https://doi.org/10.1038/s41598-017-05888-8">Distinct Top-down and Bottom-up Brain Connectivity During Visual Perception and Imagery</a><p>Nadine Dijkstra, Peter Zeidman, Sasha Ondobaka, Marcel A. J. van Gerven, Karl John Friston</p><p>Scientific Reports</p></li>
+<li><a href="https://doi.org/10.1523/jneurosci.0238-17.2017">Neural Tuning to Low-Level Features of Speech throughout the Perisylvian Cortex</a><p>Julia Berezutskaya, Zachary V. Freudenburg, Umut Güçlü, Marcel A. J. van Gerven, Nick F. Ramsey</p><p>Journal of Neuroscience</p></li>
+<li><a href="https://doi.org/10.1016/j.neuroimage.2017.07.018">Convolutional neural network-based encoding and decoding of visual object recognition in space and time</a><p>Katja Seeliger, Matthias Fritsche, Umut Güçlü, Sanne Schoenmakers, Jan‐Mathijs Schoffelen, Sander Bosch, Marcel A. J. van Gerven</p><p>NeuroImage</p></li>
+<li><a href="https://doi.org/10.1371/journal.pcbi.1005540">Dynamic decomposition of spatiotemporal neural signals</a><p>Luca Ambrogioni, Marcel A. J. van Gerven, Eric Maris</p><p>PLoS Computational Biology</p></li>
+<li><a href="https://doi.org/10.48550/arxiv.1705.07111">The Kernel Mixture Network: A Nonparametric Method for Conditional Density Estimation of Continuous Random Variables</a><p>Luca Ambrogioni, Umut Güçlü, Marcel A. J. van Gerven, Eric Maris</p><p>arXiv (preprint)</p></li>
+<li><a href="https://doi.org/10.48550/arxiv.1705.07109">Deep adversarial neural decoding</a><p>Yağmur Güçlütürk, Umut Güçlü, Katja Seeliger, Sander Bosch, Rob van Lier, Marcel A. J. van Gerven</p><p>arXiv (preprint)</p></li>
+<li><a href="https://doi.org/10.1371/journal.pone.0177359">Bayesian estimation of directed functional coupling from brain recordings</a><p>Danilo Benozzo, Pasi Jylänki, Emanuele Olivetti, Paolo Avesani, Marcel A. J. van Gerven</p><p>PLoS ONE</p></li>
+<li><a href="https://doi.org/10.1109/ijcnn.2017.7966320">Design of an explainable machine learning challenge for video interviews</a><p>Hugo Jair Escalante, Isabelle Guyon, Sérgio Escalera, …, Marcel A. J. van Gerven (12 authors)</p><p>International Joint Conference on Neural Networks (IJCNN)</p></li>
+<li><a href="https://doi.org/10.48550/arxiv.1703.03305">End-to-end semantic face segmentation with conditional random fields as convolutional, recurrent and adversarial networks</a><p>Umut Güçlü, Yağmur Güçlütürk, Meysam Madadi, …, Marcel A. J. van Gerven (8 authors)</p><p>arXiv (preprint)</p></li>
+<li><a href="https://doi.org/10.48550/arxiv.1702.05243">Estimating Nonlinear Dynamics with the ConvNet Smoother</a><p>Luca Ambrogioni, Umut Güçlü, Eric Maris, Marcel A. J. van Gerven</p><p>arXiv (preprint)</p></li>
+<li><a href="https://doi.org/10.3389/fncom.2017.00007">Modeling the Dynamics of Human Brain Activity with Recurrent Neural Networks</a><p>Umut Güçlü, Marcel A. J. van Gerven</p><p>Frontiers in Computational Neuroscience</p></li>
+<li><a href="https://doi.org/10.1371/journal.pcbi.1005374">The missing link: Predicting connectomes from noisy and partially observed tract tracing data</a><p>Max Hinne, Annet Meijers, Rembrandt Bakker, Paul H. E. Tiesinga, Morten Mørup, Marcel A. J. van Gerven</p><p>PLoS Computational Biology</p></li>
+<li><a href="https://doi.org/10.1523/jneurosci.3022-16.2016">Vividness of Visual Imagery Depends on the Neural Overlap with Perception in Visual Areas</a><p>Nadine Dijkstra, Sander Bosch, Marcel A. J. van Gerven</p><p>Journal of Neuroscience</p></li>
+<li><a href="https://doi.org/10.48550/arxiv.1701.01437">NIPS 2016 Workshop on Representation Learning in Artificial and Biological Neural Networks (MLINI 2016)</a><p>Leila Wehbe, Anwar O. Núñez-Elizalde, Marcel A. J. van Gerven, … (8 authors)</p><p>arXiv (preprint)</p></li>
+<li><a href="https://openalex.org/W3028148035">Inferring the presence of Parkinsonian rest tremor from subthalamic local field potential recordings</a><p>Jan V. Hirschmann, Jan‐Mathijs Schoffelen, Alfons Schnitzler, Marcel A. J. van Gerven</p><p>Movement Disorders</p></li>
+<li><a href="https://openalex.org/W2773580542">Algorithmic composition of polyphonic music with the WaveCRF</a><p>Umut Güçlü, Yağmur Güçlütürk, Luca Ambrogioni, Eric Maris, Rob J van Lier, Marcel A. J. van Gerven</p><p>Radboud Repository (preprint)</p></li>
+<li><a href="https://openalex.org/W2777578922">Bayesian model ensembling using meta-trained recurrent neural networks</a><p>Luca Ambrogioni, Julia Berezutskaya, Umut Güçlü, Eva W. P. van den Borne, Yağmur Güçlütürk, Marcel A. J. van Gerven, Eric Maris</p><p>Radboud Repository (preprint)</p></li>
+<li><a href="https://openalex.org/W2779340270">Modeling brain responses to perceived speech with LSTM networks</a><p>Julia Berezutskaya, Zachary V. Freudenburg, Nick F. Ramsey, Umut Güçlü, Marcel A. J. van Gerven</p><p>Radboud Repository (preprint)</p></li>
+<li><a href="https://openalex.org/W2963598962">Generalization of an upper bound on the number of nodes needed to achieve linear separability</a><p>Marjolein Troost, Katja Seeliger, Marcel A. J. van Gerven</p><p>Radboud Repository (preprint)</p></li></ul></section>
+<section class="year" id="y2016"><h2>2016</h2><ul><li><a href="https://doi.org/10.1101/093724">Slice-sampled Bayesian PRF mapping</a><p>Silvan C. Quax, Thomas C. van Koppen, Pasi Jylänki, Serge O. Dumoulin, Marcel A. J. van Gerven</p><p>bioRxiv (preprint)</p></li>
+<li><a href="https://doi.org/10.1371/journal.pone.0164703">Let’s Not Waste Time: Using Temporal Information in Clustered Activity Estimation with Spatial Adjacency Restrictions (CAESAR) for Parcellating FMRI Data</a><p>Ronald Johannes Janssen, Pasi Jylänki, Marcel A. J. van Gerven</p><p>PLoS ONE</p></li>
+<li><a href="https://doi.org/10.1109/icpr.2016.7899598">Predicting and visualizing psychological attributions with a deep neural network</a><p>Edward Grant, Stephan Sahm, Mariam Zabihi, Marcel A. J. van Gerven</p><p>Proceedings - International Conference on Pattern Recognition/Proceedings/International Conference on Pattern Recognition</p></li>
+<li><a href="https://doi.org/10.1007/978-3-319-49409-8_22">Deep Disentangled Representations for Volumetric Reconstruction</a><p>Edward Grant, Pushmeet Kohli, Marcel A. J. van Gerven</p><p>Lecture Notes in Computer Science</p></li>
+<li><a href="https://doi.org/10.1007/s00221-016-4841-z">Abnormal connectivity in the sensorimotor network predicts attention deficits in traumatic brain injury</a><p>Elena Shumskaya, Marcel A. J. van Gerven, David Gordon Norris, Pieter E. Vos, Roy P. C. Kessels</p><p>Experimental Brain Research</p></li>
+<li><a href="https://doi.org/10.1101/084111">Modeling Cognitive Processes with Neural Reinforcement Learning</a><p>Sander Bosch, Katja Seeliger, Marcel A. J. van Gerven</p><p>bioRxiv (preprint)</p></li>
+<li><a href="https://doi.org/10.1007/s11682-016-9632-4">Resting-state subcortical functional connectivity in HIV-infected patients on long-term cART</a><p>Marloes A. M. Janssen, Max Hinne, Ronald Johannes Janssen, …, Marcel A. J. van Gerven (8 authors)</p><p>Brain Imaging and Behavior</p></li>
+<li><a href="https://doi.org/10.1007/978-3-319-46604-0_56">Convolutional Sketch Inversion</a><p>Yağmur Güçlütürk, Umut Güçlü, Rob van Lier, Marcel A. J. van Gerven</p><p>Lecture Notes in Computer Science</p></li>
+<li><a href="https://doi.org/10.1038/srep32891">McGurk illusion recalibrates subsequent auditory perception</a><p>Claudia S. Lüttke, Matthias Ekman, Marcel A. J. van Gerven, Floris P. de Lange</p><p>Scientific Reports</p></li>
+<li><a href="https://doi.org/10.1016/j.jmp.2016.06.009">A primer on encoding models in sensory neuroscience</a><p>Marcel A. J. van Gerven</p><p>Journal of Mathematical Psychology</p></li>
+<li><a href="https://doi.org/10.48550/arxiv.1606.02627">Brains on Beats</a><p>Umut Güçlü, Jordy Thielen, Michael Hanke, Marcel A. J. van Gerven</p><p>arXiv (preprint)</p></li>
+<li><a href="https://doi.org/10.3389/fnsys.2016.00042">Spatiotemporal Dynamics of Cortical Representations during and after Stimulus Presentation</a><p>Marieke E. van de Nieuwenhuijzen, Eva W. P. van den Borne, Ole B. Jensen, Marcel A. J. van Gerven</p><p>Frontiers in Systems Neuroscience</p></li>
+<li><a href="https://doi.org/10.1016/j.neuroimage.2016.05.008">Decoding of task-relevant and task-irrelevant intracranial EEG representations</a><p>Marieke E. van de Nieuwenhuijzen, Nikolai Axmacher, Juergen Fell, Carina Renate Oehrn, Ole B. Jensen, Marcel A. J. van Gerven</p><p>NeuroImage</p></li>
+<li><a href="https://doi.org/10.48550/arxiv.1604.04931">Regularizing Solutions to the MEG Inverse Problem Using Space-Time Separable Covariance Functions</a><p>Arno Solin, Pasi Jylänki, Jaakko Kauramäki, Tom M. Heskes, Marcel A. J. van Gerven, Simo Särkkä</p><p>arXiv (preprint)</p></li>
+<li><a href="https://doi.org/10.1093/nc/niw003">The spatiotemporal dynamics of binocular rivalry: evidence for increased top-down flow prior to a perceptual switch</a><p>Nadine Dijkstra, Marieke E. van de Nieuwenhuijzen, Marcel A. J. van Gerven</p><p>Neuroscience of Consciousness</p></li>
+<li><a href="https://doi.org/10.1016/j.clinph.2015.12.018">Predictability of depression severity based on posterior alpha oscillations</a><p>Haiteng Jiang, Tzvetan G. Popov, Pasi Jylänki, …, Marcel A. J. van Gerven (8 authors)</p><p>Clinical Neurophysiology</p></li>
+<li><a href="https://doi.org/10.1162/jocn_a_00874">Preference for Audiovisual Speech Congruency in Superior Temporal Cortex</a><p>Claudia S. Lüttke, Matthias Ekman, Marcel A. J. van Gerven, Floris P. de Lange</p><p>Journal of Cognitive Neuroscience</p></li>
+<li><a href="https://openalex.org/W2799365308">Improving semantic video segmentation by dynamic scene integration</a><p>Farhad Ghazvinian Zanjani, Marcel A. J. van Gerven</p><p></p></li></ul></section>
+<section class="year" id="y2015"><h2>2015</h2><ul><li><a href="https://doi.org/10.1016/j.neuroimage.2015.12.036">Increasingly complex representations of natural movies across the dorsal stream are shared between subjects</a><p>Umut Güçlü, Marcel A. J. van Gerven</p><p>NeuroImage</p></li>
+<li><a href="https://doi.org/10.1371/journal.pcbi.1004534">Bayesian Estimation of Conditional Independence Graphs Improves Functional Connectivity Estimates</a><p>Max Hinne, Ronald Johannes Janssen, Tom M. Heskes, Marcel A. J. van Gerven</p><p>PLoS Computational Biology</p></li>
+<li><a href="https://doi.org/10.48550/arxiv.1510.04738">Semantic vector space models predict neural responses to complex visual stimuli</a><p>Umut Güçlü, Marcel A. J. van Gerven</p><p>arXiv (preprint)</p></li>
+<li><a href="https://doi.org/10.1523/jneurosci.5023-14.2015">Deep Neural Networks Reveal a Gradient in the Complexity of Neural Representations across the Ventral Stream</a><p>Umut Güçlü, Marcel A. J. van Gerven</p><p>Journal of Neuroscience</p></li>
+<li><a href="https://doi.org/10.1016/j.neuroimage.2015.06.084">Probabilistic model-based functional parcellation reveals a robust, fine-grained subdivision of the striatum</a><p>Ronald Johannes Janssen, Pasi Jylänki, Roy P. C. Kessels, Marcel A. J. van Gerven</p><p>NeuroImage</p></li>
+<li><a href="https://doi.org/10.1109/prni.2015.31">Hidden Markov Models for Reading Words from the Human Brain</a><p>Sanne Schoenmakers, Tom M. Heskes, Marcel A. J. van Gerven</p><p>International Workshop on Pattern Recognition in NeuroImaging</p></li>
+<li><a href="https://doi.org/10.1016/j.neuroimage.2015.05.044">Measuring directionality between neuronal oscillations of different frequencies</a><p>Haiteng Jiang, Ali Bahramisharif, Marcel A. J. van Gerven, Ole B. Jensen</p><p>NeuroImage</p></li>
+<li><a href="https://doi.org/10.1162/jocn_a_00726">Modality-specific Alpha Modulations Facilitate Long-term Memory Encoding in the Presence of Distracters</a><p>Haiteng Jiang, Marcel A. J. van Gerven, Ole B. Jensen</p><p>Journal of Cognitive Neuroscience</p></li>
+<li><a href="https://doi.org/10.3389/fncom.2014.00173">Gaussian mixture models and semantic gating improve reconstructions from human brain activity</a><p>Sanne Schoenmakers, Umut Güçlü, Marcel A. J. van Gerven, Tom M. Heskes</p><p>Frontiers in Computational Neuroscience</p></li>
+<li><a href="https://doi.org/10.1371/journal.pone.0117179">Probabilistic Clustering of the Human Connectome Identifies Communities and Hubs</a><p>Max Hinne, Matthias Ekman, Ronald Johannes Janssen, Tom M. Heskes, Marcel A. J. van Gerven</p><p>PLoS ONE</p></li>
+<li><a href="https://doi.org/10.1142/s012906571450035x">Spreading Codes Enables the Blind Estimation of the Hemodynamic Response with Short-Events Sequences</a><p>Miguel Angel Lopez-Gordo, Daniel Morillo, Marcel A. J. van Gerven</p><p>International Journal of Neural Systems</p></li>
+<li><a href="https://doi.org/10.1162/jocn_a_00690">Predicting the Semantic Category of Internally Generated Words from Neuromagnetic Recordings</a><p>Irina Simanova, Marcel A. J. van Gerven, Robert Oostenveld, Peter Hagoort</p><p>Journal of Cognitive Neuroscience</p></li></ul></section>
+<section class="year" id="y2014"><h2>2014</h2><ul><li><a href="https://doi.org/10.3389/fncom.2014.00126">Quantifying uncertainty in brain network measures using Bayesian connectomics</a><p>Ronald Johannes Janssen, Max Hinne, Tom M. Heskes, Marcel A. J. van Gerven</p><p>Frontiers in Computational Neuroscience</p></li>
+<li><a href="https://doi.org/10.1167/14.10.1473">Learning and comparison of visual feature representations</a><p>Marcel A. J. van Gerven</p><p>Journal of Vision</p></li>
+<li><a href="https://doi.org/10.1371/journal.pcbi.1003724">Unsupervised Feature Learning Improves Prediction of Human Brain Activity in Response to Natural Images</a><p>Umut Güçlü, Marcel A. J. van Gerven</p><p>PLoS Computational Biology</p></li>
+<li><a href="https://doi.org/10.1109/prni.2014.6858542">Gaussian mixture models improve fMRI-based image reconstruction</a><p>Sanne Schoenmakers, Marcel A. J. van Gerven, Tom M. Heskes</p><p>International Workshop on Pattern Recognition in NeuroImaging</p></li>
+<li><a href="https://doi.org/10.1002/sta4.66">Efficient sampling of Gaussian graphical models using conditional Bayes factors</a><p>Max Hinne, Alex Lenkoski, Tom M. Heskes, Marcel A. J. van Gerven</p><p>Stat</p></li></ul></section>
+<section class="year" id="y2013"><h2>2013</h2><ul><li><a href="https://doi.org/10.1371/journal.pone.0080489">Exploring the Impact of Target Eccentricity and Task Difficulty on Covert Visual Spatial Attention and Its Implications for Brain Computer Interfacing</a><p>Linsey Roijendijk, Jason D. R. Farquhar, Marcel A. J. van Gerven, Ole B. Jensen, Stan C. A. M. Gielen</p><p>PLoS ONE</p></li>
+<li><a href="https://doi.org/10.1523/jneurosci.2455-13.2013">Propagating Neocortical Gamma Bursts Are Coordinated by Traveling Alpha Waves</a><p>Ali Bahramisharif, Marcel A. J. van Gerven, Erik J. Aarnoutse, … (8 authors)</p><p>Journal of Neuroscience</p></li>
+<li><a href="https://doi.org/10.1111/ejn.12405">Online decoding of object‐based attention using real‐time fMRI</a><p>Adnan Muhammad Niazi, Philip L. C. van den Broek, Stefan Klanke, Markus Barth, Mannes Poel, Peter Desain, Marcel A. J. van Gerven</p><p>European Journal of Neuroscience</p></li>
+<li><a href="https://doi.org/10.1016/j.neuroimage.2013.09.075">Structurally-informed Bayesian functional connectivity analysis</a><p>Max Hinne, Luca Ambrogioni, Ronald Johannes Janssen, Tom M. Heskes, Marcel A. J. van Gerven</p><p>NeuroImage</p></li>
+<li><a href="https://doi.org/10.1523/jneurosci.0742-13.2013">Prior Expectations Bias Sensory Representations in Visual Cortex</a><p>Peter Kok, Gijs Joost Brouwer, Marcel A. J. van Gerven, Floris P. de Lange</p><p>Journal of Neuroscience</p></li>
+<li><a href="https://doi.org/10.1162/neco_a_00524">Bayesian Sparse Partial Least Squares</a><p>Diego Vidaurre, Marcel A. J. van Gerven, Concha Bielza, Pedro Larrañaga, Tom M. Heskes</p><p>Neural Computation</p></li>
+<li><a href="https://doi.org/10.1016/j.neuroimage.2013.07.075">MEG-based decoding of the spatiotemporal dynamics of visual category perception</a><p>Marieke E. van de Nieuwenhuijzen, Alexander R. Backus, Ali Bahramisharif, Christian F. Doeller, Ole B. Jensen, Marcel A. J. van Gerven</p><p>NeuroImage</p></li>
+<li><a href="https://openalex.org/W2564913423">Bayesian Modeling of Brain Networks</a><p>Tom M. Heskes, Marcel A. J. van Gerven</p><p></p></li>
+<li><a href="https://doi.org/10.1016/j.neuroimage.2013.07.043">Linear reconstruction of perceived images from human brain activity</a><p>Sanne Schoenmakers, Markus Barth, Tom M. Heskes, Marcel A. J. van Gerven</p><p>NeuroImage</p></li>
+<li><a href="https://doi.org/10.1167/13.3.17">Distinguishing between target and nontarget fixations in a visual search task using fixation-related potentials</a><p>Anne-Marie Brouwer, Boris Reuderink, Joris Vincent, Marcel A. J. van Gerven, Jan B. F. van Erp</p><p>Journal of Vision</p></li>
+<li><a href="https://doi.org/10.1371/journal.pone.0060377">Detecting Semantic Priming at the Single-Trial Level</a><p>Jeroen Geuze, Marcel A. J. van Gerven, Jason D. R. Farquhar, Peter Desain</p><p>PLoS ONE</p></li>
+<li><a href="https://doi.org/10.1016/j.neuroimage.2012.12.059">Decoding the memorization of individual stimuli with direct human brain recordings</a><p>Marcel A. J. van Gerven, Eric Maris, Michael R. Sperling, … (8 authors)</p><p>NeuroImage</p></li>
+<li><a href="https://openalex.org/W2181853245">Unsupervised Learning of Features for Bayesian Decoding in Functional Magnetic Resonance Imaging</a><p>Marcel A. J. van Gerven</p><p></p></li></ul></section>
+<section class="year" id="y2012"><h2>2012</h2><ul><li><a href="https://doi.org/10.1093/cercor/bhs324">Modality-Independent Decoding of Semantic Information from the Human Brain</a><p>Irina Simanova, Peter Hagoort, Robert Oostenveld, Marcel A. J. van Gerven</p><p>Cerebral Cortex</p></li>
+<li><a href="https://doi.org/10.1016/j.neuroimage.2012.09.068">Bayesian inference of structural brain networks</a><p>Max Hinne, Tom M. Heskes, Christian F. Beckmann, Marcel A. J. van Gerven</p><p>NeuroImage</p></li>
+<li><a href="https://doi.org/10.1109/prni.2012.10">A Linear Gaussian Framework for Decoding of Perceived Images</a><p>Marcel A. J. van Gerven, Tom M. Heskes</p><p>International Workshop on Pattern Recognition in NeuroImaging</p></li>
+<li><a href="https://doi.org/10.1088/1741-2560/9/2/026017">On the decoding of intracranial data using sparse orthonormalized partial least squares</a><p>Marcel A. J. van Gerven, Zenas C. Chao, Tom M. Heskes</p><p>Journal of Neural Engineering</p></li>
+<li><a href="https://doi.org/10.1007/978-3-642-34713-9_20">Covert Attention as a Paradigm for Subject-Independent Brain-Computer Interfacing</a><p>Hans J. P. Wouters, Marcel A. J. van Gerven, Matthias Sebastian Treder, Tom M. Heskes, Ali Bahramisharif</p><p>Lecture Notes in Computer Science</p></li>
+<li><a href="https://doi.org/10.1007/978-3-642-34713-9_19">The Dynamic Beamformer</a><p>Ali Bahramisharif, Marcel A. J. van Gerven, Jan‐Mathijs Schoffelen, Zoubin Ghahramani, Tom M. Heskes</p><p>Lecture Notes in Computer Science</p></li>
+<li><a href="https://openalex.org/W1921435509">Sequence learning induces stimulus specific changes in resting-state brain connectivity on multiple timescales</a><p>Alexander R. Backus, Marcel A. J. van Gerven, Ole B. Jensen, Christian F. Doeller</p><p>Radboud Repository (preprint)</p></li></ul></section>
+<section class="year" id="y2011"><h2>2011</h2><ul><li><a href="https://doi.org/10.4018/978-1-60960-165-2.ch008">Dynamic LIMIDS</a><p>Francisco Javier Díez, Marcel A. J. van Gerven</p><p>IGI Global eBooks</p></li>
+<li><a href="https://doi.org/10.1016/j.neunet.2011.05.006">On the use of interaction error potentials for adaptive brain computer interfaces</a><p>Alberto Llera, Marcel A. J. van Gerven, Vicenç Gómez, Ole B. Jensen, Hilbert J. Kappen</p><p>Neural Networks</p></li>
+<li><a href="https://doi.org/10.1016/j.neuroimage.2011.05.020">Dynamic decoding of ongoing perception</a><p>Marcel A. J. van Gerven, Peter Kok, Floris P. de Lange, Tom M. Heskes</p><p>NeuroImage</p></li>
+<li><a href="https://doi.org/10.1186/1743-0003-8-24">Brain-computer interfacing using modulations of alpha activity induced by covert shifts of attention</a><p>Matthias Sebastian Treder, Ali Bahramisharif, Nico M. Schmidt, Marcel A. J. van Gerven, Benjamin Blankertz</p><p>Journal of NeuroEngineering and Rehabilitation</p></li>
+<li><a href="https://doi.org/10.1016/j.neulet.2011.01.003">Lateralized responses during covert attention are modulated by target eccentricity</a><p>Ali Bahramisharif, Tom M. Heskes, Ole B. Jensen, Marcel A. J. van Gerven</p><p>Neuroscience Letters</p></li>
+<li><a href="https://doi.org/10.3389/fpsyg.2011.00100">Using Brain–Computer Interfaces and Brain-State Dependent Stimulation as Tools in Cognitive Neuroscience</a><p>Ole B. Jensen, Ali Bahramisharif, Robert Oostenveld, Stefan Klanke, Avgis Hadjipapas, Yuka O. Okazaki, Marcel A. J. van Gerven</p><p>Frontiers in Psychology</p></li>
+<li><a href="https://doi.org/10.1007/978-3-642-21738-8_1">A Markov Random Field Approach to Neural Encoding and Decoding</a><p>Marcel A. J. van Gerven, Eric Maris, Tom M. Heskes</p><p>Lecture Notes in Computer Science</p></li></ul></section>
+<section class="year" id="y2010"><h2>2010</h2><ul><li><a href="https://doi.org/10.1371/journal.pone.0014465">Identifying Object Categories from Event-Related EEG: Toward Decoding of Conceptual Representations</a><p>Irina Simanova, Marcel A. J. van Gerven, Robert Oostenveld, Peter Hagoort</p><p>PLoS ONE</p></li>
+<li><a href="https://doi.org/10.1162/neco_a_00047">Neural Decoding with Hierarchical Generative Models</a><p>Marcel A. J. van Gerven, Floris P. de Lange, Tom M. Heskes</p><p>Neural Computation</p></li>
+<li><a href="https://openalex.org/W1506798580">Concept Classification with Bayesian Multi-task Learning</a><p>Marcel A. J. van Gerven, Irina Simanova</p><p>MPG.PuRe (preprint)</p></li>
+<li><a href="https://doi.org/10.1111/j.1460-9568.2010.07174.x">Covert attention allows for continuous control of brain–computer interfaces</a><p>Ali Bahramisharif, Marcel A. J. van Gerven, Tom M. Heskes, Ole B. Jensen</p><p>European Journal of Neuroscience</p></li>
+<li><a href="https://doi.org/10.1007/978-3-642-11688-9_10">Design Issues for Pen-Centric Interactive Maps</a><p>Louis G. Vuurpijl, D.J.M. Willems, Ralph Niels, Marcel A. J. van Gerven</p><p>Studies in Computational Intelligence</p></li>
+<li><a href="https://openalex.org/W1540778917">Sparse orthonormalized partial least squares</a><p>Marcel A. J. van Gerven, Tom M. Heskes</p><p>Radboud Repository (preprint)</p></li>
+<li><a href="https://openalex.org/W2151306384">A Markovian Model for Carcinoid Tumors</a><p>Marcel A. J. van Gerven, Francisco Javier Díez</p><p>Radboud Repository (preprint)</p></li></ul></section>
+<section class="year" id="y2009"><h2>2009</h2><ul><li><a href="https://openalex.org/W2159375150">Bayesian Source Localization with the Multivariate Laplace Prior</a><p>Marcel A. J. van Gerven, Botond Cseke, Robert Oostenveld, Tom M. Heskes</p><p>neural information processing systems</p></li>
+<li><a href="https://doi.org/10.1016/j.neuroimage.2009.11.064">Efficient Bayesian multivariate fMRI analysis using a sparsifying spatio-temporal prior</a><p>Marcel A. J. van Gerven, Botond Cseke, Floris P. de Lange, Tom M. Heskes</p><p>NeuroImage</p></li>
+<li><a href="https://doi.org/10.1088/1741-2560/6/4/041001">The brain–computer interface cycle</a><p>Marcel A. J. van Gerven, Jason D. R. Farquhar, Rebecca Schaefer, … (11 authors)</p><p>Journal of Neural Engineering</p></li>
+<li><a href="https://doi.org/10.1016/j.neunet.2009.06.004">Selecting features for BCI control based on a covert spatial attention paradigm</a><p>Marcel A. J. van Gerven, Ali Bahramisharif, Tom M. Heskes, Ole B. Jensen</p><p>Neural Networks</p></li>
+<li><a href="https://doi.org/10.1016/j.neuroimage.2009.02.041">Interpreting single trial data using groupwise regularisation</a><p>Marcel A. J. van Gerven, Christian W. Hesse, Ole B. Jensen, Tom M. Heskes</p><p>NeuroImage</p></li>
+<li><a href="https://doi.org/10.1016/j.patcog.2009.01.030">Iconic and multi-stroke gesture recognition</a><p>D.J.M. Willems, Ralph Niels, Marcel A. J. van Gerven, Louis G. Vuurpijl</p><p>Pattern Recognition</p></li>
+<li><a href="https://doi.org/10.1016/j.jneumeth.2009.01.016">Attention modulations of posterior alpha as a control signal for two-dimensional brain–computer interfaces</a><p>Marcel A. J. van Gerven, Ole B. Jensen</p><p>Journal of Neuroscience Methods</p></li>
+<li><a href="https://openalex.org/W2396957958">Exploring the impact of alternative feature representations on BCI classification</a><p>Ali Bahramisharif, Marcel A. J. van Gerven, Tom M. Heskes</p><p>The European Symposium on Artificial Neural Networks</p></li>
+<li><a href="https://openalex.org/W102671982">Does the immune system have an influence on malaria parasite gene expression</a><p>Adriana Birlutiu, Marcel A. J. van Gerven, Tom M. Heskes</p><p></p></li>
+<li><a href="https://openalex.org/W1501640060">Modulations in alpha activity by covert attention: a new 2D control signal for BCI</a><p>Marcel A. J. van Gerven, Ali Bahramisharif, Ole B. Jensen</p><p></p></li></ul></section>
+<section class="year" id="y2008"><h2>2008</h2><ul><li><a href="https://doi.org/10.1016/j.jbi.2008.01.006">Dynamic Bayesian networks as prognostic models for clinical patient management</a><p>Marcel A. J. van Gerven, Babs G. Taal, Peter J. F. Lucas</p><p>Journal of Biomedical Informatics</p></li>
+<li><a href="https://openalex.org/W1598521372">L1/Lp regularization of Differences</a><p>Marcel A. J. van Gerven, Tom M. Heskes</p><p>CTIT technical reports series</p></li></ul></section>
+<section class="year" id="y2007"><h2>2007</h2><ul><li><a href="https://doi.org/10.1016/j.ijar.2007.08.012">A generic qualitative characterization of independence of causal influence</a><p>Marcel A. J. van Gerven, Peter J. F. Lucas, Th.P. van der Weide</p><p>International Journal of Approximate Reasoning</p></li>
+<li><a href="https://doi.org/10.1016/j.artmed.2007.04.004">Selecting treatment strategies with dynamic limited-memory influence diagrams</a><p>Marcel A. J. van Gerven, Francisco Javier Díez, Babs G. Taal, Peter J. F. Lucas</p><p>Artificial Intelligence in Medicine</p></li>
+<li><a href="https://doi.org/10.1007/978-3-540-68996-6_18">The Role of Background Knowledge in Bayesian Classification</a><p>Marcel A. J. van Gerven, Peter J. F. Lucas</p><p>Studies in Fuzziness and Soft Computing</p></li>
+<li><a href="https://openalex.org/W2138726763">Approximate Inference in Graphical Models using Tensor Decompositions</a><p>Marcel A. J. van Gerven</p><p></p></li>
+<li><a href="https://openalex.org/W2149942227">Tensor Decompositions for Probabilistic Classification</a><p>Marcel A. J. van Gerven</p><p></p></li></ul></section>
+<section class="year" id="y2006"><h2>2006</h2><ul><li><a href="https://doi.org/10.1016/j.artmed.2006.09.003">Predicting carcinoid heart disease with the noisy-threshold classifier</a><p>Marcel A. J. van Gerven, Rasa Jurgelenaite, Babs G. Taal, Tom M. Heskes, Peter J. F. Lucas</p><p>Artificial Intelligence in Medicine</p></li>
+<li><a href="https://openalex.org/W2496336686">Selecting Strategies for Infinite-Horizon Dynamic LIMIDs</a><p>Marcel A. J. van Gerven, Francisco Javier Díez</p><p>Probabilistic Graphical Models</p></li>
+<li><a href="https://openalex.org/W2567469262">Structure and Parameters of a Bayesian Network for Carcinoid Prognosis</a><p>Marcel A. J. van Gerven, Babs G. Taal</p><p>CTIT technical reports series</p></li>
+<li><a href="https://openalex.org/W2585779104">Efficient Bayesian Inference by Factorizing Conditional Probability Distributions</a><p>Marcel A. J. van Gerven</p><p>CTIT technical reports series</p></li>
+<li><a href="https://openalex.org/W1559844631">Prognosis of High-Grade Carcinoid Tumors using Dynamic Limited Memory Influence Diagrams</a><p>Marcel A. J. van Gerven, Francisco Javier Díez, Barbara G. Taal, Peter J. F. Lucas</p><p></p></li>
+<li><a href="https://openalex.org/W2587011993">Bayesian brain-computer interfacing interpretation of patient intentions from single-trial EEG</a><p>Marcel A. J. van Gerven, Ole B. Jensen, Tom M. Heskes</p><p></p></li></ul></section>
+<section class="year" id="y2005"><h2>2005</h2><ul><li><a href="https://doi.org/10.1007/1-84628-102-4_20">Using Background Knowledge to Construct Bayesian Classifiers for Data-Poor Domains</a><p>Marcel A. J. van Gerven, Peter J. F. Lucas</p><p>Springer eBooks</p></li>
+<li><a href="https://doi.org/10.1007/11518655_22">A Qualitative Characterisation of Causal Independence Models Using Boolean Polynomials</a><p>Marcel A. J. van Gerven, Peter J. F. Lucas, Theo van der Weide</p><p>Lecture Notes in Computer Science</p></li>
+<li><a href="https://openalex.org/W24334866">Guidelines for Probabilistic Model Qualification</a><p>Marcel A. J. van Gerven</p><p>Belgium-Netherlands Conference on Artificial Intelligence</p></li>
+<li><a href="https://openalex.org/W2122465419">Compact factorizations of probability distributions</a><p>Marcel A. J. van Gerven</p><p></p></li></ul></section>
+<section class="year" id="y2004"><h2>2004</h2><ul><li><a href="https://doi.org/10.1007/978-3-540-30547-7_20">Employing Maximum Mutual Information for Bayesian Classification</a><p>Marcel A. J. van Gerven, Peter J. F. Lucas</p><p>Lecture Notes in Computer Science</p></li></ul></section>
+</main>
+<footer><div class="wrap">Artificial Cognitive Systems lab, Donders Institute, Radboud University. Thomas van Aquinostraat 4, Nijmegen. <a href="https://github.com/artcogsys">Code on GitHub</a></div></footer>
+<script>
+{
+const items = [...document.querySelectorAll('.year li')].map(li => [li, li.textContent.toLowerCase()]);
+const years = [...document.querySelectorAll('.year')], n = document.getElementById('n');
+document.getElementById('q').addEventListener('input', e => {
+  const words = e.target.value.toLowerCase().split(/\s+/).filter(Boolean); let c = 0;
+  for (const [li, t] of items) { li.hidden = !words.every(w => t.includes(w)); c += !li.hidden; }
+  for (const y of years) y.hidden = !y.querySelector('li:not([hidden])');
+  n.textContent = c + (c === 1 ? ' publication' : ' publications');
+});
+}
+</script>
+</body>
+</html>
