@@ -107,6 +107,8 @@ def render(pubs):
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Publications, Artificial Cognitive Systems lab</title>
+<meta name="description" content="Publications of the Artificial Cognitive Systems lab at Radboud University, by year.">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
 <style>{css}
 .top {{ padding-block: clamp(28px, 4vw, 56px) 12px; display: grid; gap: 18px; }}
 .top p {{ max-width: 62ch; }}

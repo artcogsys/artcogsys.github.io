@@ -9,6 +9,7 @@ Plain HTML, no framework and nothing to install. Open `index.html` in a browser 
 | `publications.py` | Builds the publications page from [OpenAlex](https://openalex.org) |
 | `publications-overrides.json` | Corrections to the publication list |
 | `publications.json` | The cleaned publication list. Generated |
+| `icon.svg`, `preview.png` | Browser tab icon, and the image shown when someone shares a link to the site |
 
 ## Change text
 

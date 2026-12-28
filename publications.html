@@ -4,6 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Publications, Artificial Cognitive Systems lab</title>
+<meta name="description" content="Publications of the Artificial Cognitive Systems lab at Radboud University, by year.">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
 <style>
 /* Colours copied from the house style palette (housestyle.palette, "site" surfaces). */
 :root {
@@ -101,6 +103,8 @@ nav a[aria-current] { font-weight: 650; }
 .join h2 { grid-column: 1 / -1; }
 .join h3 { font-size: 20px; margin-bottom: 8px; }
 footer { padding-block: 28px; font-size: 15px; color: var(--muted); }
+footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px 32px; }
+.follow { display: flex; gap: 20px; }
 
 @media (max-width: 860px) {
   .hero .wrap, .idea .wrap, .theme, .green .wrap, .join .wrap, .uses, .tools-list { grid-template-columns: minmax(0, 1fr); }
@@ -139,7 +143,7 @@ input { width: 100%; font: inherit; font-size: 16px; min-height: 44px; padding: 
       <a href="index.html#applications">Applications</a>
       <a href="index.html#software">Software</a>
       <a href="publications.html" aria-current="page">Publications</a>
-      <a href="index.html#join">Join us</a>
+      <a href="index.html#join">Contact</a>
     </nav>
   </div>
 </header>
@@ -433,7 +437,7 @@ input { width: 100%; font: inherit; font-size: 16px; min-height: 44px; padding: 
 <li><a href="https://openalex.org/W2122465419">Compact factorizations of probability distributions</a><p>Marcel A. J. van Gerven</p><p></p></li></ul></section>
 <section class="year" id="y2004"><h2>2004</h2><ul><li><a href="https://doi.org/10.1007/978-3-540-30547-7_20">Employing Maximum Mutual Information for Bayesian Classification</a><p>Marcel A. J. van Gerven, Peter J. F. Lucas</p><p>Lecture Notes in Computer Science</p></li></ul></section>
 </main>
-<footer><div class="wrap">Artificial Cognitive Systems lab, Donders Institute, Radboud University. Thomas van Aquinostraat 4, Nijmegen. <a href="https://github.com/artcogsys">Code on GitHub</a></div></footer>
+<footer><div class="wrap">Artificial Cognitive Systems lab, Donders Institute, Radboud University. Thomas van Aquinostraat 4, Nijmegen. <span class="follow"><a href="https://www.linkedin.com/in/marcel-van-gerven-8698784/">LinkedIn</a> <a href="https://github.com/artcogsys">GitHub</a></span></div></footer>
 <script>
 {
 const items = [...document.querySelectorAll('.year li')].map(li => [li, li.textContent.toLowerCase()]);

@@ -4,7 +4,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Artificial Cognitive Systems lab</title>
-<meta name="description" content="The Artificial Cognitive Systems lab at Radboud University studies intelligence as a dynamical system, in brains and in machines: neuro-AI, generative AI, physical AI and neuromorphic computing.">
+<meta name="description" content="The Artificial Cognitive Systems lab at Radboud University studies intelligence in brains and in machines: neuro-AI, generative AI, physical AI and neuromorphic computing.">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Artificial Cognitive Systems lab">
+<meta property="og:title" content="We study intelligence in brains and in machines">
+<meta property="og:description" content="From theory to robots, chip technology and health. Artificial Cognitive Systems lab, Donders Institute, Radboud University.">
+<meta property="og:image" content="https://artcogsys.github.io/preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <style>
 /* Colours copied from the house style palette (housestyle.palette, "site" surfaces). */
 :root {
@@ -102,6 +111,8 @@ nav a[aria-current] { font-weight: 650; }
 .join h2 { grid-column: 1 / -1; }
 .join h3 { font-size: 20px; margin-bottom: 8px; }
 footer { padding-block: 28px; font-size: 15px; color: var(--muted); }
+footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px 32px; }
+.follow { display: flex; gap: 20px; }
 
 @media (max-width: 860px) {
   .hero .wrap, .idea .wrap, .theme, .green .wrap, .join .wrap, .uses, .tools-list { grid-template-columns: minmax(0, 1fr); }
@@ -125,7 +136,7 @@ footer { padding-block: 28px; font-size: 15px; color: var(--muted); }
       <a href="#applications">Applications</a>
       <a href="#software">Software</a>
       <a href="publications.html">Publications</a>
-      <a href="#join">Join us</a>
+      <a href="#join">Contact</a>
     </nav>
   </div>
 </header>
@@ -134,7 +145,7 @@ footer { padding-block: 28px; font-size: 15px; color: var(--muted); }
 <section class="hero">
   <div class="wrap">
     <div class="text">
-      <h1>We study intelligence as a dynamical system, in brains and in machines</h1>
+      <h1>We study intelligence in brains and in machines</h1>
       <p>Understanding how the brain learns and acts leads us to new, more sustainable AI. Building that AI gives us new insight into our own brain. We take both from theory to robots, chip technology and health.</p>
       <p class="soft">The Artificial Cognitive Systems lab is part of the Donders Institute at Radboud University, Nijmegen.</p>
     </div>
@@ -264,15 +275,14 @@ footer { padding-block: 28px; font-size: 15px; color: var(--muted); }
 <section class="band join" id="join">
   <div class="wrap">
     <h2>Work with us</h2>
-    <div><h3>Students</h3><p>We supervise thesis projects and internships in the Artificial Intelligence programmes at Radboud University.</p></div>
-    <div><h3>Researchers</h3><p>Interested in a PhD or postdoc on one of our themes? Tell us which question you want to work on.</p></div>
-    <div><h3>Partners</h3><p>We work with academic, clinical and industrial partners. Bring us a machine, a robot, a chip or a dataset with a hard control or learning problem.</p></div>
-    <p><a href="mailto:marcel.vangerven@donders.ru.nl">Email Marcel van Gerven</a></p>
+    <div><h3>Students</h3><p>We supervise thesis projects and internships for students in the Artificial Intelligence programmes at Radboud University.</p></div>
+    <div><h3>Researchers</h3><p>PhD and postdoc positions are announced on the <a href="https://www.ru.nl/en/working-at/job-opportunities">Radboud University vacancies page</a>. Please apply there: we cannot respond to open applications.</p></div>
+    <div><h3>Partners</h3><p>We work with academic, clinical and industrial partners. Bring us a machine, a robot, a chip or a dataset with a hard control or learning problem. <a href="mailto:marcel.vangerven@donders.ru.nl">Email Marcel van Gerven</a></p></div>
   </div>
 </section>
 </main>
 
-<footer><div class="wrap">Artificial Cognitive Systems lab, Donders Institute, Radboud University. Thomas van Aquinostraat 4, Nijmegen. <a href="https://github.com/artcogsys">Code on GitHub</a></div></footer>
+<footer><div class="wrap">Artificial Cognitive Systems lab, Donders Institute, Radboud University. Thomas van Aquinostraat 4, Nijmegen. <span class="follow"><a href="https://www.linkedin.com/in/marcel-van-gerven-8698784/">LinkedIn</a> <a href="https://github.com/artcogsys">GitHub</a></span></div></footer>
 
 <script>
 {
